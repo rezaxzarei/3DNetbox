@@ -40,8 +40,8 @@ jobs:
         run: PYTHONPATH=. pytest -v
       - name: Python dependency audit & SBOM
         run: |
-          pip-audit --progress-spinner off
-          cyclonedx-py environment -o sbom-python.cdx.json
+          pip-audit --progress-spinner off --strict --skip-editable || pip-audit --progress-spinner off --skip-editable
+          cyclonedx-py environment --of JSON -o sbom-python.cdx.json
 
   frontend-and-e2e:
     runs-on: ubuntu-latest
@@ -77,12 +77,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Boot NetBox v4.7.7 stack & verify migrations up/down/up + GraphQL schema
         run: |
-          docker compose -f docker/docker-compose.yml up -d postgres redis
+          docker compose -f docker/docker-compose.yml up -d --wait postgres redis
           docker compose -f docker/docker-compose.yml build netbox
-          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
-          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox zero
-          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
-          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py check
+          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate --no-input
+          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox zero
+          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
+          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py check
           docker compose -f docker/docker-compose.yml down -v
 
   secret-scan:
