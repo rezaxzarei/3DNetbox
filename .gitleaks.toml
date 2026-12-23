@@ -1,0 +1,13 @@
+title = "3DNetbox gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Non-secret CI and Docker documentation placeholders"
+regexes = [
+  '''ci-ephemeral-''',
+  '''build-only-''',
+  '''replace-with-''',
+  '''dummyKeyWithMinimumLength''',
+]

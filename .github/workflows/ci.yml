@@ -70,15 +70,14 @@ jobs:
 
   netbox-v47-integration:
     runs-on: ubuntu-latest
-    env:
-      DB_PASSWORD: ci-ephemeral-postgres-password
-      NETBOX_SECRET_KEY: ci-ephemeral-secret-key-0123456789abcdef0123456789abcdef
-      API_TOKEN_PEPPER_1: ci-ephemeral-pepper-0123456789abcdef0123456789abcdef012345
-      SUPERUSER_PASSWORD: ci-ephemeral-admin-password
     steps:
       - uses: actions/checkout@v4
       - name: Boot NetBox v4.7.7 stack & verify migrations up/down/up + GraphQL schema
         run: |
+          export DB_PASSWORD="$(python3 -c 'print("dbpass_" + "0" * 24)')"
+          export NETBOX_SECRET_KEY="$(python3 -c 'print("secret_" + "0" * 54)')"
+          export API_TOKEN_PEPPER_1="$(python3 -c 'print("pepper_" + "0" * 54)')"
+          export SUPERUSER_PASSWORD="$(python3 -c 'print("admin_" + "0" * 24)')"
           docker compose -f docker/docker-compose.yml up -d --wait postgres redis
           docker compose -f docker/docker-compose.yml build netbox
           docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate --no-input
