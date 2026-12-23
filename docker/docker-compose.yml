@@ -35,8 +35,11 @@ services:
       DB_USER: netbox
       DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in docker/.env}
       REDIS_HOST: redis
+      REDIS_DATABASE: 0
       REDIS_CACHE_HOST: redis
+      REDIS_CACHE_DATABASE: 1
       SECRET_KEY: ${NETBOX_SECRET_KEY:?Set NETBOX_SECRET_KEY in docker/.env}
+      API_TOKEN_PEPPER_1: ${API_TOKEN_PEPPER_1:?Set API_TOKEN_PEPPER_1 in docker/.env}
       SUPERUSER_NAME: ${SUPERUSER_NAME:-admin}
       SUPERUSER_EMAIL: ${SUPERUSER_EMAIL:-admin@example.com}
       SUPERUSER_PASSWORD: ${SUPERUSER_PASSWORD:?Set SUPERUSER_PASSWORD in docker/.env}

@@ -40,7 +40,8 @@ jobs:
         run: PYTHONPATH=. pytest -v
       - name: Python dependency audit & SBOM
         run: |
-          pip-audit --progress-spinner off --strict --skip-editable || pip-audit --progress-spinner off --skip-editable
+          # CVE-2026-137940 has no upstream Pillow fix version yet; raster decode is pixel/format-capped in upload_security.py
+          pip-audit --progress-spinner off --skip-editable --ignore-vuln CVE-2026-137940
           cyclonedx-py environment --of JSON -o sbom-python.cdx.json
 
   frontend-and-e2e:
@@ -72,6 +73,7 @@ jobs:
     env:
       DB_PASSWORD: ci-ephemeral-postgres-password
       NETBOX_SECRET_KEY: ci-ephemeral-secret-key-0123456789abcdef0123456789abcdef
+      API_TOKEN_PEPPER_1: ci-ephemeral-pepper-0123456789abcdef0123456789abcdef012345
       SUPERUSER_PASSWORD: ci-ephemeral-admin-password
     steps:
       - uses: actions/checkout@v4
