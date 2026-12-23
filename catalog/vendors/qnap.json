@@ -1,0 +1,5930 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "QNAP",
+  "vendor_slug": "qnap",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: QNAP"
+    }
+  ],
+  "known_gaps": [
+    "mm dimensions require datasheet verification."
+  ],
+  "devices": [
+    {
+      "slug": "qnap-es1686dc-2142it-128g",
+      "manufacturer": "QNAP",
+      "model": "ES1686dc-2142IT-128G",
+      "part_number": "ES1686dc-2142IT-128G",
+      "family": "ES16",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 30.22,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "Controller A",
+            "position": "A"
+          },
+          {
+            "name": "Controller B",
+            "position": "B"
+          },
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ES1686dc-2142IT-128G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ES1686dc-2142IT-128G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "096bd49e24c2ab915343555ad3412607bba633a45754f083e19adadae20bc490",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-1232pxu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-1232PXU-RP",
+      "part_number": "TS-1232PXU-RP",
+      "family": "TS-12",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 14.94,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1232PXU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1232PXU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d94b79fce78118d3095792dfb2dea18f07ffab0579421691951086b20a3ebdcd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-1263u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-1263U-RP",
+      "part_number": "TS-1263U-RP-4G",
+      "family": "TS-12",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "label": "LAN1"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t",
+            "label": "LAN2"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t",
+            "label": "LAN3"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t",
+            "label": "LAN4"
+          },
+          {
+            "name": "eth4",
+            "type": "10gbase-x-sfpp",
+            "label": "SFP+"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 80
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 80
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1263U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1263U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "01950b584605d3dd05a58804f96adec252a54ca2ad9b1f59ddef47121695cf2e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-1283xu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-1283XU-RP",
+      "part_number": "TS-1283XU-RP",
+      "family": "TS-12",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Adapter 6",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 300,
+            "allocated_draw": 105
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 300,
+            "allocated_draw": 105
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-1283xu-rp.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-1283xu-rp.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0963d4b1a8a26ee89c74e3c709fb858817ca0025904012152bfde40714ed40a4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-1683xu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-1683XU-RP",
+      "part_number": "TS-1683XU-RP",
+      "family": "TS-16",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth5",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 500,
+            "allocated_draw": 150
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 500,
+            "allocated_draw": 150
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1683XU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1683XU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "05fb412d219305ebd4545de57aa51d18d1e0dc802cfaa9230934619b729f8241",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-1685-d1521-16g-550w",
+      "manufacturer": "QNAP",
+      "model": "TS-1685",
+      "part_number": "TS-1685-D1521-16G-550W",
+      "family": "TS-16",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 13.39,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "label": "Adapter1"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t",
+            "label": "Adapter2"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t",
+            "label": "Adapter3"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t",
+            "label": "Adapter4"
+          },
+          {
+            "name": "eth4",
+            "type": "1000base-t",
+            "label": "Adapter5"
+          },
+          {
+            "name": "eth5",
+            "type": "10gbase-t",
+            "label": "Adapter5"
+          },
+          {
+            "name": "eth6",
+            "type": "10gbase-t",
+            "label": "Adapter6"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 550,
+            "allocated_draw": 250
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1685-D1521-16G-550W.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-1685-D1521-16G-550W.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc69d8867616ce1cd860b3e675582c4d83a3150ea32c36706912fffdf465e2bd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-212",
+      "manufacturer": "QNAP",
+      "model": "TS-212",
+      "part_number": "TS-212",
+      "family": "TS-21",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "LAN",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "label": "DC 12V",
+            "type": "dc-terminal",
+            "maximum_draw": 60,
+            "allocated_draw": 13
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-212.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-212.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2927ee9bd6c0afa3f2a0b20f41dd559b63e146124160dc5e0773d3b72ff79d82",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-219-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-219+",
+      "part_number": "TS-219+",
+      "family": "TS-21",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.78,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 19,
+            "allocated_draw": 7
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-219-plus.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-219-plus.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "539c7bb3263991d9d37e08714a82bc13e3a351a8ec55e2c9f0dff1f8640d075a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-231",
+      "manufacturer": "QNAP",
+      "model": "TS-231",
+      "part_number": "TS-231",
+      "family": "TS-23",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.28,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 20,
+            "allocated_draw": 13
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4fe9446b99690c587885707b164cb7b819589358bc4ac12a4960c72097c0cda7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-231-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-231+",
+      "part_number": "TS-231+",
+      "family": "TS-23",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.28,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 16,
+            "allocated_draw": 10
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231-plus.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231-plus.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c180c6e0ebde8fb856abd2fcc71afcfbf03d04c52e98048120c3a8acb5dea68d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-231p2",
+      "manufacturer": "QNAP",
+      "model": "TS-231P2",
+      "part_number": "TS-231P2",
+      "family": "TS-23",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.46,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 23,
+            "allocated_draw": 8
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231P2.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-231P2.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1f21173407aa02068dd00b54654a0b4977596459e1a537d16fb40a29fe665c2b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-233",
+      "manufacturer": "QNAP",
+      "model": "TS-233",
+      "part_number": "TS-233",
+      "family": "TS-23",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.69,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "allocated_draw": 11
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "HDD1",
+            "position": "HDD1"
+          },
+          {
+            "name": "HDD2",
+            "position": "HDD2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-233.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-233.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2a08c9b4c8ef36fba03242eda75b6d829416df829533ec80981f6b94de5e035f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-2483xu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-2483XU-RP",
+      "part_number": "TS-2483XU-RP",
+      "family": "TS-24",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 22.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe1",
+            "position": "PCIE1"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIE2"
+          },
+          {
+            "name": "PCIe3",
+            "position": "PCIE3"
+          },
+          {
+            "name": "PCIe4",
+            "position": "PCIE4"
+          },
+          {
+            "name": "PCIe5",
+            "position": "PCIE5"
+          },
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 7
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-2483XU-RP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-2483XU-RP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "827edee1b26691e05f2e1fc6aa31dd8dd653c53e22fd79d6ab5f16e32fd31341",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-251-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-251+",
+      "part_number": "TS-251+",
+      "family": "TS-25",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.28,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 19,
+            "allocated_draw": 11
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-251-plus.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-251-plus.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "86ce089b67ecb4c2358f0be6ccf91230526e217e92a1730867142c6c6f8a0859",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-253a",
+      "manufacturer": "QNAP",
+      "model": "TS-253A",
+      "part_number": "TS-253A",
+      "family": "TS-25",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 15,
+            "allocated_draw": 10
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-253A.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-253A.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d5ec1de522d1f7235747a14cbb7b4326e660eb179016f63e28572e78b4a6b9b9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-253e-8g",
+      "manufacturer": "QNAP",
+      "model": "TS-253E-8G",
+      "part_number": "TS-253E",
+      "family": "TS-25",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.57,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 25,
+            "allocated_draw": 20
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-253E-8G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-253E-8G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e80c9b2bc8a7de64c4d303fb59a10fddd4c1ec644cce8c6bb0efca3dca012fdd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-259-pro-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-259 Pro+",
+      "part_number": "TS-259-Pro+",
+      "family": "TS-25",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.92,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Network 2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "allocated_draw": 16,
+            "maximum_draw": 25
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-259-Pro+.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-259-Pro+.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "de8a242ec37cbb898ee33a77afbd6e53abf96b3eb3801f6dcea2c64787604930",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-264",
+      "manufacturer": "QNAP",
+      "model": "TS-264",
+      "part_number": "TS-264",
+      "family": "TS-26",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.551,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN 1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "LAN 2",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "dc-terminal",
+            "maximum_draw": 90
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-264.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-264.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "11829c51af708ef489fe4e4aad5c25c0255b7fbd6aaf12da3affa5129f9751fb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-412",
+      "manufacturer": "QNAP",
+      "model": "TS-412",
+      "part_number": "TS-412",
+      "family": "TS-41",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "label": "DC 12V",
+            "type": "dc-terminal",
+            "maximum_draw": 90,
+            "allocated_draw": 26
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-412.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-412.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "573b16331349b596e595f35726bf992c5fb34e54bb202c4933839f60cb6e758b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-431kx",
+      "manufacturer": "QNAP",
+      "model": "TS-431KX",
+      "part_number": "TS-431KX",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.47,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 90,
+            "allocated_draw": 27
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "HDD1",
+            "position": "HDD1"
+          },
+          {
+            "name": "HDD2",
+            "position": "HDD2"
+          },
+          {
+            "name": "HDD3",
+            "position": "HDD3"
+          },
+          {
+            "name": "HDD4",
+            "position": "HDD4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "power_ports": 1,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431KX.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431KX.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6dd96f8e2a0fc9ddcc6d9edf46139f8f3220cbb23adbf4ca4317ea21d89b7870",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-431u",
+      "manufacturer": "QNAP",
+      "model": "TS-431U",
+      "part_number": "TS-431U",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.26,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3a8e8572e2f07133f8ba70e091b480d4674c699b412aedf641e8e3f0468cf409",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-431x",
+      "manufacturer": "QNAP",
+      "model": "TS-431X",
+      "part_number": "TS-431X",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.01,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "sfpp0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 15,
+            "allocated_draw": 10
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431X.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431X.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f87c9f081deb617e7f27bde021e7489be553b4f9ccae66dca5498987aef964b7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-431x3",
+      "manufacturer": "QNAP",
+      "model": "TS-431X3",
+      "part_number": "TS-431X3",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.189,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "sfpp0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 15,
+            "allocated_draw": 10
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431X3.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-431X3.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "eff956962956f89aef47426e988e2ddd21c3738906302fb2b6e35444a33d8228",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-431xeu",
+      "manufacturer": "QNAP",
+      "model": "TS-431XeU",
+      "part_number": "TS-431XeU",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 3",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 40
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-431xeu.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-431xeu.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c19817e6fb480ff00a3b86c694a914fd83b002784f9e02a7bce59eebda43dc41",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-432pxu",
+      "manufacturer": "QNAP",
+      "model": "TS-432PXU",
+      "part_number": "TS-432PXU",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.26,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 40
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-432PXU.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-432PXU.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4e14166edc67c82173548b9e3face7c6906773b90a75471802ff07cfb66a5956",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-432pxu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-432PXU-RP",
+      "part_number": "TS-432PXU-RP",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.03,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-432PXU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-432PXU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6e72b4ca89675375a3b83fb78d0894ebed0755309029ae80269f7598cc721243",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-439-pro-ii",
+      "manufacturer": "QNAP",
+      "model": "TS-439 Pro II",
+      "part_number": "TS-439proII",
+      "family": "TS-43",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.65,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet 2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 33
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-439proII.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-439proII.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "73a2eda7ee9fe47d39f9ad71d9d127445cd01d95247c3dfcd3f5043a4b803d6e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-453b",
+      "manufacturer": "QNAP",
+      "model": "TS-453B",
+      "part_number": "TS-453B",
+      "family": "TS-45",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 90,
+            "allocated_draw": 30
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453B.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453B.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a23ad860b87609c2946ed1354655142e50d93b9f376177a1dab812e9553344bc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-453d",
+      "manufacturer": "QNAP",
+      "model": "TS-453D",
+      "part_number": "TS-453d",
+      "family": "TS-45",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 90,
+            "allocated_draw": 26
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453D.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453D.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "70ee1c1f4353c3feda094af056b47679a0836f458e674fe0e7f3b609b81bbb71",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-453mini",
+      "manufacturer": "QNAP",
+      "model": "TS-453mini",
+      "part_number": "TS-453mini",
+      "family": "TS-45",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal",
+            "maximum_draw": 90,
+            "allocated_draw": 30
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453mini.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453mini.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "902018704e94c985b626c735911112de8176112fde8218c42023668bdd7fa59b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-453u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-453U-RP",
+      "part_number": "TS-453U-RP",
+      "family": "TS-45",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 40
+          },
+          {
+            "name": "PSU2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 40
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453U-RP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-453U-RP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9b1bb841334d0ab4a4f0149bc12a6cdf75514504435db05949043a6c6f4bd57b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-459pro-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-459pro+",
+      "part_number": "TS-459pro+",
+      "family": "TS-45",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet 2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-459pro+.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/ts-459pro+.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9577deed25b617f2cca3890bb1a0a548d4ddf6fcd4fea075937a9f9a343f2375",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-463u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-463U-RP",
+      "part_number": "TS-463U-RP",
+      "family": "TS-46",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth4",
+            "label": "5",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-463U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-463U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7a2c3b85e047772b618bf08632037441cd7f29e7978e0e27c859a8b209c6d624",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-464",
+      "manufacturer": "QNAP",
+      "model": "TS-464",
+      "part_number": "TS-464",
+      "family": "TS-46",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.259,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN 1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "LAN 2",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "dc-terminal",
+            "maximum_draw": 90
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-464.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-464.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a599f5fd5bb88b191999b896b9dfcdd9bbddcafcd8a86b2685d9927670e3fdb0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-469-pro",
+      "manufacturer": "QNAP",
+      "model": "TS-469 Pro",
+      "part_number": "TS-469 Pro",
+      "family": "TS-46",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet 2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 43,
+            "allocated_draw": 25
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "HDD1",
+            "position": "HDD1"
+          },
+          {
+            "name": "HDD2",
+            "position": "HDD2"
+          },
+          {
+            "name": "HDD3",
+            "position": "HDD3"
+          },
+          {
+            "name": "HDD4",
+            "position": "HDD4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469-pro.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469-pro.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b2114808d3eca17720cb181f877b784134321982e7cc6e6689f90266e3efdaaa",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-469l",
+      "manufacturer": "QNAP",
+      "model": "TS-469L",
+      "part_number": "TS-469L",
+      "family": "TS-46",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 43
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469L.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469L.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d03eab9475a434915e4cc4d9c8e964bded1dbaadd5680e62678afe940fb24d43",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-469u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-469U-RP",
+      "part_number": "TS-469U-RP",
+      "family": "TS-46",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 52
+          },
+          {
+            "name": "PSU2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 52
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469U-RP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-469U-RP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b2aae65fa2ab54d5c5e78b4e420a4b71fb468ac970e3e530582d62687e137b5c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-563",
+      "manufacturer": "QNAP",
+      "model": "TS-563",
+      "part_number": "TS-563",
+      "family": "TS-56",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 70
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-563.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-563.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c0afc2405f12a714d2c0b562cba824d4e3ff64bbf21902c8e3f5ed323913abfb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-653-pro",
+      "manufacturer": "QNAP",
+      "model": "TS-653 Pro",
+      "part_number": "TS-653-Pro",
+      "family": "TS-65",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "enabled": true,
+            "mgmt_only": false,
+            "label": "LAN1"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t",
+            "enabled": true,
+            "mgmt_only": false,
+            "label": "LAN2"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t",
+            "enabled": true,
+            "mgmt_only": false,
+            "label": "LAN3"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t",
+            "enabled": true,
+            "mgmt_only": false,
+            "label": "LAN4"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 80
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-653-Pro.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-653-Pro.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2facf52530cfa4016a9d5b882134a200bb79a6f7e8285a799db26c1cd188905d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-664",
+      "manufacturer": "QNAP",
+      "model": "TS-664",
+      "part_number": "TS-664",
+      "family": "TS-66",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.939,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN 1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "LAN 2",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "dc-terminal",
+            "maximum_draw": 90
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-664.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-664.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b0f75a648e8e1af9b2d9ea9f020f80f986feb5c12d9e9dc2111794dfa7711fd9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-832pxu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-832PXU-RP",
+      "part_number": "TS-832PXU-RP",
+      "family": "TS-83",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 14.61,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-832PXU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-832PXU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "52d149db28174d24b064f72a9175e6b70a5172a285df4c0b247b3fd14af2f77a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-859-pro-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-859 Pro+",
+      "part_number": "TS-859-Pro+",
+      "family": "TS-85",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Network 2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "iec-60320-c14",
+            "allocated_draw": 30,
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-859-Pro+.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-859-Pro+.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f5913126314f910e09c23edebc7a62d304472977dd18d2e62bab48606e5e9572",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-859u-rp-plus",
+      "manufacturer": "QNAP",
+      "model": "TS-859U-RP+",
+      "part_number": "TS-859U-RP+",
+      "family": "TS-85",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 14.87,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Network 2",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-859U-RP+.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-859U-RP+.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "757cfbd9ac0c1e4e588b5d61bda3331798048deedb5314c98612cffaf5941700",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-863u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-863U-RP",
+      "part_number": "TS-863U-RP-4G",
+      "family": "TS-86",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.02,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "SFP+1",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "label": "Power Supply Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "label": "Power Supply Slot 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-863U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-863U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b10f4e057403c58b2b8b4f9d602f6dbeee3fb24d30972140acef5b895c29ea4e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-873",
+      "manufacturer": "QNAP",
+      "model": "TS-873",
+      "part_number": "TS-873",
+      "family": "TS-87",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 70
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "Slot 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "power_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-873.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-873.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3618b1ab9b3720f569fc43de766b30d6db97e1e592c5684fe801ec612a80e40d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-873aeu",
+      "manufacturer": "QNAP",
+      "model": "TS-873AeU",
+      "part_number": "TS-873AeU",
+      "family": "TS-87",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 7.97,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250,
+            "allocated_draw": 53
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-873AeU.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-873AeU.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5a9ec138666fa6e909fe5fcdbf9b99adf9cd1d714905ae02e38329a4a58d4dc7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-879-pro",
+      "manufacturer": "QNAP",
+      "model": "TS-879 Pro",
+      "part_number": "TS-879-pro",
+      "family": "TS-87",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 13.98,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 101,
+            "allocated_draw": 101
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-879-pro.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-879-pro.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9e559cd7d2bf567d664b7b5f50fa55195a2311cfa4b75775497f0935132028f0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-879u-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-879U-RP",
+      "part_number": "TS-879U-RP",
+      "family": "TS-87",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 12.52,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "1000base-t",
+            "label": "1"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "1000base-t",
+            "label": "2"
+          },
+          {
+            "name": "Adapter 3",
+            "type": "1000base-t",
+            "label": "3"
+          },
+          {
+            "name": "Adapter 4",
+            "type": "1000base-t",
+            "label": "4"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-879U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-879U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "48e062d8bd8ea13974516cab1d6b24f12256a92ddd9897594dd05089d33731cc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-883xu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-883XU-RP",
+      "part_number": null,
+      "family": "TS-88",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "label": "2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "label": "3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "label": "4",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe1",
+            "position": "PCIe1",
+            "description": "PCIe Gen 2 x4 (PCH)"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2",
+            "description": "PCIe Gen 3 x8 (CPU)"
+          },
+          {
+            "name": "PCIe3",
+            "position": "PCIe3",
+            "description": "PCIe Gen 3 x4 (CPU)"
+          },
+          {
+            "name": "PCIe4",
+            "position": "PCIe4",
+            "description": "PCIe Gen 3 x4 (CPU) (preinstalled with a 10GbE network adapter)"
+          },
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-883XU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-883XU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "973179909ad8c5e146f7ed0fd6653c5e8090fa66cb4dcf041c215019838e66fc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-ec1280u",
+      "manufacturer": "QNAP",
+      "model": "TS-EC1280U",
+      "part_number": "TS-EC1280U",
+      "family": "TS-EC1280U",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 14.18,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 4",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-EC1280U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-EC1280U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "596611778ebc7b4693d3a15b9b1b18529d291615b729d5ebc1204788dad126cb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-h1277axu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-h1277AXU-RP",
+      "part_number": null,
+      "family": "TS-h1277AXU-RP",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 19.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "2.5GE-1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "2.5GE-2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "10GE-1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "10GE-2",
+            "type": "10gbase-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe-1",
+            "position": "PCIE1"
+          },
+          {
+            "name": "PCIe-2",
+            "position": "PCIE2"
+          },
+          {
+            "name": "PCIe-3",
+            "position": "PCIE3"
+          },
+          {
+            "name": "PCIe-4",
+            "position": "PCIE4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h1277AXU-RP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h1277AXU-RP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2bdf58dd1ca6fe0b28e727eac12ba7f03be85a162f4d5b2bf2815862d6f8d7cb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-h1886xu-rp",
+      "manufacturer": "QNAP",
+      "model": "TS-h1886XU-RP",
+      "part_number": "TS-h1886XU-RP",
+      "family": "TS-h1886XU-RP",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth5",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 550,
+            "allocated_draw": 118
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 550,
+            "allocated_draw": 118
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h1886XU-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h1886XU-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e35ba68fbe876150d7cd1fc6af411d35107174e11b1552f7b87cf21cfe1b783d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-ts-h765eu-8g",
+      "manufacturer": "QNAP",
+      "model": "TS-h765eU-8G",
+      "part_number": null,
+      "family": "TS-h765eU-8G",
+      "generation": null,
+      "category": "storage",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN1",
+            "type": "2.5gbase-t",
+            "label": "LAN1"
+          },
+          {
+            "name": "LAN2",
+            "type": "2.5gbase-t",
+            "label": "LAN2"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 150,
+            "description": "150W, 100-240V, AC"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "E1.S 1",
+            "position": "1"
+          },
+          {
+            "name": "E1.S 2",
+            "position": "2"
+          },
+          {
+            "name": "E1.S 3",
+            "position": "3"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "power_ports": 1,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h765eU-8G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TS-h765eU-8G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "acc0888c9e16916edc8f2183f50b444056f22954d02b275c6a5d5086e727a0cd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-tvs-1271u-rp",
+      "manufacturer": "QNAP",
+      "model": "TVS-1271U-RP",
+      "part_number": null,
+      "family": "TVS-12",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 16.14,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1",
+            "description": "PCIe Gen3 x8"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2",
+            "description": "PCIe Gen3 x4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-1271U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-1271U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "03400e7caa1dcb5605f790734b3e5e3d6108b2be72b6020e0457d4808c702c75",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-tvs-871u-rp",
+      "manufacturer": "QNAP",
+      "model": "TVS-871U-RP",
+      "part_number": null,
+      "family": "TVS-87",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "label": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "label": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-871U-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-871U-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "755d82bc248cadec1b0672ab34c6c3585af3e952a476c554a3db55cf526d57be",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-tvs-ec1580mu-sas-rp",
+      "manufacturer": "QNAP",
+      "model": "TVS-EC1580MU-SAS-RP",
+      "part_number": "TVS-EC1580MU-SAS-RP",
+      "family": "TVS-EC1580MU-SAS-RP",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 14.18,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Adapter 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Adapter 4",
+            "type": "1000base-t"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-EC1580MU-SAS-RP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/QNAP/TVS-EC1580MU-SAS-RP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "300259c6425692079f1dbb9e06f09c09cf89d2fdb1c68ae3ec6b38fedd00d499",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "qnap-ctl-es1686dc-2142it-64g",
+      "manufacturer": "QNAP",
+      "model": "CTL-ES1686DC-2142IT-64G",
+      "part_number": "CTL-ES1686DC-2142IT-64G",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.83,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/Ethernet port 1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "{module}/Ethernet port 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}/Ethernet port 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}/Ethernet port 4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}/Ethernet port 5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}/Ethernet port 6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}/Ethernet port 7",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "{module}/Service port",
+            "type": "rj-11"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "{module}/PCIe 3.0 x8 slot 1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "{module}/PCIe 3.0 x8 slot 2",
+            "position": "PCIe2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/CTL-ES1686DC-2142IT-64G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/CTL-ES1686DC-2142IT-64G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e559cc920c50d57d9e22c0e0c98f543b1cbdb59e81f733027a6bd345977872f1",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-lan-10g2sf-mlx",
+      "manufacturer": "QNAP",
+      "model": "LAN-10G2SF-MLX",
+      "part_number": "lan-10g2sf-mlx",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/Adapter 1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}/Adapter 2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/LAN-10G2SF-MLX.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/LAN-10G2SF-MLX.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9b8eb517eab23176599e8bd9e05fe17726d4facb2bbc20d477d65fc90f66a697",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-pwr-psu-770w-dt01",
+      "manufacturer": "QNAP",
+      "model": "PWR-PSU-770W-DT01",
+      "part_number": "PWR-PSU-770W-DT01",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.43,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "{module}/AC Input",
+            "type": "iec-60320-c14",
+            "maximum_draw": 770
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-770W-DT01.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-770W-DT01.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b38c9ea32e9927694d3470e3a59fe4b9a3cfd6291f9345a90d07a931d96775c2",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qnap-300w-single-power-supply",
+      "manufacturer": "QNAP",
+      "model": "QNAP 300W Single Power Supply",
+      "part_number": "PWR-PSU-300W-DT01",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 300
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-300W-DT01.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-300W-DT01.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9dbeaa0346bbeb71272747ab911f68bfc8b8409bc5341fc1a88ed9b023ed0a99",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qnap-800w-single-power-supply",
+      "manufacturer": "QNAP",
+      "model": "QNAP 800W Single Power Supply",
+      "part_number": "PWR-PSU-800W-DT01",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 800
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-800W-DT01.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/PWR-PSU-800W-DT01.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5c52107d307bc38e72f1d0393fad5c6679e734b5d5e3caf2e6172e4b1b870881",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qxg-100g2sf-e810",
+      "manufacturer": "QNAP",
+      "model": "QXG-100G2SF-E810",
+      "part_number": "qxg-100g2sf-e810",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/Adapter 1",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "{module}/Adapter 2",
+            "type": "100gbase-x-qsfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-100G2SF-E810.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-100G2SF-E810.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9266ac40cc02d0c2d5869da016e8a07487f27e58efc32ba3f8f87fbd4b3b5df6",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qxg-10g2sf-x710",
+      "manufacturer": "QNAP",
+      "model": "QXG-10G2SF-X710",
+      "part_number": "qxg-10g2sf-x710",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/Adapter 1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}/Adapter 2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-10G2SF-X710.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-10G2SF-X710.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "dbc3a30f7c03e713bbc8cef9a2d4bf24f8a4a69a21d12e11a0607496363a0b71",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qxg-10g2t",
+      "manufacturer": "QNAP",
+      "model": "QXG-10G2T",
+      "part_number": "qxg-10g2t",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/Adapter 1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "{module}/Adapter 2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-10G2T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-10G2T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d92238bcd29c65727766ab0bb0a63e7d5a3b1cd603112a5f34aadfbb7ae3d694",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qxg-es10g1t",
+      "manufacturer": "QNAP",
+      "model": "QXG-ES10G1T",
+      "part_number": null,
+      "module_class": "supervisor",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/1",
+            "type": "10gbase-t",
+            "description": "10Gbps/5Gbps/2.5Gbps/1Gbps/100Mbps"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-ES10G1T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXG-ES10G1T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "37391e2338d03661df4c30f735f71ca613490a4e16b686db99e4a7a41d096981",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qnap-qxp-12g2e",
+      "manufacturer": "QNAP",
+      "model": "QXP-12G2E",
+      "part_number": "sas-12g2e",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}/SAS 1",
+            "type": "other"
+          },
+          {
+            "name": "{module}/SAS 2",
+            "type": "other"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXP-12G2E.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/QNAP/QXP-12G2E.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e8a6b770670148c4b83070d14c8b7f54a1ff7b5adc6fc28765a7d5c6db02e4e4",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

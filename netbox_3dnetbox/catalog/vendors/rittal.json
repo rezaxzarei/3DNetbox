@@ -1,0 +1,1583 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Rittal",
+  "vendor_slug": "rittal",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Rittal"
+    }
+  ],
+  "known_gaps": [
+    "VX IT / TS IT cabinets and Liquid Cooling Package (LCP) units partially covered."
+  ],
+  "devices": [
+    {
+      "slug": "rittal-dk-7030000",
+      "manufacturer": "Rittal",
+      "model": "DK 7030000",
+      "part_number": "4028177659322",
+      "family": "DK",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.64,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx",
+            "poe_mode": "pse",
+            "poe_type": "type1-ieee802.3af"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "init0",
+            "type": "usb-mini-b",
+            "description": "Mini-USB console port (Type B) for initial configuration"
+          },
+          {
+            "name": "master",
+            "type": "usb-a",
+            "description": "USB master port"
+          },
+          {
+            "name": "serial",
+            "type": "rj-12",
+            "description": "Socket for accessory modules (GSM, ISDN or Display Units)"
+          },
+          {
+            "name": "can1",
+            "label": "CAN 1",
+            "type": "rj-45",
+            "description": "1st Controller Area Network communication port"
+          },
+          {
+            "name": "can2",
+            "label": "CAN 2",
+            "type": "rj-45",
+            "description": "2nd Controller Area Network communication port"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "power",
+            "type": "dc-terminal",
+            "maximum_draw": 48,
+            "description": "24V DC max. 2A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 5,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7fb340df6f0adc0ce29e4f4da237515b75b2e7f2e5f0fcf654b76543aa56ef2b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030010",
+      "manufacturer": "Rittal",
+      "model": "DK 7030010",
+      "part_number": "4028177659339",
+      "family": "DK",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx",
+            "poe_mode": "pse",
+            "poe_type": "type1-ieee802.3af"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "init0",
+            "type": "usb-mini-b",
+            "description": "Mini-USB console port (Type B) for initial configuration"
+          },
+          {
+            "name": "serial",
+            "type": "rj-12",
+            "description": "Socket for accessory modules (GSM, ISDN or Display Units)"
+          },
+          {
+            "name": "can",
+            "label": "CAN",
+            "type": "rj-45",
+            "description": "Controller Area Network communication port"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "power",
+            "type": "dc-terminal",
+            "maximum_draw": 48,
+            "description": "24V DC max. 2A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 3,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030010.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030010.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "66b2f5a5b7a27521b7f9e2080a40790428e1224eae86a0b63cce345b26c0a1b9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030040",
+      "manufacturer": "Rittal",
+      "model": "DK 7030040",
+      "part_number": "4028177659360",
+      "family": "DK",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.56,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "can1",
+            "label": "CAN 1",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "1st CAN BUS connection port"
+          },
+          {
+            "name": "can2",
+            "label": "CAN 2",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "2nd CAN BUS connection port"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030040.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030040.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "35db81b81b75de4414422be1fce8c7dab4d6de042b48a392ed6e2e144012bb96",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030050",
+      "manufacturer": "Rittal",
+      "model": "DK 7030050",
+      "part_number": "4028177659377",
+      "family": "DK",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.59,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "can1",
+            "label": "CAN 1",
+            "type": "rj-45",
+            "description": "1st CAN BUS connection port"
+          },
+          {
+            "name": "can2",
+            "label": "CAN 2",
+            "type": "rj-45",
+            "description": "2nd CAN BUS connection port"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "power",
+            "type": "iec-60320-c14",
+            "maximum_draw": 2300,
+            "description": "Input of 100 - 230 V, 10 A, 50/60 Hz"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "outlet1",
+            "type": "iec-60320-c13"
+          },
+          {
+            "name": "outlet2",
+            "type": "iec-60320-c13"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030050.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030050.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6f629af607729d1f0d63a7d9b0f54688b81cf6d44735031687cacd9a2ebb780b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030088",
+      "manufacturer": "Rittal",
+      "model": "DK 7030088",
+      "part_number": "4028177709423",
+      "family": "DK",
+      "generation": null,
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": "parent",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.54,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "device_bays": [
+          {
+            "name": "CMC III SU 1",
+            "description": "1st slot for CMC III device Unit"
+          },
+          {
+            "name": "CMC III SU 2",
+            "description": "2nd slot for CMC III device Unit"
+          },
+          {
+            "name": "CMC III SU 3",
+            "description": "3rd slot for CMC III device Unit"
+          }
+        ]
+      },
+      "component_counts": {
+        "device_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030088.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030088.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c4bf37d0aa1aca59f36f7a58a0ff01157e51672658801864a6e44513ca517bbf",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030110",
+      "manufacturer": "Rittal",
+      "model": "DK 7030110",
+      "part_number": "4028177659483",
+      "family": "DK",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.18,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "can1",
+            "label": "CAN 1",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "1st CAN BUS connection port"
+          },
+          {
+            "name": "can2",
+            "label": "CAN 2",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "2nd CAN BUS connection port"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030110.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030110.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9a4586a382da20ee765fac3c591bc1ca136369192784f88e9d5d0e7d9ce7d506",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7030111",
+      "manufacturer": "Rittal",
+      "model": "DK 7030111",
+      "part_number": "4028177659490",
+      "family": "DK",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.16,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "can1",
+            "label": "CAN 1",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "1st CAN BUS connection port"
+          },
+          {
+            "name": "can2",
+            "label": "CAN 2",
+            "type": "rj-45",
+            "_is_power_source": true,
+            "description": "2nd CAN BUS connection port"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030111.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7030111.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a971d081d732291443b7c6a909f7ae665323c0c8295ad8e51a3d1b5e8ea2cae5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-7240-210",
+      "manufacturer": "Rittal",
+      "model": "DK 7240-210",
+      "part_number": "4028177221161",
+      "family": "DK",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power 1",
+            "type": "iec-60320-c14"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "ita-f",
+            "power_port": "Power 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 7
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7240-210.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Rittal/DK-7240-210.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "eaf6256a05475f1754dee987b15f68cb34fe2061077c2bfe9fd388c8e8778f2f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "racks": [
+    {
+      "slug": "rittal-dk-5507-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5507.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 797.0,
+        "depth_mm": 824.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5507.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 545.0
+      },
+      "weight": {
+        "value_kg": 107.0,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5507.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5507.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "592e5f66ee0d4faa27b327f438047a42095aa128e0361bc2d3ae6b10c6ff48e7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5508-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5508.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 597.0,
+        "depth_mm": 1024.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5508.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 98.6,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5508.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5508.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "66d992333805c4823ae080ee7f7a21bcd601eb7849c91949d744b099e443a792",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5509-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5509.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 797.0,
+        "depth_mm": 1024.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5509.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 113.0,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5509.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5509.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "87813eb0c47e5364a133e582549c192c57cf4d48762a970d8447c120165bc810",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5510-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5510.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 597.0,
+        "depth_mm": 1224.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5510.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 103.2,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5510.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5510.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1d5e242621fd8df9bccaf74f5cf312a0e5c8b55110faa2c43d83be4b5201c0df",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5511-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5511.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 797.0,
+        "depth_mm": 1224.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5511.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 116.6,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5511.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5511.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bf287e9e7551a7576e1eb20fe636a54b1ee6ae7e2683c712735b98ad1fff384e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5512-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5512.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 797.0,
+        "depth_mm": 824.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5512.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 545.0
+      },
+      "weight": {
+        "value_kg": 111.8,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5512.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5512.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "78e153e4c66ceb39cc95c441b68b52ecc6571d2c686e928bb3789271f800cc12",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5513-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5513.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 597.0,
+        "depth_mm": 1024.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5513.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 95.4,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5513.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5513.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "203da73f3146b56848e5731aacac69205ed4c7dd67f09400ba0690086de6129d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5514-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5514.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 797.0,
+        "depth_mm": 1024.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5514.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 120.2,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5514.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5514.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "016a7e551315eacc5720ded382a2607ec43523bf7252e2f0c841fc3f362774b8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5515-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5515.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 597.0,
+        "depth_mm": 1224.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5515.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 120.2,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5515.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5515.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2ec623fb626dafc2a3e26d74b4d8174ec97e1400bae54e761e17aea0d3a74532",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5516-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5516.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 797.0,
+        "depth_mm": 1224.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5516.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 745.0
+      },
+      "weight": {
+        "value_kg": 124.0,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5516.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5516.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "59d083ba86fbc2611bbac8e0ab460276a3030f25e65d4ece98ddfdf704c40afe",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5530-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5530.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1999.0,
+        "width_mm": 597.0,
+        "depth_mm": 824.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5530.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 545.0
+      },
+      "weight": {
+        "value_kg": 93.4,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5530.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5530.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7e2ece9da97caa102603c4e0000f44a53c5ca782d1bbab5994c39781dc7da22d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-dk-5531-120",
+      "manufacturer": "Rittal",
+      "model": "DK 5531.120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2199.0,
+        "width_mm": 597.0,
+        "depth_mm": 824.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5531.120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 545.0
+      },
+      "weight": {
+        "value_kg": 96.2,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5531.120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/DK-5531.120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fa238e99e5d06ce5eea9321cf35ece2b11d7500737a3cb2e227729f8d1406ba9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-vx-it-5307124",
+      "manufacturer": "Rittal",
+      "model": "VX IT 5307.124",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2000.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5307.124.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 520.0
+      },
+      "weight": {
+        "value_kg": 94.12,
+        "status": "verified",
+        "max_load_kg": 800.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5307.124.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5307.124.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b497da2cb700ad8c1a793067118ce98eddb87a42136fb56a6d7943f282c68c06",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-vx-it-5312124",
+      "manufacturer": "Rittal",
+      "model": "VX IT 5312.124",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2200.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5312.124.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 520.0
+      },
+      "weight": {
+        "value_kg": 101.22,
+        "status": "verified",
+        "max_load_kg": 800.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5312.124.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5312.124.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "320247a77f2b7e33e28d8ab94a6e30a30f52e10ea71b36ff3e75c14dce48ad99",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-vx-it-5316-116",
+      "manufacturer": "Rittal",
+      "model": "VX IT 5316.116",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2200.0,
+        "width_mm": 800.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/vx-it-5316.116.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 720.0
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/vx-it-5316.116.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/vx-it-5316.116.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "56f0624d3652e72d9960c4cda92854e2dc8e8d3e88eccee99862c40ed6edb61f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-vx-it-5330123",
+      "manufacturer": "Rittal",
+      "model": "VX IT 5330.123",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2000.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5330.123.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 520.0
+      },
+      "weight": {
+        "value_kg": 76.4,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5330.123.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5330.123.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "502fecb8c0a1242b8ff48af6070e61a2268723a58d00c2ee4c99ddc585dfc6c8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rittal-vx-it-5331113",
+      "manufacturer": "Rittal",
+      "model": "VX IT 5331.113",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 47.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2200.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5331.113.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 520.0
+      },
+      "weight": {
+        "value_kg": 78.0,
+        "status": "verified",
+        "max_load_kg": 1500.0
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5331.113.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Rittal/VX-IT-5331.113.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0e12704159d2bb6549c2b497422de9d01f44a3beda3858b2853ac8f0673b2cef",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_bay_types": []
+}

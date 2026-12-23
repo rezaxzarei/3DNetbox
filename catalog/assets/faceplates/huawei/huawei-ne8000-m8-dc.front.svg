@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 265" width="884" height="265">
+  <title>Huawei NE8000 M8 DC (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="884" height="265" rx="4" fill="#1e2430" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="884" height="6" fill="#6366f1"/>
+  <rect x="2" y="6" width="28" height="255" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="854" y="6" width="28" height="255" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="66.2" r="3.2" fill="#0f172a"/>
+  <circle cx="868.0" cy="66.2" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="198.8" r="3.2" fill="#0f172a"/>
+  <circle cx="868.0" cy="198.8" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Huawei NE8000 M8 DC</text>
+  <text x="842" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">3U | FRONT | T2</text>
+  <rect x="42.0" y="34.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.8" y="72.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 1</text>
+  <rect x="243.5" y="34.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="341.2" y="72.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 2</text>
+  <rect x="445.0" y="34.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="542.8" y="72.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 3</text>
+  <rect x="646.5" y="34.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="744.2" y="72.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 4</text>
+  <rect x="42.0" y="109.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.8" y="147.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 5</text>
+  <rect x="243.5" y="109.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="341.2" y="147.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 6</text>
+  <rect x="445.0" y="109.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="542.8" y="147.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 7</text>
+  <rect x="646.5" y="109.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="744.2" y="147.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIC 8</text>
+  <rect x="42.0" y="184.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.8" y="222.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">IPU 9</text>
+  <rect x="243.5" y="184.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="341.2" y="222.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">IPU 10</text>
+  <rect x="445.0" y="184.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="542.8" y="222.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIU 11</text>
+  <rect x="646.5" y="184.0" width="195.5" height="69.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="744.2" y="222.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PIU 12</text>
+</svg>

@@ -1,0 +1,22 @@
+{% extends 'generic/object.html' %}
+
+{% block content %}
+<div class="row mb-3">
+  <div class="col col-md-6">
+    <div class="card">
+      <h2 class="card-header">3D Asset Record</h2>
+      <table class="table table-hover attr-table">
+        <tr><th scope="row">Name</th><td>{{ object.name }}</td></tr>
+        <tr><th scope="row">Slug</th><td><code>{{ object.slug }}</code></td></tr>
+        <tr><th scope="row">Kind</th><td>{{ object.get_asset_kind_display }}</td></tr>
+        <tr><th scope="row">Fidelity Tier</th><td>{{ object.fidelity_tier }}</td></tr>
+        <tr><th scope="row">License</th><td>{{ object.license }}</td></tr>
+        <tr><th scope="row">Redistributable</th><td>{{ object.get_redistributable_display }}</td></tr>
+        <tr><th scope="row">Local Upload</th><td>{{ object.is_local_upload|yesno:"Yes,No" }}</td></tr>
+        <tr><th scope="row">SHA-256</th><td><code>{{ object.sha256 }}</code></td></tr>
+        <tr><th scope="row">Triangles</th><td>{{ object.triangle_count }}</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

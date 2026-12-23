@@ -1,0 +1,2978 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Intel",
+  "vendor_slug": "intel",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Intel"
+    }
+  ],
+  "known_gaps": [
+    "Server systems and NIC module-types require dimension verification."
+  ],
+  "devices": [
+    {
+      "slug": "intel-cd1iv128mk",
+      "manufacturer": "Intel",
+      "model": "CD1IV128MK",
+      "part_number": null,
+      "family": "CD1",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.044,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "wlan0",
+            "type": "ieee802.11ac",
+            "description": "Intel Dual Band Wireless-AC 8265"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/CD1IV128MK.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/CD1IV128MK.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e455ded3d3a371717b9ea262db929bf21e5c1afd63de21df9afcbd4b1430fa98",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-h2312xxkr2",
+      "manufacturer": "Intel",
+      "model": "H2312XXKR2",
+      "part_number": null,
+      "family": "H23",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 21.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "label": "Power Supply 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "label": "Power Supply 2",
+            "position": "2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Node 1",
+            "label": "Compute Node 1"
+          },
+          {
+            "name": "Node 2",
+            "label": "Compute Node 2"
+          },
+          {
+            "name": "Node 3",
+            "label": "Compute Node 3"
+          },
+          {
+            "name": "Node 4",
+            "label": "Compute Node 4"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/H2312XXKR2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/H2312XXKR2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1c226160e61908d6da32a269666906bb851fe4d75bf92d2a136e83984b65f88d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-h2312xxlr2",
+      "manufacturer": "Intel",
+      "model": "H2312XXLR2",
+      "part_number": null,
+      "family": "H23",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 30.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "label": "Power Supply 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "label": "Power Supply 2",
+            "position": "2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Node 1",
+            "label": "Compute Node 1"
+          },
+          {
+            "name": "Node 2",
+            "label": "Compute Node 2"
+          },
+          {
+            "name": "Node 3",
+            "label": "Compute Node 3"
+          },
+          {
+            "name": "Node 4",
+            "label": "Compute Node 4"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/H2312XXLR2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/H2312XXLR2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "15b1fe30f0263f8fe04dd4dde528dbe18f3cbd91bb2161099dc2c9706752d342",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-hns2600tpr",
+      "manufacturer": "Intel",
+      "model": "HNS2600TPR",
+      "part_number": null,
+      "family": "HNS26",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "GigabitEthernet1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "GigabitEthernet2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "IPMI",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "QSFPPlus",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe Riser 1",
+            "label": "PCIe Riser 1",
+            "position": "1"
+          },
+          {
+            "name": "PCIe Riser 2",
+            "label": "PCIe Riser 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/HNS2600TPR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/HNS2600TPR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "27c0e3646d44aca4e44d90253b311d8c718718e2eb6dda3a87d27b79c47b2d52",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-nuc11pahi5",
+      "manufacturer": "Intel",
+      "model": "NUC11PAHi5",
+      "part_number": null,
+      "family": "NUC11",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.19,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "allocated_draw": 90,
+            "type": "dc-terminal"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC11PAHi5.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC11PAHi5.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e4ede8f1687d1fba5a21fb2dcb714a595615c887a5c7068787c08c21c3dec7f8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-nuc11tnbi5",
+      "manufacturer": "Intel",
+      "model": "NUC11TNBi5",
+      "part_number": null,
+      "family": "NUC11",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.64,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "dc-terminal"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC11TNBi5.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC11TNBi5.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4f8b39d7e53a114823a24a4f04a1f14105e62cdb19bfaa88eb88d439f8f48003",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-nuc8i3bek3",
+      "manufacturer": "Intel",
+      "model": "NUC8i3BEK3",
+      "part_number": null,
+      "family": "NUC8",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.19,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "allocated_draw": 90,
+            "type": "dc-terminal"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC8i3BEK3.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/NUC8i3BEK3.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "06989fbdf8e1379ba6d3826a8c83ea5a9667d1c6cf6c32cf2456267598dc5509",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-r1208wftysr",
+      "manufacturer": "Intel",
+      "model": "R1208WFTYSR",
+      "part_number": null,
+      "family": "R12",
+      "generation": null,
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 12.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Gig-E 1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Gig-E 2",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "IPMI",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Dedicated IPMI LAN port"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe-1 x16",
+            "position": "PCIe-1"
+          },
+          {
+            "name": "PCIe-2 x16",
+            "position": "PCIe-2"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R1208WFTYSR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R1208WFTYSR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "31215b3371969a0018b4b36b03702a3746598e965307477cbbaf715d13a14ef5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-r1304wftzsr",
+      "manufacturer": "Intel",
+      "model": "R1304WFTZSR",
+      "part_number": null,
+      "family": "R13",
+      "generation": null,
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 18.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Gig-E 1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Gig-E 2",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "IPMI",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Dedicated IPMI LAN port"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PCIe-1 x16",
+            "position": "PCIe-1"
+          },
+          {
+            "name": "PCIe-2 x16",
+            "position": "PCIe-2"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R1304WFTZSR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R1304WFTZSR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6fb6904ff52111dcfc6748fb550368a41559a82779f0d0a57b25c4b4edfb8cd6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-r2312wftzs",
+      "manufacturer": "Intel",
+      "model": "R2312WFTZS",
+      "part_number": null,
+      "family": "R23",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 23.35,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "GigabitEthernet1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "GigabitEthernet2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "IPMI",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2"
+          },
+          {
+            "name": "PCIe3",
+            "position": "PCIe3"
+          },
+          {
+            "name": "PCIe4",
+            "position": "PCIe4"
+          },
+          {
+            "name": "PCIe5",
+            "position": "PCIe5"
+          },
+          {
+            "name": "PCIe6",
+            "position": "PCIe6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R2312WFTZS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Intel/R2312WFTZS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4b26308920ade8c423345be5bcc78d7b3cd191606a5ecb60cefe80c9c4461549",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "intel-82599eb",
+      "manufacturer": "Intel",
+      "model": "82599EB",
+      "part_number": "JL82599EB",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/82599eb.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/82599eb.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "124c25ffbd7f15fa34e5e78ab2976e1ece900e21e71c49ea4eec0acbbc684d4f",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-axx1100pcrps",
+      "manufacturer": "Intel",
+      "model": "AXX1100PCRPS",
+      "part_number": null,
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "label": "1100W Common Redundant Power Supply AXX1100PCRPS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1100
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/AXX1100PCRPS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/AXX1100PCRPS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a0db5eb378c2c71366b7501273f949ece0ffc389e12f97d7969bb436bb766f70",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-axx1300tcrps",
+      "manufacturer": "Intel",
+      "model": "AXX1300TCRPS",
+      "part_number": null,
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "label": "1300W Common Redundant Power Supply AXX1300TCRPS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1300
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/AXX1300TCRPS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/AXX1300TCRPS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "73a930ee8a26bb8044bcae2c62ae4f91dd1783cf2ca1e0d2599f4dde5d25a368",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e1g44et",
+      "manufacturer": "Intel",
+      "model": "E1G44ET",
+      "part_number": null,
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/4",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E1G44ET.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E1G44ET.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "56a72327b6dcc212be39bdb4b6a5728f633f3a0dd2baaa4981bf043250dea4ed",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-2cqda2",
+      "manufacturer": "Intel",
+      "model": "E810-2CQDA2",
+      "part_number": "E810-2CQDA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-2CQDA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-2CQDA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1ab3428b07032fae1636689eebf23b252a553f17e347d037a0bfa80fd78bf126",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-cqda1",
+      "manufacturer": "Intel",
+      "model": "E810-CQDA1",
+      "part_number": "E810-CQDA1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "84113eec576d1689fe46eb5928c54985f5d43bb329284c82c6e65a604ac63e62",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-cqda2",
+      "manufacturer": "Intel",
+      "model": "E810-CQDA2",
+      "part_number": "E810-CQDA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5c06adff0bf32049433613468bb8f10f524f47ae740effb7c79882684456df9a",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-cqda2t",
+      "manufacturer": "Intel",
+      "model": "E810-CQDA2T",
+      "part_number": "E810-CQDA2T",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "100gbase-x-qsfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA2T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-CQDA2T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a0c714257e41569d6489f9f55347262641c99591a8127f030b2f6d68b84a5107",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-xxvda2",
+      "manufacturer": "Intel",
+      "model": "E810-XXVDA2",
+      "part_number": "E810-XXVDA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "13de65b25fcf6f296ec5fd99b161bcf4db3b0d4d533d7ae8f0c3b6fdc1ed0e5b",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-xxvda4",
+      "manufacturer": "Intel",
+      "model": "E810-XXVDA4",
+      "part_number": "E810-XXVDA4",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "72227511f55057656de9de4c7a7954b33905732e2f998764a3341573296659be",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-e810-xxvda4t",
+      "manufacturer": "Intel",
+      "model": "E810-XXVDA4T",
+      "part_number": "E810-XXVDA4T",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA4T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/E810-XXVDA4T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6383c55375732dad9fedaf3d24042e899d8bb82a333f79da0811e1f42106d6f7",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-fxx1600pcrps",
+      "manufacturer": "Intel",
+      "model": "FXX1600PCRPS",
+      "part_number": null,
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "label": "1600W Common Redundant Power Supply FXX1600PCRPS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1600
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/FXX1600PCRPS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/FXX1600PCRPS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ff5bae1cf90f690aaaef53f705679ed8f51be87a28fdcfa107c36658ba83fccb",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-fxx2130pcrps",
+      "manufacturer": "Intel",
+      "model": "FXX2130PCRPS",
+      "part_number": null,
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "label": "2130W AC Common Redundant Power Supply FXX2130PCRPS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 2130
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/FXX2130PCRPS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/FXX2130PCRPS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "076349acc2d24cfa8171c33f4dfe13fd2be58e605090a08ce1a9fe729594846e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-i350-t2",
+      "manufacturer": "Intel",
+      "model": "I350-T2",
+      "part_number": "I350-T2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "1000base-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I350-T2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I350-T2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3dc7b93f8cce8f0bdc9a137be54d5d06f37c5f45b5c408b54425431411eddb3b",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-i350-t4",
+      "manufacturer": "Intel",
+      "model": "I350-T4",
+      "part_number": "I350-T4",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "1000base-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I350-T4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I350-T4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2e9ff337038f4a83f5df6376674f9872168e922c087dd68569dec7ceea8a3b05",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-i710-t4l",
+      "manufacturer": "Intel",
+      "model": "I710-T4L",
+      "part_number": "I710-T4L",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "1000base-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "1000base-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I710-T4L.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/I710-T4L.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8dd9434a95d76bcab99ec008dac57c01bf0624e6b93ee6860e7f332e8afc6ebc",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x520-da1",
+      "manufacturer": "Intel",
+      "model": "X520-DA1",
+      "part_number": "X520-DA1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X520-DA1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X520-DA1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "aa01ed36b3e35571ba3f84d457b974acfa92421a2bc9f1802e3d3a8ca414407e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x520-da2",
+      "manufacturer": "Intel",
+      "model": "X520-DA2",
+      "part_number": "E10G42BTDA",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X520-DA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X520-DA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e9ae406d2665017ae9eabcbae9041e47febd17001b0c374eed314b1ac45beefb",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x540-t1",
+      "manufacturer": "Intel",
+      "model": "X540-T1",
+      "part_number": "X540-T1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X540-T1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X540-T1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "63e18ea73899713249b3b54c5703d41f04263b7ef83f0d25733516ca97aa1d28",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x540-t2",
+      "manufacturer": "Intel",
+      "model": "X540-T2",
+      "part_number": "X540-T2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X540-T2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X540-T2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "019712075043ece47af562f872b329092656eedf7396eaab1e270c1ff500e971",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x550-t1",
+      "manufacturer": "Intel",
+      "model": "X550-T1",
+      "part_number": "X550-T1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X550-T1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X550-T1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cfcc304e401dae5d73d2a53c3ac416813d779f4d9b207cb37beb3ec785f050c3",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x550-t2",
+      "manufacturer": "Intel",
+      "model": "X550-T2",
+      "part_number": "X550-T2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X550-T2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X550-T2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1d1a2315671f0a8716b701e886669fecc354d106286564f767ba2758460e6697",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x710-da2",
+      "manufacturer": "Intel",
+      "model": "X710-DA2",
+      "part_number": "X710-DA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-DA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-DA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4b47d3acc0dd8a7af7a1db8eb9b0dc0e31a4beab3705b5b36d528b5c33728ead",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x710-da4",
+      "manufacturer": "Intel",
+      "model": "X710-DA4",
+      "part_number": "X710-DA4",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-DA4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-DA4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "85e2358cb04754e8de722df04700d8fa606237bb635ac5f601ac520c81053260",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x710-t2l",
+      "manufacturer": "Intel",
+      "model": "X710-T2L",
+      "part_number": "X710-T2L",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T2L.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T2L.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e0a4f793fdf0de0b85dc9c62bf0be050ec5b1208446e0bb9b61e4587eeb1850c",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x710-t4",
+      "manufacturer": "Intel",
+      "model": "X710-T4",
+      "part_number": "X710-T4",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8f0c0ac007b9a5e843e29b46fef077f96f0550b9473302f3d8a237c97b18f976",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-x710-t4l",
+      "manufacturer": "Intel",
+      "model": "X710-T4L",
+      "part_number": "X710-T4L",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "10gbase-t",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T4L.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/X710-T4L.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "01f148c8560caad52a2f41e7b504296265c34bec749ca8bb5958520118fcb022",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-xl710-qda1",
+      "manufacturer": "Intel",
+      "model": "XL710-QDA1",
+      "part_number": "XL710-QDA1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "40gbase-x-qsfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XL710-QDA1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XL710-QDA1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ea9e1f13d6f9b2a51585610ac6cef05eb5ceca5e305030f0b22a6a7037d66b67",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-xl710-qda2",
+      "manufacturer": "Intel",
+      "model": "XL710-QDA2",
+      "part_number": "XL710-QDA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "40gbase-x-qsfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XL710-QDA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XL710-QDA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9de298ff752dd9c043c670567da7f2af302fd7bf2f0a750b08686086016edd6b",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-xxv710-da1",
+      "manufacturer": "Intel",
+      "model": "XXV710-DA1",
+      "part_number": "XXV710-DA1",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "66ab52f027784b9b30364745a03b62bdc0b5cc3442e729208a77e841730c0b38",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-xxv710-da2",
+      "manufacturer": "Intel",
+      "model": "XXV710-DA2",
+      "part_number": "XXV710-DA2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc5b8d8c9a2e227ae78af979eeea8f506cef36bc771f98b46c812e3b5e1d854c",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "intel-xxv710-da2t",
+      "manufacturer": "Intel",
+      "model": "XXV710-DA2T",
+      "part_number": "XXV710-DA2T",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28",
+            "mgmt_only": false
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA2T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Intel/XXV710-DA2T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4d8824ee52c0bb1abe09e0103aaf81b2b7414e250225a9e7f80a5b9d0570d232",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

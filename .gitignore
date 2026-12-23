@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Offline crawler / ingestion caches (never commit vendor downloads or raw upstream repos)
+.cache/
+*.tmp
+
+# OS / Editors / Local Secrets
+.DS_Store
+.vscode/
+.idea/
+.env
+docker/.env

@@ -1,0 +1,252 @@
+{
+  "sources_checked": [
+    {
+      "name": "Palo Alto Networks PA-400 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-400-hardware-reference/pa-400-firewall-specifications/physical-specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Palo Alto Networks PA-1400 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-1400-hardware-reference/pa-1400-series-specifications/physical-specs-pa-1400-series",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Palo Alto Networks PA-3400 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-3400-hardware-reference/pa-3400-series-specifications/physical-specs-pa-3400-series",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Palo Alto Networks PA-5200 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-5200-hardware-reference/pa-5200-series-firewall-specifications/pa-5200-series-physical-specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Palo Alto Networks PA-5400 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Palo Alto Networks PA-7000 Physical Specifications",
+      "url": "https://docs.paloaltonetworks.com/hardware/pa-7000-hardware-reference/pa-7000-series-firewall-specifications/pa-7000-series-firewall-physical-specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "palo-alto-networks-pa-440",
+      "dimensions_mm": {
+        "height_mm": 44.5,
+        "width_mm": 203.0,
+        "depth_mm": 223.5,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-400-hardware-reference/pa-400-firewall-specifications/physical-specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 2.27,
+        "status": "verified"
+      },
+      "notes": "Desktop/rack-kit 1U appliance (1.75 x 8.0 x 8.8 in), 5.0 lb (2.27 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-400 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-400-hardware-reference/pa-400-firewall-specifications/physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-1410",
+      "dimensions_mm": {
+        "height_mm": 43.2,
+        "width_mm": 434.9,
+        "depth_mm": 361.4,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-1400-hardware-reference/pa-1400-series-specifications/physical-specs-pa-1400-series",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 6.35,
+        "status": "verified"
+      },
+      "notes": "1RU (1.7 x 17.12 x 14.23 in), 14 lb (6.35 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-1400 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-1400-hardware-reference/pa-1400-series-specifications/physical-specs-pa-1400-series",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-3420",
+      "dimensions_mm": {
+        "height_mm": 43.2,
+        "width_mm": 434.9,
+        "depth_mm": 361.4,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-3400-hardware-reference/pa-3400-series-specifications/physical-specs-pa-3400-series",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.03,
+        "status": "verified"
+      },
+      "notes": "1RU (1.7 x 17.12 x 14.23 in), 15.5 lb (7.03 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-3400 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-3400-hardware-reference/pa-3400-series-specifications/physical-specs-pa-3400-series",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-5220",
+      "dimensions_mm": {
+        "height_mm": 133.3,
+        "width_mm": 438.1,
+        "depth_mm": 520.7,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5200-hardware-reference/pa-5200-series-firewall-specifications/pa-5200-series-physical-specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 20.87,
+        "status": "verified"
+      },
+      "notes": "3U (5.25 x 17.25 x 20.5-21.0 in), 46 lb (20.87 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-5200 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5200-hardware-reference/pa-5200-series-firewall-specifications/pa-5200-series-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-5410",
+      "dimensions_mm": {
+        "height_mm": 87.4,
+        "width_mm": 440.4,
+        "depth_mm": 571.5,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 15.88,
+        "status": "verified"
+      },
+      "notes": "2U (3.44 x 17.34 x 22.5 in), 35 lb (15.88 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-5400 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-5430",
+      "dimensions_mm": {
+        "height_mm": 87.4,
+        "width_mm": 440.4,
+        "depth_mm": 571.5,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 15.88,
+        "status": "verified"
+      },
+      "notes": "2U (3.44 x 17.34 x 22.5 in), 35 lb (15.88 kg).",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-5400 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "palo-alto-networks-pa-7080",
+      "dimensions_mm": {
+        "height_mm": 843.8,
+        "width_mm": 444.5,
+        "depth_mm": 626.4,
+        "status": "verified",
+        "source_url": "https://docs.paloaltonetworks.com/hardware/pa-7000-hardware-reference/pa-7000-series-firewall-specifications/pa-7000-series-firewall-physical-specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 78.47,
+        "status": "verified"
+      },
+      "notes": "19U modular firewall chassis (482.6 mm with ears, 685.0 mm depth with handles/posts); 78.47 kg base AC chassis.",
+      "provenance": [
+        {
+          "source_name": "Palo Alto PA-7000 Hardware Reference",
+          "source_url": "https://docs.paloaltonetworks.com/hardware/pa-7000-hardware-reference/pa-7000-series-firewall-specifications/pa-7000-series-firewall-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ]
+}

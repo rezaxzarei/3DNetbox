@@ -1,0 +1,186 @@
+{
+  "sources_checked": [
+    {
+      "name": "Huawei Info-Finder CE6881 Hardware Center",
+      "url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02353LHN&productModel=CE6881E-48S6CQ",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Huawei Info-Finder CE6885-48YS8CQ",
+      "url": "https://info.support.huawei.com/info-finder/search-center/en/enterprise/Switches/ce6885-48ys8cq-pid-257795345",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Huawei Info-Finder CE8850-64CQ-EI Hardware Center",
+      "url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02351RFF&productModel=CE8850-64CQ-EI",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Huawei NetEngine 8000 F1A Product Documentation",
+      "url": "https://info.support.huawei.com/network/ptmngsys/Web/OnlineCourse_NE/en/mooc_product.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Huawei NetEngine 8000 M8 Info-Finder",
+      "url": "https://info.support.huawei.com/info-finder/vue/en/enterprise/openSearch?keyword=CR8BM8BKPAC1",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "huawei-ce6881-48s6cq",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.8,
+        "status": "verified"
+      },
+      "notes": "CE6881-48S6CQ (02352QGF); dimensions marked UNVERIFIED pending exact non-E SKU official datasheet.",
+      "provenance": [
+        {
+          "source_name": "Huawei Info-Finder CE6881",
+          "source_url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02353LHN&productModel=CE6881E-48S6CQ",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "huawei-ce6885-48ys8cq",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 442.0,
+        "depth_mm": 420.0,
+        "status": "verified",
+        "source_url": "https://info.support.huawei.com/info-finder/search-center/en/enterprise/Switches/ce6885-48ys8cq-pid-257795345",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 8.55,
+        "status": "verified"
+      },
+      "notes": "1U basic depth 420.0 mm (446.5 mm max); ~8.55-9.2 kg full config (6.36 kg bare).",
+      "provenance": [
+        {
+          "source_name": "Huawei Info-Finder CE6885",
+          "source_url": "https://info.support.huawei.com/info-finder/search-center/en/enterprise/Switches/ce6885-48ys8cq-pid-257795345",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "huawei-ce8850-64cq-ei",
+      "dimensions_mm": {
+        "height_mm": 88.1,
+        "width_mm": 442.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02351RFF&productModel=CE8850-64CQ-EI",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 22.2,
+        "status": "verified"
+      },
+      "notes": "2U 64x 100G switch; 16.4-22.2 kg full configuration.",
+      "provenance": [
+        {
+          "source_name": "Huawei Info-Finder CE8850-64CQ-EI",
+          "source_url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02351RFF&productModel=CE8850-64CQ-EI",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "huawei-ne8000-f1a-8h20q",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 442.0,
+        "depth_mm": 420.0,
+        "status": "verified",
+        "source_url": "https://info.support.huawei.com/network/ptmngsys/Web/OnlineCourse_NE/en/mooc_product.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 8.75,
+        "status": "verified"
+      },
+      "notes": "1U router; 8.75 kg AC full config (8.4 kg DC, 6.3 kg base).",
+      "provenance": [
+        {
+          "source_name": "Huawei NetEngine 8000 F1A Docs",
+          "source_url": "https://info.support.huawei.com/network/ptmngsys/Web/OnlineCourse_NE/en/mooc_product.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "huawei-ne8000-m8-dc",
+      "dimensions_mm": {
+        "height_mm": 132.6,
+        "width_mm": 442.0,
+        "depth_mm": 220.0,
+        "status": "verified",
+        "source_url": "https://info.support.huawei.com/info-finder/vue/en/enterprise/openSearch?keyword=CR8BM8BKPAC1",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.8,
+        "status": "verified"
+      },
+      "notes": "3U ultra-shallow 220 mm depth modular router; 7.8 kg DC base chassis (up to 16.5-19 kg loaded).",
+      "provenance": [
+        {
+          "source_name": "Huawei NetEngine 8000 M8 Info-Finder",
+          "source_url": "https://info.support.huawei.com/info-finder/vue/en/enterprise/openSearch?keyword=CR8BM8BKPAC1",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2361 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Corning",
+  "vendor_slug": "corning",
+  "aliases": [
+    "Corning Optical Communications",
+    "EDGE",
+    "CCH",
+    "Centrix ODF"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Corning"
+    },
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-01U 1U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-01U dimensions (44 x 432 x 561 mm) and weight (5.4 kg)."
+    },
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-02U 2U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-02U dimensions (88 x 432 x 561 mm) and weight (8.6 kg)."
+    },
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-04U 4U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-04U dimensions (177 x 432 x 561 mm) and weight (14.5 kg)."
+    },
+    {
+      "name": "Corning EDGE Solutions Family Specification (LAN-2267-AEN)",
+      "url": "https://www.corning.com/catalog/coc/documents/solution-specifications/LAN-2267-AEN.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Corning eCatalog — EDGE Module ECM-UM12-05-93Q (OM4 12F LC Duplex to MTP)",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified 12 x 92 x 125 mm, OM4 50um multimode, 6x shuttered LC Duplex aqua front to pinned MTP rear."
+    },
+    {
+      "name": "Corning eCatalog — EDGE Module ECM-UM12-04-89G (OS2 12F LC Duplex to MTP)",
+      "url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified 12 x 90 x 125 mm, OS2 bend-improved single-mode, 6x shuttered LC Duplex blue front to pinned MTP rear."
+    }
+  ],
+  "known_gaps": [
+    "Centrix ODF frames and CCH/EDGE8 cassette variants partially covered."
+  ],
+  "devices": [
+    {
+      "slug": "corning-edge-01u",
+      "manufacturer": "Corning",
+      "model": "EDGE-01U",
+      "part_number": "EDGE-01U",
+      "family": "EDGE",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 5.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T3",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "01A",
+            "position": "01A"
+          },
+          {
+            "name": "01B",
+            "position": "01B"
+          },
+          {
+            "name": "01C",
+            "position": "01C"
+          },
+          {
+            "name": "01D",
+            "position": "01D"
+          },
+          {
+            "name": "02A",
+            "position": "02A"
+          },
+          {
+            "name": "02B",
+            "position": "02B"
+          },
+          {
+            "name": "02C",
+            "position": "02C"
+          },
+          {
+            "name": "02D",
+            "position": "02D"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 8
+      },
+      "pilot_item": true,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-01U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-01U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6ecb982bfd8760cc3c792c184b95d81e037a5651e35a74cb80f9be3ff6e2b0a1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-01U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "pilot_item",
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Pilot #6. Corning EDGE HD 1U high-density fiber housing (44 x 432 x 561 mm body excluding 19-in mounting ears; 5.4 kg net). Holds up to 8 EDGE modules/panels (96 fibers) on sliding trays."
+    },
+    {
+      "slug": "corning-edge-01u-sp",
+      "manufacturer": "Corning",
+      "model": "EDGE-01U-SP",
+      "part_number": "EDGE-01U-SP",
+      "family": "EDGE-01",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "01A",
+            "position": "01A"
+          },
+          {
+            "name": "01B",
+            "position": "01B"
+          },
+          {
+            "name": "01C",
+            "position": "01C"
+          },
+          {
+            "name": "01D",
+            "position": "01D"
+          },
+          {
+            "name": "02A",
+            "position": "02A"
+          },
+          {
+            "name": "02B",
+            "position": "02B"
+          },
+          {
+            "name": "02C",
+            "position": "02C"
+          },
+          {
+            "name": "02D",
+            "position": "02D"
+          },
+          {
+            "name": "03A",
+            "position": "03A"
+          },
+          {
+            "name": "03B",
+            "position": "03B"
+          },
+          {
+            "name": "03C",
+            "position": "03C"
+          },
+          {
+            "name": "03D",
+            "position": "03D"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-01U-SP.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-01U-SP.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b6c1db2088cd7675d9c271646e969f1b18961ad2aaefe96770bf4d5c5b26800e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-edge-02u",
+      "manufacturer": "Corning",
+      "model": "EDGE-02U",
+      "part_number": "EDGE-02U",
+      "family": "EDGE",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 8.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "01A",
+            "position": "01A"
+          },
+          {
+            "name": "01B",
+            "position": "01B"
+          },
+          {
+            "name": "01C",
+            "position": "01C"
+          },
+          {
+            "name": "01D",
+            "position": "01D"
+          },
+          {
+            "name": "02A",
+            "position": "02A"
+          },
+          {
+            "name": "02B",
+            "position": "02B"
+          },
+          {
+            "name": "02C",
+            "position": "02C"
+          },
+          {
+            "name": "02D",
+            "position": "02D"
+          },
+          {
+            "name": "03A",
+            "position": "03A"
+          },
+          {
+            "name": "03B",
+            "position": "03B"
+          },
+          {
+            "name": "03C",
+            "position": "03C"
+          },
+          {
+            "name": "03D",
+            "position": "03D"
+          },
+          {
+            "name": "04A",
+            "position": "04A"
+          },
+          {
+            "name": "04B",
+            "position": "04B"
+          },
+          {
+            "name": "04C",
+            "position": "04C"
+          },
+          {
+            "name": "04D",
+            "position": "04D"
+          },
+          {
+            "name": "05A",
+            "position": "05A"
+          },
+          {
+            "name": "05B",
+            "position": "05B"
+          },
+          {
+            "name": "05C",
+            "position": "05C"
+          },
+          {
+            "name": "05D",
+            "position": "05D"
+          },
+          {
+            "name": "06A",
+            "position": "06A"
+          },
+          {
+            "name": "06B",
+            "position": "06B"
+          },
+          {
+            "name": "06C",
+            "position": "06C"
+          },
+          {
+            "name": "06D",
+            "position": "06D"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-02U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-02U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "383093d92b2208de94fec506a2e3726e0386315f935c217c7261942a80f7a569",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-02U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Corning EDGE HD 2U high-density fiber housing (88 x 432 x 561 mm body excluding mounting ears; 8.6 kg net). Holds up to 24 EDGE modules/panels (288 fibers)."
+    },
+    {
+      "slug": "corning-edge-04u",
+      "manufacturer": "Corning",
+      "model": "EDGE-04U",
+      "part_number": "EDGE-04U",
+      "family": "EDGE",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 4.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 177.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "01A",
+            "position": "01A"
+          },
+          {
+            "name": "01B",
+            "position": "01B"
+          },
+          {
+            "name": "01C",
+            "position": "01C"
+          },
+          {
+            "name": "01D",
+            "position": "01D"
+          },
+          {
+            "name": "02A",
+            "position": "02A"
+          },
+          {
+            "name": "02B",
+            "position": "02B"
+          },
+          {
+            "name": "02C",
+            "position": "02C"
+          },
+          {
+            "name": "02D",
+            "position": "02D"
+          },
+          {
+            "name": "03A",
+            "position": "03A"
+          },
+          {
+            "name": "03B",
+            "position": "03B"
+          },
+          {
+            "name": "03C",
+            "position": "03C"
+          },
+          {
+            "name": "03D",
+            "position": "03D"
+          },
+          {
+            "name": "04A",
+            "position": "04A"
+          },
+          {
+            "name": "04B",
+            "position": "04B"
+          },
+          {
+            "name": "04C",
+            "position": "04C"
+          },
+          {
+            "name": "04D",
+            "position": "04D"
+          },
+          {
+            "name": "05A",
+            "position": "05A"
+          },
+          {
+            "name": "05B",
+            "position": "05B"
+          },
+          {
+            "name": "05C",
+            "position": "05C"
+          },
+          {
+            "name": "05D",
+            "position": "05D"
+          },
+          {
+            "name": "06A",
+            "position": "06A"
+          },
+          {
+            "name": "06B",
+            "position": "06B"
+          },
+          {
+            "name": "06C",
+            "position": "06C"
+          },
+          {
+            "name": "06D",
+            "position": "06D"
+          },
+          {
+            "name": "07A",
+            "position": "07A"
+          },
+          {
+            "name": "07B",
+            "position": "07B"
+          },
+          {
+            "name": "07C",
+            "position": "07C"
+          },
+          {
+            "name": "07D",
+            "position": "07D"
+          },
+          {
+            "name": "08A",
+            "position": "08A"
+          },
+          {
+            "name": "08B",
+            "position": "08B"
+          },
+          {
+            "name": "08C",
+            "position": "08C"
+          },
+          {
+            "name": "08D",
+            "position": "08D"
+          },
+          {
+            "name": "09A",
+            "position": "09A"
+          },
+          {
+            "name": "09B",
+            "position": "09B"
+          },
+          {
+            "name": "09C",
+            "position": "09C"
+          },
+          {
+            "name": "09D",
+            "position": "09D"
+          },
+          {
+            "name": "10A",
+            "position": "10A"
+          },
+          {
+            "name": "10B",
+            "position": "10B"
+          },
+          {
+            "name": "10C",
+            "position": "10C"
+          },
+          {
+            "name": "10D",
+            "position": "10D"
+          },
+          {
+            "name": "11A",
+            "position": "11A"
+          },
+          {
+            "name": "11B",
+            "position": "11B"
+          },
+          {
+            "name": "11C",
+            "position": "11C"
+          },
+          {
+            "name": "11D",
+            "position": "11D"
+          },
+          {
+            "name": "12A",
+            "position": "12A"
+          },
+          {
+            "name": "12B",
+            "position": "12B"
+          },
+          {
+            "name": "12C",
+            "position": "12C"
+          },
+          {
+            "name": "12D",
+            "position": "12D"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 48
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-04U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/EDGE-04U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "beff5b5c22c795ac86ef0f71fdaece70209b1cede98977fad26916a5094a5163",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-04U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Corning EDGE HD 4U high-density fiber housing (177 x 432 x 561 mm body excluding mounting ears; 14.5 kg net). Holds up to 48 EDGE modules/panels (576 fibers)."
+    },
+    {
+      "slug": "corning-edge-cch-01u",
+      "manufacturer": "Corning",
+      "model": "CCH-01U",
+      "part_number": "CCH-01U",
+      "family": "CCH-01",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.98,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/CCH-01U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/CCH-01U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3c1f3000ea237cf25c6ccee1a4a9c7c8f06b475c4d54e9d602b9747d52f375ec",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-maxcsv-02408-c001",
+      "manufacturer": "Corning",
+      "model": "MAXCSV-02408-C001",
+      "part_number": "MAXCSV-02408-C001",
+      "family": "MAXCSV-02",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "front_ports": [
+          {
+            "name": "1",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "8p8c",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "1",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "other",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "other",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "1",
+            "front_port_position": 1,
+            "rear_port": "1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "2",
+            "front_port_position": 1,
+            "rear_port": "2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "3",
+            "front_port_position": 1,
+            "rear_port": "3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "4",
+            "front_port_position": 1,
+            "rear_port": "4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "5",
+            "front_port_position": 1,
+            "rear_port": "5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "6",
+            "front_port_position": 1,
+            "rear_port": "6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "7",
+            "front_port_position": 1,
+            "rear_port": "7",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "8",
+            "front_port_position": 1,
+            "rear_port": "8",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "9",
+            "front_port_position": 1,
+            "rear_port": "9",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "10",
+            "front_port_position": 1,
+            "rear_port": "10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "11",
+            "front_port_position": 1,
+            "rear_port": "11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "12",
+            "front_port_position": 1,
+            "rear_port": "12",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "13",
+            "front_port_position": 1,
+            "rear_port": "13",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "14",
+            "front_port_position": 1,
+            "rear_port": "14",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "15",
+            "front_port_position": 1,
+            "rear_port": "15",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "16",
+            "front_port_position": 1,
+            "rear_port": "16",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "17",
+            "front_port_position": 1,
+            "rear_port": "17",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "18",
+            "front_port_position": 1,
+            "rear_port": "18",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "19",
+            "front_port_position": 1,
+            "rear_port": "19",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "20",
+            "front_port_position": 1,
+            "rear_port": "20",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "21",
+            "front_port_position": 1,
+            "rear_port": "21",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "22",
+            "front_port_position": 1,
+            "rear_port": "22",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "23",
+            "front_port_position": 1,
+            "rear_port": "23",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "24",
+            "front_port_position": 1,
+            "rear_port": "24",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 24,
+        "rear_ports": 24,
+        "port_mappings": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/MAXCSV-02408-C001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Corning/MAXCSV-02408-C001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "eae9c8912adbb415d8359452d2e8057bf87f866f250aaed9749a39c92e74efee",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "corning-cch-cp12-59",
+      "manufacturer": "Corning",
+      "model": "CCH-CP12-59",
+      "part_number": "CCH-CP12-59",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:01",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:02",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:03",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:04",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:05",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:06",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:07",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:08",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:09",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:10",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:11",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:12",
+            "type": "sc-upc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:01",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:02",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:03",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:04",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:05",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:06",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:07",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:08",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:09",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:10",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:11",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:12",
+            "type": "sc-upc",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:01",
+            "front_port_position": 1,
+            "rear_port": "{module}:01",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:02",
+            "front_port_position": 1,
+            "rear_port": "{module}:02",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:03",
+            "front_port_position": 1,
+            "rear_port": "{module}:03",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:04",
+            "front_port_position": 1,
+            "rear_port": "{module}:04",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:05",
+            "front_port_position": 1,
+            "rear_port": "{module}:05",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:06",
+            "front_port_position": 1,
+            "rear_port": "{module}:06",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:07",
+            "front_port_position": 1,
+            "rear_port": "{module}:07",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:08",
+            "front_port_position": 1,
+            "rear_port": "{module}:08",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:09",
+            "front_port_position": 1,
+            "rear_port": "{module}:09",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:10",
+            "front_port_position": 1,
+            "rear_port": "{module}:10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:11",
+            "front_port_position": 1,
+            "rear_port": "{module}:11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:12",
+            "front_port_position": 1,
+            "rear_port": "{module}:12",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 12,
+        "rear_ports": 12,
+        "port_mappings": 12
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/CCH-CP12-59.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/CCH-CP12-59.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b482829b74c7d4c29dfd1cfddd69d1751663d1aa111b361c76471b48493f7ffc",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-ecm-um-12-04-89g",
+      "manufacturer": "Corning",
+      "model": "ECM-UM-12-04-89G",
+      "part_number": "ECM-UM-12-04-89G",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 12.0,
+        "width_mm": 90.0,
+        "depth_mm": 125.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T3",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "lc",
+            "description": "Front Port 1 (Strands 1-2)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "lc",
+            "description": "Front Port 2 (Strands 3-4)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "lc",
+            "description": "Front Port 3 (Strands 5-6)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "lc",
+            "description": "Front Port 4 (Strands 7-8)",
+            "positions": 1
+          },
+          {
+            "name": "{module}5",
+            "type": "lc",
+            "description": "Front Port 5 (Strands 9-10)",
+            "positions": 1
+          },
+          {
+            "name": "{module}6",
+            "type": "lc",
+            "description": "Front Port 6 (Strands 11-12)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1-6",
+            "type": "mpo",
+            "positions": 6,
+            "description": "Rear Port MPO connector ports 1-6 (strands 1-12)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}5",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}6",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-04-89G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-04-89G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c602b917cee76a55bcece7fd6f26d347b62354ee0d29334832f5427f7838b7eb",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Corning eCatalog (ECM-UM12-04-89G)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Companion cassette for Pilot #6 EDGE-01U. 12-fiber OS2 bend-improved single-mode cassette (12 x 90 x 125 mm), 6x shuttered LC Duplex blue front to pinned MTP black rear."
+    },
+    {
+      "slug": "corning-ecm-um-12-05-93q",
+      "manufacturer": "Corning",
+      "model": "ECM-UM-12-05-93Q",
+      "part_number": "ECM-UM-12-05-93Q",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 12.0,
+        "width_mm": 92.0,
+        "depth_mm": 125.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T3",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "lc",
+            "description": "Front Port 1 (Strands 1-2)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "lc",
+            "description": "Front Port 2 (Strands 3-4)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "lc",
+            "description": "Front Port 3 (Strands 5-6)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "lc",
+            "description": "Front Port 4 (Strands 7-8)",
+            "positions": 1
+          },
+          {
+            "name": "{module}5",
+            "type": "lc",
+            "description": "Front Port 5 (Strands 9-10)",
+            "positions": 1
+          },
+          {
+            "name": "{module}6",
+            "type": "lc",
+            "description": "Front Port 6 (Strands 11-12)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1-6",
+            "type": "mpo",
+            "positions": 6,
+            "description": "Rear Port MPO connector ports 1-6 (strands 1-12)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}5",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}6",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93Q.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93Q.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9ebb21af2d4a0c148dfea1e991b56577dfb0f585c4b9e1c79160abf490da8e9e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Corning eCatalog (ECM-UM12-05-93Q)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Companion cassette for Pilot #6 EDGE-01U. 12-fiber OM4 50um multimode cassette (12 x 92 x 125 mm), 6x shuttered LC Duplex aqua front to pinned MTP aqua rear."
+    },
+    {
+      "slug": "corning-ecm-um-12-05-93t",
+      "manufacturer": "Corning",
+      "model": "ECM-UM-12-05-93T",
+      "part_number": "ECM-UM-12-05-93T",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "lc",
+            "description": "Front Port 1 (Strands 1-2)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "lc",
+            "description": "Front Port 2 (Strands 3-4)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "lc",
+            "description": "Front Port 3 (Strands 5-6)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "lc",
+            "description": "Front Port 4 (Strands 7-8)",
+            "positions": 1
+          },
+          {
+            "name": "{module}5",
+            "type": "lc",
+            "description": "Front Port 5 (Strands 9-10)",
+            "positions": 1
+          },
+          {
+            "name": "{module}6",
+            "type": "lc",
+            "description": "Front Port 6 (Strands 11-12)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1-6",
+            "type": "mpo",
+            "positions": 6,
+            "description": "Rear Port MPO connector ports 1-6 (strands 1-12)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}5",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}6",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "099dbde352ba3821e6ae0a2a7ae06dc440ca13cbbb0e1c2552222545eda4a53c",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-ecm-um-12-05-93v",
+      "manufacturer": "Corning",
+      "model": "ECM-UM-12-05-93V",
+      "part_number": "ECM-UM-12-05-93V",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "lc",
+            "description": "Front Port 1 (Strands 1-2)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "lc",
+            "description": "Front Port 2 (Strands 3-4)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "lc",
+            "description": "Front Port 3 (Strands 5-6)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "lc",
+            "description": "Front Port 4 (Strands 7-8)",
+            "positions": 1
+          },
+          {
+            "name": "{module}5",
+            "type": "lc",
+            "description": "Front Port 5 (Strands 9-10)",
+            "positions": 1
+          },
+          {
+            "name": "{module}6",
+            "type": "lc",
+            "description": "Front Port 6 (Strands 11-12)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1-6",
+            "type": "mpo",
+            "positions": 6,
+            "description": "Rear Port MPO connector ports 1-6 (strands 1-12)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}5",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}6",
+            "front_port_position": 1,
+            "rear_port": "{module}1-6",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93V.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM-12-05-93V.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3b82c07e6cb14af86b7f0db313d5fdfbd25206d2e2049367d6e765f3b050cabc",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-ecm-um08-04-e8gf-ull",
+      "manufacturer": "Corning",
+      "model": "ECM-UM08-04-E8GF-ULL",
+      "part_number": "ECM-UM08-04-E8GF-ULL",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "lc",
+            "description": "Front Port 1 (Strands 1, 12)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "lc",
+            "description": "Front Port 2 (Strands 2, 11)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "lc",
+            "description": "Front Port 3 (Strands 3, 10)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "lc",
+            "description": "Front Port 4 (Strands 4, 9)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1-4",
+            "type": "mpo",
+            "positions": 4,
+            "description": "Rear Port MPO connector ports 1-4 (strands 1-12)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1-4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}1-4",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}1-4",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}1-4",
+            "rear_port_position": 4
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 4,
+        "rear_ports": 1,
+        "port_mappings": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM08-04-E8GF-ULL.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/ECM-UM08-04-E8GF-ULL.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3090c55d518559023eec0df01900cb096a7476425069b1467b78994516280d21",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corning-edge-cp48-90",
+      "manufacturer": "Corning",
+      "model": "EDGE-CP48-90",
+      "part_number": "EDGE-CP48-90",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}1",
+            "type": "mpo",
+            "description": "Front Port MPO conector port 1 (Strands 1-12)",
+            "positions": 1
+          },
+          {
+            "name": "{module}2",
+            "type": "mpo",
+            "description": "Front Port MPO conector port 2 (Strands 13-24)",
+            "positions": 1
+          },
+          {
+            "name": "{module}3",
+            "type": "mpo",
+            "description": "Front Port MPO conector port 3 (Strands 25-36)",
+            "positions": 1
+          },
+          {
+            "name": "{module}4",
+            "type": "mpo",
+            "description": "Front Port MPO conector port 4 (Strands 37-48)",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}1",
+            "type": "mpo",
+            "positions": 1,
+            "description": "Rear Port MPO connector port 1 (Strands 1-12)"
+          },
+          {
+            "name": "{module}2",
+            "type": "mpo",
+            "positions": 1,
+            "description": "Rear Port MPO connector port 2 (strands 13-24)"
+          },
+          {
+            "name": "{module}3",
+            "type": "mpo",
+            "positions": 1,
+            "description": "Rear Port MPO connector port 3 (strands 25-36)"
+          },
+          {
+            "name": "{module}4",
+            "type": "mpo",
+            "positions": 1,
+            "description": "Rear Port MPO connector port 4 (strands 37-48)"
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}1",
+            "front_port_position": 1,
+            "rear_port": "{module}1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}2",
+            "front_port_position": 1,
+            "rear_port": "{module}2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}3",
+            "front_port_position": 1,
+            "rear_port": "{module}3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}4",
+            "front_port_position": 1,
+            "rear_port": "{module}4",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 4,
+        "rear_ports": 4,
+        "port_mappings": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/EDGE-CP48-90.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Corning/EDGE-CP48-90.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "65eb77d9b1e599799cc7a467772ee1b4a1eab969baa1cff93700d77263bb9cad",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

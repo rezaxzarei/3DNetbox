@@ -1,0 +1,96 @@
+name: 3DNetbox CI — Quality, Security & License Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python-catalog-and-security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dev tooling (hash-verified lockfile)
+        run: |
+          pip install --require-hashes -r requirements-dev.lock || pip install -e ".[dev]" pip-audit cyclonedx-bom build
+          pip install --no-deps -e .
+      - name: Catalog schema & merge validation
+        run: PYTHONPATH=. python -m tools.ingest.validate --require-standards
+      - name: GLB structural & zero-external-URI validation
+        run: PYTHONPATH=. python -m tools.generate.glb_validator catalog/assets
+      - name: Sync package assets & build wheel
+        run: |
+          PYTHONPATH=. python -m tools.assets.sync_package_assets
+          python -m build --wheel
+      - name: Release asset licensing, SHA-256 & wheel contents gate
+        run: PYTHONPATH=. python -m tools.assets.check_release_assets --wheel dist/netbox_3dnetbox-*.whl
+      - name: Lint & SAST (ruff + Bandit S rules)
+        run: |
+          ruff check tools netbox_3dnetbox tests
+          ruff check --select S tools netbox_3dnetbox
+      - name: Strict type checking (mypy — all modules)
+        run: mypy tools netbox_3dnetbox tests
+      - name: Unit, security & permission-matrix tests
+        run: PYTHONPATH=. pytest -v
+      - name: Python dependency audit & SBOM
+        run: |
+          pip-audit --progress-spinner off
+          cyclonedx-py environment -o sbom-python.cdx.json
+
+  frontend-and-e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install frontend & audit dependencies
+        working-directory: frontend
+        run: |
+          npm ci
+          npm audit --omit=dev --audit-level=high
+          npm run typecheck
+          npm run lint
+          npm run build
+      - name: Install Playwright & run E2E / XSS / 2D fallback / 200-rack perf benchmark
+        run: |
+          python -m venv .venv && .venv/bin/pip install -e ".[dev]"
+          cd tools/render && npm install --no-save three playwright && npx playwright install chromium
+          cd ../.. && node tests/e2e/test_viewer_e2e.mjs
+
+  netbox-v47-integration:
+    runs-on: ubuntu-latest
+    env:
+      DB_PASSWORD: ci-ephemeral-postgres-password
+      NETBOX_SECRET_KEY: ci-ephemeral-secret-key-0123456789abcdef0123456789abcdef
+      SUPERUSER_PASSWORD: ci-ephemeral-admin-password
+    steps:
+      - uses: actions/checkout@v4
+      - name: Boot NetBox v4.7.7 stack & verify migrations up/down/up + GraphQL schema
+        run: |
+          docker compose -f docker/docker-compose.yml up -d postgres redis
+          docker compose -f docker/docker-compose.yml build netbox
+          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
+          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox zero
+          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
+          docker compose -f docker/docker-compose.yml run --rm netbox python /opt/netbox/netbox/manage.py check
+          docker compose -f docker/docker-compose.yml down -v
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Inspur",
+  "vendor_slug": "inspur",
+  "aliases": [
+    "Inspur Information",
+    "IEIT Systems"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Inspur"
+    },
+    {
+      "name": "Inspur NF5180M6 Technical White Paper",
+      "url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5280M6 Product Specifications",
+      "url": "https://en.ieisystem.com/product/server/8405.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5280M7 Product Specifications",
+      "url": "https://en.ieisystem.com/product/server/11228.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5468M6 Product Specifications",
+      "url": "https://en.ieisystem.com/product/ai/9557.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5488A5 Product Specifications",
+      "url": "https://en.ieisystem.com/product/ai/9516.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Only 2 entries in devicetype-library; NF5180/NF5280/NF5468/NF5488 M5-M7 families require official datasheet expansion.",
+    "Legacy M4/M5 server generations (NF5180M5, NF5280M5) and newer M7/M8 AI systems (NF5688M6/M7, NF5468M7) remain to be added."
+  ],
+  "devices": [
+    {
+      "slug": "inspur-nf5180m6",
+      "manufacturer": "Inspur",
+      "model": "NF5180M6",
+      "part_number": "NF5180M6",
+      "family": "NF51",
+      "generation": "M6",
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.05,
+        "width_mm": 438.0,
+        "depth_mm": 780.0,
+        "status": "verified",
+        "source_url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 31.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "LAN1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "BMC",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "BMC/System Serial",
+            "type": "other"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU0",
+            "position": "PSU0"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "OCP3",
+            "position": "OCP3"
+          },
+          {
+            "name": "PCIe0",
+            "position": "PCIe0",
+            "label": "Left PCIe Riser-Card"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1",
+            "label": "Left PCIe Riser-Card"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2",
+            "label": "Right PCIe Riser-Card"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "console_ports": 1,
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Inspur/NF5180M6.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Inspur/NF5180M6.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4150ede49e9a97506c2434e5e2629ac900d19bec5a0cea348504087345159211",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "Inspur NF5180M6 Technical White Paper",
+          "source_url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Chassis without ears 43.05 x 438 x 780 mm (with ears 482 x 811.8 mm); full load weight < 31 kg."
+    },
+    {
+      "slug": "inspur-nf5280m6",
+      "manufacturer": "Inspur",
+      "model": "NF5280M6",
+      "part_number": null,
+      "family": "NF5280",
+      "generation": "M6",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.0,
+        "width_mm": 435.0,
+        "depth_mm": 780.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/server/8405.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 37.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/server/8405.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5280M6 Product Page",
+          "source_url": "https://en.ieisystem.com/product/server/8405.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Without mounting ears 87 x 435 x 780 mm (with ears 478.8 x 811.7 mm); max configured weight < 37.5 kg."
+    },
+    {
+      "slug": "inspur-nf5280m7",
+      "manufacturer": "Inspur",
+      "model": "NF5280M7",
+      "part_number": null,
+      "family": "NF5280",
+      "generation": "M7",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.0,
+        "width_mm": 435.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/server/11228.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 33.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/server/11228.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5280M7 Product Page",
+          "source_url": "https://en.ieisystem.com/product/server/11228.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Without mounting ears 87 x 435 x 800 mm (with ears 482.4 x 828.4 mm); full configuration <= 33 kg."
+    },
+    {
+      "slug": "inspur-nf5468m6",
+      "manufacturer": "Inspur",
+      "model": "NF5468M6",
+      "part_number": null,
+      "family": "NF5468",
+      "generation": "M6",
+      "category": "server",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 175.5,
+        "width_mm": 483.0,
+        "depth_mm": 830.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 85.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5468M6 Product Page",
+          "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U AI/GPU server; full load weight <= 85 kg."
+    },
+    {
+      "slug": "inspur-nf5488a5",
+      "manufacturer": "Inspur",
+      "model": "NF5488A5",
+      "part_number": null,
+      "family": "NF5488",
+      "generation": "A5",
+      "category": "server",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 175.35,
+        "width_mm": 448.0,
+        "depth_mm": 834.4,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 65.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5488A5 Product Page",
+          "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 8-GPU NVIDIA HGX A100 server; net weight ~62-65 kg."
+    },
+    {
+      "slug": "inspur-nf8260m6",
+      "manufacturer": "Inspur",
+      "model": "NF8260M6",
+      "part_number": "NF8260M6",
+      "family": "NF82",
+      "generation": null,
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "BMC",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "BMC Debug Serial Port",
+            "type": "other"
+          },
+          {
+            "name": "System Serial Port",
+            "type": "other"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU0",
+            "position": "Down"
+          },
+          {
+            "name": "PSU1",
+            "position": "Top"
+          },
+          {
+            "name": "OCP3",
+            "position": "OCP3"
+          },
+          {
+            "name": "PCIe0",
+            "position": "PCIe0",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe1",
+            "position": "PCIe1",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe2",
+            "position": "PCIe2",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe3",
+            "position": "PCIe3",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe4",
+            "position": "PCIe4",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe5",
+            "position": "PCIe5",
+            "label": "Motherboard"
+          },
+          {
+            "name": "PCIe6",
+            "position": "PCIe6",
+            "label": "PCIe riser module 0"
+          },
+          {
+            "name": "PCIe7",
+            "position": "PCIe7",
+            "label": "PCIe riser module 0"
+          },
+          {
+            "name": "PCIe8",
+            "position": "PCIe8",
+            "label": "PCIe riser module 0"
+          },
+          {
+            "name": "PCIe9",
+            "position": "PCIe9",
+            "label": "PCIe riser module 1"
+          },
+          {
+            "name": "PCIe10",
+            "position": "PCIe10",
+            "label": "PCIe riser module 1"
+          },
+          {
+            "name": "PCIe11",
+            "position": "PCIe11",
+            "label": "PCIe riser module 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 2,
+        "module_bays": 15
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Inspur/NF8260M6.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Inspur/NF8260M6.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "13e01264225d94fe6c3a6475f13809cf6ec9db730b73113e66809c71a577cc5e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

@@ -1,0 +1,5897 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "SonicWall",
+  "vendor_slug": "sonicwall",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: SonicWall"
+    }
+  ],
+  "known_gaps": [
+    "mm dimensions require datasheet verification."
+  ],
+  "devices": [
+    {
+      "slug": "sonicwall-nsa-220",
+      "manufacturer": "SonicWall",
+      "model": "NSa 220",
+      "part_number": "NSA220",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.885,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC",
+            "type": "dc-terminal",
+            "maximum_draw": 15
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa220.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa220.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "aef469e6c3a212a900738fe4bedde0964dcbd84825427346c7b0a610025ce45d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-2650",
+      "manufacturer": "SonicWall",
+      "model": "NSa 2650",
+      "part_number": "NSA2650",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X13",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X14",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X15",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X16",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X17",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X18",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X19",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 21,
+        "console_ports": 1,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa2650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa2650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a6fdd86e3f6b98314e6b71ef7e4de2aeafabad8b9770afcef8f3845bdbc11d96",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-2700",
+      "manufacturer": "SonicWall",
+      "model": "NSa 2700",
+      "part_number": "NSA2700",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X18",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 20,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa2700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa2700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ac282cb3df8c9e61013dd527420f8c229285ce85a5c07a7fdcbe26efa8bb3008",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-3650",
+      "manufacturer": "SonicWall",
+      "model": "NSa 3650",
+      "part_number": "NSA3650",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X13",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X14",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X15",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X16",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X17",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X18",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X19",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X25",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 27,
+        "console_ports": 1,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa3650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa3650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "be20c9b45d68409a9dc5c111c5275e940bfee5c687e63e9c2757256bca8b2514",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-3700",
+      "manufacturer": "SonicWall",
+      "model": "NSa 3700",
+      "part_number": "NSA3700",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X24",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X25",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X26",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X27",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X33",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 35,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa3700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa3700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc764f1bb0971ddef93350c3d6c4920f3afb7a21b98e39648d2a6bbdd3d932c9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-4650",
+      "manufacturer": "SonicWall",
+      "model": "NSa 4650",
+      "part_number": "NSA4650",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X17",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X18",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X19",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X25",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 27,
+        "console_ports": 1,
+        "module_bays": 5
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa4650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa4650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "be43fd498426dc5977e7e0d11fd79ea9074b07c7ddb17478baa28fe1739742a7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-4700",
+      "manufacturer": "SonicWall",
+      "model": "NSa 4700",
+      "part_number": "NSA4700",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X29",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 31,
+        "console_ports": 1,
+        "module_bays": 5
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa4700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa4700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7d7af9bb9d5014eefd7fb56c848251ebfa011540ddaa50ad7280ed8ee5d79769",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-5650",
+      "manufacturer": "SonicWall",
+      "model": "NSa 5650",
+      "part_number": "NSA5650",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X17",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X18",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X19",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X26",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X27",
+            "type": "10gbase-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 29,
+        "console_ports": 1,
+        "module_bays": 5
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa5650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa5650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f30e821e2832feb51c913ed8f251997b39fa1df29213a514aaad5987a2fa42c0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-5700",
+      "manufacturer": "SonicWall",
+      "model": "NSa 5700",
+      "part_number": "NSA5700",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X24",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X25",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X31",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 33,
+        "console_ports": 1,
+        "module_bays": 5
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa5700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa5700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4712cd40170e0300e747f0917966a1e29f12561ad3335c452280404ec3a2e455",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nsa-6700",
+      "manufacturer": "SonicWall",
+      "model": "NSa 6700",
+      "part_number": "NSA6700",
+      "family": "NSa",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X17",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X18",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X19",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X32",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "X33",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan 3",
+            "position": "3"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 35,
+        "console_ports": 1,
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa6700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSa6700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "df689a5626e910a1b0b6c6c44f7b16d9f87621b9e2b8ce107b276a41fd8b333f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nssp-13700",
+      "manufacturer": "SonicWall",
+      "model": "NSsp 13700",
+      "part_number": "NSSP13700",
+      "family": "NSsp",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X16",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X17",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X18",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X19",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "X20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "X32",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X33",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan 3",
+            "position": "3"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 35,
+        "console_ports": 1,
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSsp13700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSsp13700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5fd32a7ac49a47a6eaafa22dcbc056bf334243dcbd61bb6c77c056d455a8cc55",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-nssp-15700",
+      "manufacturer": "SonicWall",
+      "model": "NSsp 15700",
+      "part_number": "NSSP15700",
+      "family": "NSsp",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "X0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X16",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "X17",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "X18",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "X19",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "X20",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X21",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X22",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X23",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X24",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "X25",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Expansion Module",
+            "position": "1"
+          },
+          {
+            "name": "Fan 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 27,
+        "console_ports": 1,
+        "module_bays": 5
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSsp15700.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/NSsp15700.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "be5118b53951edc5285af8988c07f6c65b224398ecc3af6b975579aa356e9e5f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-soho",
+      "manufacturer": "SonicWall",
+      "model": "SOHO",
+      "part_number": "SOHO",
+      "family": "SOHO",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/SOHO.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/SOHO.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cd11158420c4aab760bb7827fd993181d4833e2bd6c45e35663b280f324ea280",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-sohow",
+      "manufacturer": "SonicWall",
+      "model": "SOHOW",
+      "part_number": "SOHOW",
+      "family": "SOHOW",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11n"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/SOHOW.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/SOHOW.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "dece3e6bbad9d719b70221f2882ab31378897d0e94cb69a54cb0b09772028685",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz250",
+      "manufacturer": "SonicWall",
+      "model": "TZ250",
+      "part_number": "TZ250",
+      "family": "TZ25",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ250.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ250.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e23fc1ebca8acd86605b0ba2be0c72f72e646daab9a1ae43e8780b19062210cf",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz250w",
+      "manufacturer": "SonicWall",
+      "model": "TZ250W",
+      "part_number": "TZ250W",
+      "family": "TZ25",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11n"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ250W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ250W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3cb9febae2edccbdefea166de08bc7f47c9ecd967ffba905886e87735779b8dc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz270",
+      "manufacturer": "SonicWall",
+      "model": "TZ270",
+      "part_number": "TZ270",
+      "family": "TZ27",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ270.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ270.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4e0bbbe453349b3dc7006da87a4f2a59810f3b5b99a1ce7b2f02ef4f2e90500b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz270w",
+      "manufacturer": "SonicWall",
+      "model": "TZ270W",
+      "part_number": "TZ270W",
+      "family": "TZ27",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ270W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ270W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2c6cc79fcc2a97d69ffcdbea69acae6bc65c1c0a8db14a455a66d271b49137d3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz300",
+      "manufacturer": "SonicWall",
+      "model": "TZ300",
+      "part_number": "TZ300",
+      "family": "TZ30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c926ac6ff8324a1319fcc8f01bb6005f9f6ff09b5b03107cfd15fa7d5ef9d912",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz300p",
+      "manufacturer": "SonicWall",
+      "model": "TZ300P",
+      "part_number": "TZ300P",
+      "family": "TZ30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 65
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7cd473b5bed6a03fa34d926cdf793738a6d9ee971c9bbd6ddc15513ec4ddac49",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz300w",
+      "manufacturer": "SonicWall",
+      "model": "TZ300W",
+      "part_number": "TZ300W",
+      "family": "TZ30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ300W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6847973a63ad387d7259555dc4858c3b964baf873b898be3f6a1821e2d177b31",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz350",
+      "manufacturer": "SonicWall",
+      "model": "TZ350",
+      "part_number": "TZ350",
+      "family": "TZ35",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ350.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ350.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "efb46c2773ad9eed965252f4e406ea02e63487869d093bdb3d1f47c078c6b4fa",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz350w",
+      "manufacturer": "SonicWall",
+      "model": "TZ350W",
+      "part_number": "TZ350W",
+      "family": "TZ35",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ350W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ350W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f37c4e9756baad3afb5932e1723b1ff47ce6267dd4c7c51a28988affa0f8deb7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz370",
+      "manufacturer": "SonicWall",
+      "model": "TZ370",
+      "part_number": "TZ370",
+      "family": "TZ37",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ370.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ370.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "85eaa75f46ab802de01966820955a381f85c80115b603add83dabc35ff2e07c9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz370w",
+      "manufacturer": "SonicWall",
+      "model": "TZ370W",
+      "part_number": "TZ370W",
+      "family": "TZ37",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ370W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ370W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d50cd99057ec9135096ae3689be59e17608264d0c33a53755726b8580cb63af5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz400",
+      "manufacturer": "SonicWall",
+      "model": "TZ400",
+      "part_number": "TZ400",
+      "family": "TZ40",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d1e85f14fe4cad178acdbf878e2a9f2e5d086d4b562f9111830a1bfd0a0ecf47",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz400w",
+      "manufacturer": "SonicWall",
+      "model": "TZ400W",
+      "part_number": "TZ400W",
+      "family": "TZ40",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 24
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ400W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ400W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d11d8dfdb54d7c91dd414427c040fe58d6dc4b0cc6bfb722506a29d36164666e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz470",
+      "manufacturer": "SonicWall",
+      "model": "TZ470",
+      "part_number": "TZ470",
+      "family": "TZ47",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ470.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ470.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6d851036cd3c5d799442fb30081bdc462d6216c51cbe777a486482652fec743f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz470w",
+      "manufacturer": "SonicWall",
+      "model": "TZ470W",
+      "part_number": "TZ470W",
+      "family": "TZ47",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ470W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ470W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d75d5e29fa62241d6fca28e8b42051d20cbca2591318a53b4bce8ac00e7cd1e2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz500",
+      "manufacturer": "SonicWall",
+      "model": "TZ500",
+      "part_number": "TZ500",
+      "family": "TZ50",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ500.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ500.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "775b67f42ff9212f0bf38366fce5368df174ef8b25f3249c7ee96f08afc4fd3b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz500w",
+      "manufacturer": "SonicWall",
+      "model": "TZ500W",
+      "part_number": "TZ500W",
+      "family": "TZ50",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ500W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ500W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "56cb5f62cde15cdfb6fd0c796c7dd7d98567cbe77590594d87c88ee326c1454d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz570",
+      "manufacturer": "SonicWall",
+      "model": "TZ570",
+      "part_number": "TZ570",
+      "family": "TZ57",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "efc45ce5c81deee298e7966ca2dec9780d4a1be4134638a6a24251bd13f0b7b2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz570p",
+      "manufacturer": "SonicWall",
+      "model": "TZ570P",
+      "part_number": "TZ570P",
+      "family": "TZ57",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 180
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 180
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "aab5942dc69c45c60bfd32d08adf4b4c08d44e36ddef534b818042eb58c2f19d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz570w",
+      "manufacturer": "SonicWall",
+      "model": "TZ570W",
+      "part_number": "TZ570W",
+      "family": "TZ57",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "W0",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570W.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ570W.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f484a70385e6c421db6c0204c5f41003307347944476b3495b89de3439815d20",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz600",
+      "manufacturer": "SonicWall",
+      "model": "TZ600",
+      "part_number": "TZ600",
+      "family": "TZ60",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "275aabaa9f07a01c01643db416bbfb29af7045c50615a7c7d8be30385d0f49ae",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz600p",
+      "manufacturer": "SonicWall",
+      "model": "TZ600P",
+      "part_number": "TZ600P",
+      "family": "TZ60",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X9",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 180
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ600P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ600P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "88c2edb93e154308c98082bcaa9e28d43bc8ea732cf98188ac8b087791786ca4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-tz670",
+      "manufacturer": "SonicWall",
+      "model": "TZ670",
+      "part_number": "TZ670",
+      "family": "TZ67",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "X0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "X8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "X9",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          },
+          {
+            "name": "PSU 2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ670.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/SonicWall/TZ670.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9af16df8b801a9a7b26da11567b7bbf2a4a2555aed14eddf0d41aadea2209e23",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "sonicwall-01-ssc-0019",
+      "manufacturer": "SonicWall",
+      "model": "01-SSC-0019",
+      "part_number": "01-SSC-0019",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 350
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/01-SSC-0019.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/01-SSC-0019.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3f28a78cd127dcda823c333296d937cd5a7ad5c6703d5c96dfd763c16e54c885",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-01-ssc-1215",
+      "manufacturer": "SonicWall",
+      "model": "01-SSC-1215",
+      "part_number": "01-SSC-1215",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 350
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/01-SSC-1215.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/01-SSC-1215.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "527ea67a4114a1288386d31ffb0838fb550eda592b6f65c081c347b9864286c7",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-3078",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-3078",
+      "part_number": "02-SSC-3078",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 60
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3078.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3078.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e4655ab0d33bf0c301ecaf07635bf2b98b9e2b7cd9f746a908110ac8111d063e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-3114",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-3114",
+      "part_number": "02-SSC-3114",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3114.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3114.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc271d4f7bf32bd3889ffa1de7cc9119b455b32f41f0cff686869b5d2e1b2e0e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-3115",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-3115",
+      "part_number": "02-SSC-3115",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3115.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3115.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e9c9b3d61797f6fb11183567fa7726c03c0f04cda1a22fa22aaf6f18fc97e038",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-3116",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-3116",
+      "part_number": "02-SSC-3116",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3116.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3116.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4173adb0314f80dc931bff961055aa1e648e11342655606efabff7bf008244c1",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-3117",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-3117",
+      "part_number": "02-SSC-3117",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3117.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-3117.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "dd8c2db643703eba1bad59dcd5be8ce1dbb8d3340abb2eb55faf073815d4e22e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-8060",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-8060",
+      "part_number": "02-SSC-8060",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 90
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8060.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8060.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8d2e5ef2f185d94ce9784f42f33a3c83267787617c10c41db95befecf4c00041",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-8061",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-8061",
+      "part_number": "02-SSC-8061",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 120
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8061.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8061.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8a1d2512e185448969682bd6744f828e03d74e94ff6cbae2c4d6c612b533013d",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-8893",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-8893",
+      "part_number": "02-SSC-8893",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8893.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8893.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b8059297c99dc2889edf7fc21e6ddc66f72f0efd447a94ab44b3274a927c8901",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sonicwall-02-ssc-8894",
+      "manufacturer": "SonicWall",
+      "model": "02-SSC-8894",
+      "part_number": "02-SSC-8894",
+      "module_class": "other",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8894.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/SonicWall/02-SSC-8894.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ef8409c732528a552607e59e0e9efabbedf44d1cc34add9b584510ec6e6894ef",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

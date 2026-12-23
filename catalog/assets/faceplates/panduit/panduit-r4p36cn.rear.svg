@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 207 747" width="207" height="747">
+  <title>Panduit R4P36CN (45U) (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="207" height="747" rx="4" fill="#181b20" stroke="#475569" stroke-width="2"/>
+  <text x="103.5" y="18" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10">Panduit R4P36CN (45U)</text>
+  <rect x="16" y="26" width="12" height="691.0" fill="#334155"/>
+  <rect x="179" y="26" width="12" height="691.0" fill="#334155"/>
+  <rect x="28" y="26" width="151" height="691.0" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <line x1="28" y1="701.6" x2="179" y2="701.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="686.3" x2="179" y2="686.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="670.9" x2="179" y2="670.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="655.6" x2="179" y2="655.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="640.2" x2="179" y2="640.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="624.9" x2="179" y2="624.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="609.5" x2="179" y2="609.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="594.2" x2="179" y2="594.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="578.8" x2="179" y2="578.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="563.4" x2="179" y2="563.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="548.1" x2="179" y2="548.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="532.7" x2="179" y2="532.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="517.4" x2="179" y2="517.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="502.0" x2="179" y2="502.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="486.7" x2="179" y2="486.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="471.3" x2="179" y2="471.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="456.0" x2="179" y2="456.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="440.6" x2="179" y2="440.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="425.2" x2="179" y2="425.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="409.9" x2="179" y2="409.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="394.5" x2="179" y2="394.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="379.2" x2="179" y2="379.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="363.8" x2="179" y2="363.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="348.5" x2="179" y2="348.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="333.1" x2="179" y2="333.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="317.8" x2="179" y2="317.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="302.4" x2="179" y2="302.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="287.0" x2="179" y2="287.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="271.7" x2="179" y2="271.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="256.3" x2="179" y2="256.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="241.0" x2="179" y2="241.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="225.6" x2="179" y2="225.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="210.3" x2="179" y2="210.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="194.9" x2="179" y2="194.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="179.6" x2="179" y2="179.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="164.2" x2="179" y2="164.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="148.8" x2="179" y2="148.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="133.5" x2="179" y2="133.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="118.1" x2="179" y2="118.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="102.8" x2="179" y2="102.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="87.4" x2="179" y2="87.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="72.1" x2="179" y2="72.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="56.7" x2="179" y2="56.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="41.4" x2="179" y2="41.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="26.0" x2="179" y2="26.0" stroke="#1e293b" stroke-width="0.8"/>
+</svg>

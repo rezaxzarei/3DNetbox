@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 87" width="868" height="87">
+  <title>Dell PowerSwitch S5248F-ON (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="868" height="87" rx="4" fill="#1f2937" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="868" height="6" fill="#10b981"/>
+  <rect x="2" y="6" width="27" height="77" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="839" y="6" width="27" height="77" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="15.5" cy="21.8" r="3.2" fill="#0f172a"/>
+  <circle cx="852.5" cy="21.8" r="3.2" fill="#0f172a"/>
+  <circle cx="15.5" cy="65.2" r="3.2" fill="#0f172a"/>
+  <circle cx="852.5" cy="65.2" r="3.2" fill="#0f172a"/>
+  <text x="41" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Dell PowerSwitch S5248F-ON</text>
+  <text x="827" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">1U | REAR | T2</text>
+  <rect x="41.0" y="34.0" width="36.0" height="28.0" rx="2" fill="#0f172a" stroke="#facc15" stroke-width="1.3"/>
+  <rect x="81.0" y="34.0" width="36.0" height="28.0" rx="2" fill="#0f172a" stroke="#facc15" stroke-width="1.3"/>
+</svg>

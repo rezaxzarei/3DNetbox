@@ -1,0 +1,18 @@
+{% extends 'generic/object.html' %}
+
+{% block content %}
+<div class="row mb-3">
+  <div class="col col-md-6">
+    <div class="card">
+      <h2 class="card-header">3D Room Layout</h2>
+      <table class="table table-hover attr-table">
+        <tr><th scope="row">Name</th><td>{{ object.name }}</td></tr>
+        <tr><th scope="row">Site</th><td><a href="{{ object.site.get_absolute_url }}">{{ object.site }}</a></td></tr>
+        <tr><th scope="row">Location</th><td>{% if object.location %}<a href="{{ object.location.get_absolute_url }}">{{ object.location }}</a>{% else %}&mdash;{% endif %}</td></tr>
+        <tr><th scope="row">Dimensions (W x D x H)</th><td>{{ object.width_mm }} x {{ object.depth_mm }} x {{ object.ceiling_height_mm }} mm</td></tr>
+        <tr><th scope="row">Raised Floor</th><td>{{ object.raised_floor_height_mm }} mm (tile pitch {{ object.tile_pitch_mm }} mm)</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

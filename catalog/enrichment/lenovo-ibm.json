@@ -1,0 +1,260 @@
+{
+  "sources_checked": [
+    {
+      "name": "Lenovo Press ThinkSystem SR630 V3 Product Guide",
+      "url": "https://lenovopress.lenovo.com/lp1600.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Lenovo Press ThinkSystem SR650 V3 Product Guide",
+      "url": "https://lenovopress.lenovo.com/lp1601-thinksystem-sr650-v3-server",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Lenovo Press ThinkSystem SR675 V3 Product Guide",
+      "url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Lenovo Press IBM System x3650 M4 Product Guide",
+      "url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Lenovo Press IBM System x3550 M4 Product Guide",
+      "url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy IBM BladeCenter H/S, Flex System Enterprise Chassis, System x M2/M3, and ThinkSystem V4/SR850 V3/SR860 V3/SR950 V3 remain to be expanded."
+  ],
+  "device_updates": [
+    {
+      "slug": "lenovo-thinksystem-sr630-v3",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 440.0,
+        "depth_mm": 773.0,
+        "status": "verified",
+        "source_url": "https://lenovopress.lenovo.com/lp1600.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 20.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://lenovopress.lenovo.com/lp1600.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "generation": "V3",
+      "notes": "1U chassis body 43 x 440 x 773 mm; max weight 20.8 kg.",
+      "provenance": [
+        {
+          "source_name": "Lenovo Press SR630 V3 Product Guide",
+          "source_url": "https://lenovopress.lenovo.com/lp1600.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lenovo-thinksystem-sr650-v3",
+      "dimensions_mm": {
+        "height_mm": 87.0,
+        "width_mm": 445.0,
+        "depth_mm": 766.0,
+        "status": "verified",
+        "source_url": "https://lenovopress.lenovo.com/lp1601-thinksystem-sr650-v3-server",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 38.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://lenovopress.lenovo.com/lp1601-thinksystem-sr650-v3-server",
+        "retrieved_at": "2026-12-22"
+      },
+      "generation": "V3",
+      "notes": "2U chassis body 87 x 445 x 766 mm; max weight 38.8 kg.",
+      "provenance": [
+        {
+          "source_name": "Lenovo Press SR650 V3 Product Guide",
+          "source_url": "https://lenovopress.lenovo.com/lp1601-thinksystem-sr650-v3-server",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lenovo-thinksystem-sr675-v3",
+      "dimensions_mm": {
+        "height_mm": 131.0,
+        "width_mm": 448.0,
+        "depth_mm": 892.0,
+        "status": "verified",
+        "source_url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 39.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+        "retrieved_at": "2026-12-22"
+      },
+      "generation": "V3",
+      "notes": "3U GPU server chassis 131 x 448 x 892 mm; max weight 39.5 kg (SXM5 config; 36.7-39.0 kg PCIe GPU configs).",
+      "provenance": [
+        {
+          "source_name": "Lenovo Press SR675 V3 Product Guide",
+          "source_url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "ibm-system-x3650-m4",
+      "manufacturer": "IBM",
+      "model": "System x3650 M4",
+      "part_number": null,
+      "family": "System x",
+      "generation": "M4",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 86.5,
+        "width_mm": 445.0,
+        "depth_mm": 746.0,
+        "status": "verified",
+        "source_url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 30.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "source_url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Lenovo Press IBM System x3650 M4 Product Guide",
+          "source_url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "Legacy 2U IBM System x server; 445 mm chassis width (482 mm with bezel), 25-30 kg."
+    },
+    {
+      "slug": "ibm-system-x3550-m4",
+      "manufacturer": "IBM",
+      "model": "System x3550 M4",
+      "part_number": null,
+      "family": "System x",
+      "generation": "M4",
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 429.0,
+        "depth_mm": 734.0,
+        "status": "verified",
+        "source_url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 15.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "source_url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Lenovo Press IBM System x3550 M4 Product Guide",
+          "source_url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "Legacy 1U IBM System x server; 12.7-15.9 kg."
+    }
+  ]
+}

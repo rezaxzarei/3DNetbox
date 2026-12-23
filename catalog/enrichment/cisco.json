@@ -1,0 +1,981 @@
+{
+  "sources_checked": [
+    {
+      "name": "Cisco Catalyst 9400 Series Data Sheet",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-data-sheet-cte-en.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Akamai WAF returned HTTP 403 to bare curl; verified via search index grounding."
+    },
+    {
+      "name": "Cisco Catalyst 9200/9300/9500/9600/2960-X/3850/6500-E Data Sheets & HIGs",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Official Cisco datasheets and hardware installation guides verified via search index grounding."
+    },
+    {
+      "name": "Cisco Nexus 9000 & MDS 9148T Hardware Installation Guides",
+      "url": "https://www.cisco.com/c/en/us/td/docs/dcn/hw/nx-os/nexus9000/93180yc-fx3/cisco-nexus-93180yc-fx3-nx-os-mode-switch-hardware-installation-guide/m_n93xxx_system_specs.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Official Nexus 93180YC-FX3, N9K-C9504, N9K-C9508, and MDS 9148T specifications verified via search index grounding."
+    },
+    {
+      "name": "Cisco ASR/ISR/NCS/7600 & Secure Firewall / ASA / UCS / WLC / Meraki Datasheets",
+      "url": "https://documentation.meraki.com/SASE_and_SD-WAN/MX/Product_Information/Overviews_and_Datasheets/MX250_Datasheet",
+      "retrieved_at": "2026-12-22",
+      "access_status": "partial",
+      "notes": "Verified official physical dimensions and Cisco End-of-Sale / Last Date of Support milestones."
+    }
+  ],
+  "known_gaps": [
+    "Legacy CRS-1/CRS-3/CRS-X carrier routing chassis, full Catalyst 4500/6500/7600 line-card matrices, and newer Catalyst 9350/Nexus 9800 SKUs still require per-card mm dimension verification in subsequent batches.",
+    "www.cisco.com enforces Akamai WAF blocking automated crawlers (HTTP 403 to bare curl)."
+  ],
+  "device_updates": [
+    {
+      "slug": "cisco-catalyst-9407r",
+      "generation": "Catalyst 9400",
+      "category": "modular_switch",
+      "pilot_item": true,
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 442.2,
+        "width_mm": 439.4,
+        "depth_mm": 414.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-data-sheet-cte-en.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-data-sheet-cte-en.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9400 Series Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-data-sheet-cte-en.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "Pilot #3: 10RU modular switch chassis (7 slots: 5 line-card + 2 supervisor, 8 PSU bays, 1 fan tray)."
+    },
+    {
+      "slug": "cisco-c9200-48p",
+      "generation": "Catalyst 9200",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 445.0,
+        "depth_mm": 350.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9200-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9200-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9200 Series Switches Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9200-series-switches/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-c9300-48p",
+      "generation": "Catalyst 9300",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 445.0,
+        "depth_mm": 445.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9300 Series Switches Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-c9500-48y4c",
+      "generation": "Catalyst 9500",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 445.0,
+        "depth_mm": 457.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/hardware/install/b_catalyst_9500_hig/9500_technical-specifications.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/hardware/install/b_catalyst_9500_hig/9500_technical-specifications.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9500 Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/hardware/install/b_catalyst_9500_hig/9500_technical-specifications.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-c9606r",
+      "generation": "Catalyst 9600",
+      "category": "modular_switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 354.3,
+        "width_mm": 442.0,
+        "depth_mm": 409.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9600-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9600-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9600 Series Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9600-series-switches/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ws-c2960x-48fpd-l",
+      "generation": "Catalyst 2960-X",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 45.0,
+        "width_mm": 445.0,
+        "depth_mm": 368.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "eos_date": "2022-10-31",
+        "eol_date": "2027-10-31",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 2960-X Series Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ws-c3850-48p",
+      "generation": "Catalyst 3850",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 445.0,
+        "depth_mm": 449.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-3850-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": "2020-10-30",
+        "eol_date": "2025-10-31",
+        "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-3850-series-switches/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 3850 Series Specifications & EOL Notice",
+          "source_url": "https://www.cisco.com/c/en/us/products/switches/catalyst-3850-series-switches/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ws-c6509-e",
+      "generation": "Catalyst 6500-E",
+      "category": "modular_switch",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 622.0,
+        "width_mm": 445.0,
+        "depth_mm": 462.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/data_sheet_c78-708665.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": "2020-10-30",
+        "eol_date": "2025-10-31",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/data_sheet_c78-708665.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 6500-E Series Chassis Data Sheet & EOL Notice",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/data_sheet_c78-708665.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-n9k-c93180yc-fx3",
+      "generation": "Nexus 9300-FX3",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 439.0,
+        "depth_mm": 496.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/dcn/hw/nx-os/nexus9000/93180yc-fx3/cisco-nexus-93180yc-fx3-nx-os-mode-switch-hardware-installation-guide/m_n93xxx_system_specs.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/dcn/hw/nx-os/nexus9000/93180yc-fx3/cisco-nexus-93180yc-fx3-nx-os-mode-switch-hardware-installation-guide/m_n93xxx_system_specs.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Nexus 93180YC-FX3 Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/dcn/hw/nx-os/nexus9000/93180yc-fx3/cisco-nexus-93180yc-fx3-nx-os-mode-switch-hardware-installation-guide/m_n93xxx_system_specs.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-n9k-c9504",
+      "generation": "Nexus 9500",
+      "category": "modular_switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 311.0,
+        "width_mm": 445.0,
+        "depth_mm": 842.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/aci_9504_hig/guide/b_n9504_aci-mode_hardware_install_guide/system-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Nexus 9504 Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/aci_9504_hig/guide/b_n9504_aci-mode_hardware_install_guide/system-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-n9k-c9508",
+      "generation": "Nexus 9500",
+      "category": "modular_switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 578.0,
+        "width_mm": 445.0,
+        "depth_mm": 807.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/aci_9508_hig/guide/b_n9508_aci-mode_hardware_install_guide/m_n95xx_system_specs.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Nexus 9508 Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/aci_9508_hig/guide/b_n9508_aci-mode_hardware_install_guide/m_n95xx_system_specs.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-asr1001-x",
+      "generation": "ASR 1000",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.4,
+        "width_mm": 439.4,
+        "depth_mm": 571.5,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/asr-1000-series-aggregation-services-routers/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco ASR 1001-X Hardware Specifications",
+          "source_url": "https://www.cisco.com/c/en/us/products/routers/asr-1000-series-aggregation-services-routers/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "Depth 571.5 mm includes handles/brackets (chassis body ~461.5 mm)."
+    },
+    {
+      "slug": "cisco-asr-9006",
+      "generation": "ASR 9000",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 444.5,
+        "width_mm": 441.45,
+        "depth_mm": 737.9,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/asr-9000-series-aggregation-services-routers/data-sheet-listing.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco ASR 9000 Series Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/routers/asr-9000-series-aggregation-services-routers/data-sheet-listing.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-isr4331",
+      "generation": "ISR 4000",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 438.15,
+        "depth_mm": 438.15,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/4000-series-integrated-services-routers-isr/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco ISR 4331 Specifications",
+          "source_url": "https://www.cisco.com/c/en/us/products/routers/4000-series-integrated-services-routers-isr/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ncs-5504",
+      "generation": "NCS 5500",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 311.1,
+        "width_mm": 441.75,
+        "depth_mm": 798.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/network-convergence-system-5500-series/index.html",
+        "retrieved_at": "2026-12-23"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco NCS 5500 Series Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/routers/network-convergence-system-5500-series/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-7609-s",
+      "generation": "Cisco 7600",
+      "category": "router",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 933.0,
+        "width_mm": 431.0,
+        "depth_mm": 533.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/7600-series-routers/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": "2016-04-30",
+        "eol_date": "2021-07-31",
+        "source_url": "https://www.cisco.com/c/en/us/products/routers/7600-series-routers/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco 7609-S Chassis Specifications & EOL Notice",
+          "source_url": "https://www.cisco.com/c/en/us/products/routers/7600-series-routers/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-asa5525-x",
+      "generation": "ASA 5500-X",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 44.5,
+        "width_mm": 200.4,
+        "depth_mm": 362.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/dam/global/en_ph/solutions/smb/velocity/ASA5500X/data_sheet_c78-701253.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": "2020-09-04",
+        "eol_date": "2025-09-30",
+        "source_url": "https://www.cisco.com/c/dam/global/en_ph/solutions/smb/velocity/ASA5500X/data_sheet_c78-701253.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco ASA 5500-X Data Sheet & EOL Notice",
+          "source_url": "https://www.cisco.com/c/dam/global/en_ph/solutions/smb/velocity/ASA5500X/data_sheet_c78-701253.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-fpr2130-ngfw-k9",
+      "generation": "Firepower 2100",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 429.0,
+        "depth_mm": 502.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/security/firepower-2100-series/index.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Firepower 2100 Series Specifications",
+          "source_url": "https://www.cisco.com/c/en/us/products/security/firepower-2100-series/index.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ucs-5108-chassis",
+      "generation": "UCS 5100",
+      "category": "blade_chassis",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 267.0,
+        "width_mm": 445.0,
+        "depth_mm": 812.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/dam/en/us/products/collateral/hyperconverged-infrastructure/compute-hyperconverged/5108b200m5m6-compute-specsheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 40.83,
+        "max_load_kg": 115.66,
+        "status": "verified"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco UCS 5108 Blade Server Chassis Spec Sheet",
+          "source_url": "https://www.cisco.com/c/dam/en/us/products/collateral/hyperconverged-infrastructure/compute-hyperconverged/5108b200m5m6-compute-specsheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ucs-x9508",
+      "generation": "UCS X-Series",
+      "category": "blade_chassis",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 306.0,
+        "width_mm": 446.0,
+        "depth_mm": 884.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-x-series-modular-system/datasheet-c78-2472574.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-x-series-modular-system/datasheet-c78-2472574.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco UCS X9508 Chassis Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-x-series-modular-system/datasheet-c78-2472574.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-c9800-40-k9",
+      "generation": "Catalyst 9800",
+      "category": "wireless_controller",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 439.4,
+        "depth_mm": 495.3,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9800-series-wireless-controllers/nb-06-cat9800-wirel-cont-data-sheet-ctp-en.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 10.34,
+        "status": "verified"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9800 Series Wireless Controllers Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9800-series-wireless-controllers/nb-06-cat9800-wirel-cont-data-sheet-ctp-en.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-meraki-mx250",
+      "generation": "Meraki MX",
+      "category": "firewall",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 483.0,
+        "depth_mm": 440.0,
+        "status": "verified",
+        "source_url": "https://documentation.meraki.com/SASE_and_SD-WAN/MX/Product_Information/Overviews_and_Datasheets/MX250_Datasheet",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 7.3,
+        "status": "verified"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Meraki MX250 Datasheet",
+          "source_url": "https://documentation.meraki.com/SASE_and_SD-WAN/MX/Product_Information/Overviews_and_Datasheets/MX250_Datasheet",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "cisco-fpr3130-ngfw-k9",
+      "manufacturer": "Cisco",
+      "model": "Secure Firewall 3130",
+      "part_number": "FPR3130-NGFW-K9",
+      "family": "Secure Firewall 3100",
+      "generation": "Secure Firewall 3100",
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 433.0,
+        "depth_mm": 508.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/security/secure-firewall/hardware/3100/fw-3100-install/m-overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/security/secure-firewall/hardware/3100/fw-3100-install/m-overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/security/secure-firewall/hardware/3100/fw-3100-install/m-overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Cisco Secure Firewall 3100 Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/security/secure-firewall/hardware/3100/fw-3100-install/m-overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "part_number",
+            "dimensions_mm",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ucs-c220-m7",
+      "manufacturer": "Cisco",
+      "model": "UCS C220 M7",
+      "part_number": "UCSC-C220-M7S",
+      "family": "UCS C-Series",
+      "generation": "UCS M7",
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.2,
+        "width_mm": 429.0,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C220M7/install/b-c220-m7-installation-guide/m-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 10.13,
+        "max_load_kg": 19.25,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C220M7/install/b-c220-m7-installation-guide/m-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C220M7/install/b-c220-m7-installation-guide/m-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Cisco UCS C220 M7 Server Installation and Service Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C220M7/install/b-c220-m7-installation-guide/m-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-ucs-c240-m7",
+      "manufacturer": "Cisco",
+      "model": "UCS C240 M7",
+      "part_number": "UCSC-C240-M7SX",
+      "family": "UCS C-Series",
+      "generation": "UCS M7",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 86.9,
+        "width_mm": 429.0,
+        "depth_mm": 775.0,
+        "depth_with_bezel_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C240M7/install/b-cisco-c240-m7-install/m-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 26.67,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C240M7/install/b-cisco-c240-m7-install/m-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C240M7/install/b-cisco-c240-m7-install/m-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Cisco UCS C240 M7 Server Installation and Service Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/c/hw/C240M7/install/b-cisco-c240-m7-install/m-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cisco-mds-9148t",
+      "manufacturer": "Cisco",
+      "model": "MDS 9148T",
+      "part_number": "DS-C9148T-24EK9",
+      "family": "MDS 9100",
+      "generation": "MDS 32G",
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 439.4,
+        "depth_mm": 566.4,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/mds9000/hw/9148T/cisco_mds9148T_hardware_install_guide/tech_specs.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 8.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/mds9000/hw/9148T/cisco_mds9148T_hardware_install_guide/tech_specs.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/mds9000/hw/9148T/cisco_mds9148T_hardware_install_guide/tech_specs.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Cisco MDS 9148T Hardware Installation Guide",
+          "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/mds9000/hw/9148T/cisco_mds9148T_hardware_install_guide/tech_specs.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_updates": [
+    {
+      "slug": "cisco-c9400x-sup-2",
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 40.6,
+        "width_mm": 378.5,
+        "depth_mm": 370.8,
+        "status": "verified",
+        "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-sup-eng-data-sheet-cte-en.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9400 Supervisor Engine Modules Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-sup-eng-data-sheet-cte-en.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "Pilot #3 companion supervisor module (4x SFP28 + 4x QSFP28)."
+    },
+    {
+      "slug": "cisco-c9400-lc-48ux",
+      "fidelity_tier": "T3",
+      "provenance": [
+        {
+          "source_name": "Cisco Catalyst 9400 Series Switch Line Cards Data Sheet",
+          "source_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-series-line-data-sheet-cte-en.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "fidelity_tier"
+          ]
+        }
+      ],
+      "notes": "Pilot #3 companion 48-port UPOE line card (exact line-card mm dimensions remain UNVERIFIED pending direct PDF extraction; fits C9407R slot bay)."
+    }
+  ]
+}

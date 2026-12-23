@@ -1,0 +1,602 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Hitachi Vantara",
+  "vendor_slug": "hitachi",
+  "aliases": [
+    "Hitachi",
+    "HDS",
+    "Hitachi Vantara VSP"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: HITACHI"
+    },
+    {
+      "name": "Hitachi Vantara VSP E Series Family Matrix",
+      "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Hitachi Vantara VSP 5200/5600 Specification Table",
+      "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Hitachi Vantara VSP 5000 Controller Chassis Hardware Overview",
+      "url": "https://docs.hitachivantara.com/r/en-us/mk-98rd9013/latest/hardware-overview/hardware-components/controller-chassis",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Only 3 entries in devicetype-library; VSP G/F/E/5000/One Block storage arrays require official datasheet expansion.",
+    "Legacy VSP G/F series, VSP One Block 20/24/26/28, and drive expansion boxes (DBN/DBS/DBL) remain to be cataloged.",
+    "Existing devicetype-library Compute Blade 2000 / E55R3 / E55R4 mm dimensions remain UNVERIFIED."
+  ],
+  "devices": [
+    {
+      "slug": "hitachi-compute-blade-2000",
+      "manufacturer": "HITACHI",
+      "model": "Compute Blade 2000",
+      "part_number": null,
+      "family": "Compute",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 10.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 60.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          },
+          {
+            "name": "PSU3",
+            "position": "PSU3"
+          },
+          {
+            "name": "PSU4",
+            "position": "PSU4"
+          },
+          {
+            "name": "MGMT1",
+            "position": "MGMT1"
+          },
+          {
+            "name": "MGMT2",
+            "position": "MGMT2"
+          },
+          {
+            "name": "SWITCH1",
+            "position": "SWITCH1"
+          },
+          {
+            "name": "SWITCH2",
+            "position": "SWITCH2"
+          },
+          {
+            "name": "SWITCH3",
+            "position": "SWITCH3"
+          },
+          {
+            "name": "SWITCH4",
+            "position": "SWITCH4"
+          },
+          {
+            "name": "SWITCH5",
+            "position": "SWITCH5"
+          },
+          {
+            "name": "SWITCH6",
+            "position": "SWITCH6"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Blade-1",
+            "label": "Blade-1"
+          },
+          {
+            "name": "Blade-2",
+            "label": "Blade-2"
+          },
+          {
+            "name": "Blade-3",
+            "label": "Blade-3"
+          },
+          {
+            "name": "Blade-4",
+            "label": "Blade-4"
+          },
+          {
+            "name": "Blade-5",
+            "label": "Blade-5"
+          },
+          {
+            "name": "Blade-6",
+            "label": "Blade-6"
+          },
+          {
+            "name": "Blade-7",
+            "label": "Blade-7"
+          },
+          {
+            "name": "Blade-8",
+            "label": "Blade-8"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 12,
+        "device_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-2000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-2000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "32d01b129d960a2d31176f532dbbb06d1dbeb15c278187e1799764f789cf52ea",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hitachi-compute-blade-e55r3",
+      "manufacturer": "HITACHI",
+      "model": "Compute Blade E55R3",
+      "part_number": null,
+      "family": "Compute",
+      "generation": null,
+      "category": "blade_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-E55R3.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-E55R3.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f2aba660b452e0284c583920c18070302480d1f5d3e37e6e06c2a7b9dc746ed9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hitachi-compute-blade-e55r4",
+      "manufacturer": "HITACHI",
+      "model": "Compute Blade E55R4",
+      "part_number": null,
+      "family": "Compute",
+      "generation": null,
+      "category": "blade_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-E55R4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/HITACHI/Compute-Blade-E55R4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4879334f0a547e268877a38b47e127585920360e27ce25878827413ff4b7205e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hitachi-vsp-5200",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP 5200",
+      "part_number": null,
+      "family": "VSP 5000 Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 174.0,
+        "width_mm": 446.0,
+        "depth_mm": 763.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 155.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP 5200/5600 Spec Table",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 2-node controller block (6.9 x 17.6 x 30.1 in); ~155 kg per base block."
+    },
+    {
+      "slug": "hitachi-vsp-5600",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP 5600",
+      "part_number": null,
+      "family": "VSP 5000 Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 174.0,
+        "width_mm": 446.0,
+        "depth_mm": 763.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 180.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP 5200/5600 Spec Table",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U controller block (6.9 x 17.6 x 30.1 in); up to ~180 kg per expanded block."
+    },
+    {
+      "slug": "hitachi-vsp-e1090",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E1090",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 852.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure; depth 852-892 mm; exact single-enclosure max weight UNVERIFIED."
+    },
+    {
+      "slug": "hitachi-vsp-e590",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E590",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 809.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 48.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure (3.5 x 19.0 x 31.8 in); max weight ~48 kg with internal media."
+    },
+    {
+      "slug": "hitachi-vsp-e790",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E790",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 852.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 75.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure; depth 852-892 mm depending on cabling zone; max weight ~75 kg."
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

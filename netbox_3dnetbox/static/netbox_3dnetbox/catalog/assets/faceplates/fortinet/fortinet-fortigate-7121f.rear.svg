@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1454" width="880" height="1454">
+  <title>Fortinet FortiGate 7121F (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="880" height="1454" rx="4" fill="#2e2226" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="880" height="6" fill="#ef4444"/>
+  <rect x="2" y="6" width="28" height="1444" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="850" y="6" width="28" height="1444" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="363.5" r="3.2" fill="#0f172a"/>
+  <circle cx="864.0" cy="363.5" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="1090.5" r="3.2" fill="#0f172a"/>
+  <circle cx="864.0" cy="1090.5" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Fortinet FortiGate 7121F</text>
+  <text x="838" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">16U | REAR | T2</text>
+  <rect x="42.0" y="34.0" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.2" y="176.4" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FIM Slot 1</text>
+  <rect x="242.5" y="34.0" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="339.8" y="176.4" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FIM Slot 2</text>
+  <rect x="443.0" y="34.0" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="540.2" y="176.4" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 3</text>
+  <rect x="643.5" y="34.0" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="740.8" y="176.4" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 4</text>
+  <rect x="42.0" y="316.8" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.2" y="459.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 5</text>
+  <rect x="242.5" y="316.8" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="339.8" y="459.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 6</text>
+  <rect x="443.0" y="316.8" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="540.2" y="459.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 7</text>
+  <rect x="643.5" y="316.8" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="740.8" y="459.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 8</text>
+  <rect x="42.0" y="599.6" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.2" y="742.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 9</text>
+  <rect x="242.5" y="599.6" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="339.8" y="742.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 10</text>
+  <rect x="443.0" y="599.6" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="540.2" y="742.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 11</text>
+  <rect x="643.5" y="599.6" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="740.8" y="742.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPM Slot 12</text>
+  <rect x="42.0" y="882.4" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.2" y="1024.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU1</text>
+  <rect x="242.5" y="882.4" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="339.8" y="1024.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU2</text>
+  <rect x="443.0" y="882.4" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="540.2" y="1024.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU3</text>
+  <rect x="643.5" y="882.4" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="740.8" y="1024.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU4</text>
+  <rect x="42.0" y="1165.2" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="139.2" y="1307.6" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU5</text>
+  <rect x="242.5" y="1165.2" width="194.5" height="276.8" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="339.8" y="1307.6" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU6</text>
+</svg>

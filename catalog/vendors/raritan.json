@@ -1,0 +1,5847 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Raritan",
+  "vendor_slug": "raritan",
+  "aliases": [
+    "Legrand Raritan"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Raritan"
+    }
+  ],
+  "known_gaps": [
+    "PX3/PX4 PDU physical dimensions require datasheet verification."
+  ],
+  "devices": [
+    {
+      "slug": "raritan-dkx3-116",
+      "manufacturer": "Raritan",
+      "model": "DKX3-116",
+      "part_number": "DKX3-116",
+      "family": "DKX3",
+      "generation": null,
+      "category": "kvm_drawer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN2",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "DVI-D",
+            "type": "other"
+          },
+          {
+            "name": "MODEM",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB3",
+            "type": "usb-a"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "Dominion_KX3_Port1",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port2",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port3",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port4",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port5",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port6",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port7",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port8",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port9",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port10",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port11",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port12",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port13",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port14",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port15",
+            "type": "rj-45"
+          },
+          {
+            "name": "Dominion_KX3_Port16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PowerIn1",
+            "type": "iec-60320-c14"
+          },
+          {
+            "name": "PowerIn2",
+            "type": "iec-60320-c14"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 5,
+        "console_server_ports": 16,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DKX3-116.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DKX3-116.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1a85aaf397b4d615ff990ee4be89ceeb760a4c957af81ec5e41f3247d8f033ec",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-dsx2-16",
+      "manufacturer": "Raritan",
+      "model": "DSX2-16",
+      "part_number": "DSX2-16",
+      "family": "DSX2",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-16.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-16.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9df25d93fabe85322054966a08126654c416ddef0becb99372054b49c2d65938",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-dsx2-32",
+      "manufacturer": "Raritan",
+      "model": "DSX2-32",
+      "part_number": "DSX2-32",
+      "family": "DSX2",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 32,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-32.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-32.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c44f634e05d2e9dd07fb393510c5e60ef5ae1c7190a7b2c084366489e4d316c5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-dsx2-8",
+      "manufacturer": "Raritan",
+      "model": "DSX2-8",
+      "part_number": "DSX2-8",
+      "family": "DSX2",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 21
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 8,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-8.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/DSX2-8.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f47677572d3aa1dd384a27400c0f084bd278681271a1c727200ca0da786ccfa8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px2-2493",
+      "manufacturer": "Raritan",
+      "model": "PX2-2493",
+      "part_number": "PX2-2493",
+      "family": "PX2",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet",
+            "type": "iec-60309-p-n-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX2-2493.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX2-2493.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2a7e530033572b770ca3f08b823c5811973a6d1850da59081deef4c4feeaf23e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px2-5205r",
+      "manufacturer": "Raritan",
+      "model": "PX2-5205R",
+      "part_number": "PX2-5205R",
+      "family": "PX2",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 6.35,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "de-9"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet",
+            "type": "iec-60309-p-n-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX2-5205R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX2-5205R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "71ba7717e84e536d5be1ba470889a21b134cf088d0b066aae05cd26b460edf1c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-1045",
+      "manufacturer": "Raritan",
+      "model": "PX3-1045",
+      "part_number": "PX3-1045",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 6.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "ETH1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "ETH2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 25",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 26",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 30",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 31",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 32",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 33",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 34",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 35",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet 36",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 36
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-1045.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-1045.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8ff4fc739015818ef5a432e390399bfa631e640bdfd0f7a246d4c5427ef1d4c9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5138jr",
+      "manufacturer": "Raritan",
+      "model": "PX3-5138JR",
+      "part_number": "PX3-5138JR",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "de-9"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet",
+            "type": "nema-l5-15p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet2",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet3",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet4",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet5",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet6",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet7",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          },
+          {
+            "name": "Outlet8",
+            "type": "nema-5-15r",
+            "power_port": "Inlet"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5138JR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5138JR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3b44a490e8328606216a1d4d95ef994fcb7040e5d0df117907b19e8ada4a9465",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5201jr",
+      "manufacturer": "Raritan",
+      "model": "PX3-5201JR",
+      "part_number": "PX3-5201JR",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l6-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5201JR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5201JR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8d0709330e2a0ddcd4172969560258e2900360ce10d7812d7b38ec6aefc99fe6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5292r",
+      "manufacturer": "Raritan",
+      "model": "PX3-5292R",
+      "part_number": "PX3-5292R",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5292R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5292R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b334d31fd55a9db5355a10f0ad5397d3f17cfa34bc15d8e0cb5eec8d0e55024d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5292r-m11",
+      "manufacturer": "Raritan",
+      "model": "PX3-5292R-M11",
+      "part_number": "PX3-5292R-M11",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 13.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5292R-M11.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5292R-M11.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "03e87bcc2fed94152886363e842f7d4e9e2dd3eb87648bc3b3d5cf2b4f9a77b3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5469r",
+      "manufacturer": "Raritan",
+      "model": "PX3-5469R",
+      "part_number": "PX3-5469R",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5469R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5469R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8c39f2f0e6e0cd8bd16fcab9864e055a3f74b5de935b853aeeb7848a9b8215dd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5496jv",
+      "manufacturer": "Raritan",
+      "model": "PX3-5496JV",
+      "part_number": "PX3-5496JV",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 13.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l6-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5496JV.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5496JV.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4ef7d5f1b5896850acb0403fccd212d9b1f5d8098002043f5050913dc32ce7b8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5497v",
+      "manufacturer": "Raritan",
+      "model": "PX3-5497V",
+      "part_number": "PX3-5497V",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l6-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5497V.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5497V.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "107d83198a7a6a2801974b3f87d588bc4698adeb479d9348e2b7ee74e13f5e9c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5516",
+      "manufacturer": "Raritan",
+      "model": "PX3-5516",
+      "part_number": "PX3-5516",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "label": "CONSOLE / MODEM",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-3p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5516.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5516.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6d106936ca81c05610dc0bad776e2ba1bcea98446ab2476f72e9539657cd7ac4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5528v-v2",
+      "manufacturer": "Raritan",
+      "model": "PX3-5528V-V2",
+      "part_number": "PX3-5528V-V2",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 15.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5528V-V2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5528V-V2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "576295b620fe8d4d6495a750d9a454074e9dc75de802ecf5d494d9a1d59e839f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5664u",
+      "manufacturer": "Raritan",
+      "model": "PX3-5664U",
+      "part_number": "PX3-5664U",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l21-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet25",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet26",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet30",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 30
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5664U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5664U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d2c03a1317d19e10d6193c93cc02184643eddda5c46c1c8ed9201f9a322fe4cf",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5702jv",
+      "manufacturer": "Raritan",
+      "model": "PX3-5702JV",
+      "part_number": "PX3-5702JV",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 15.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l15-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet25",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet26",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet30",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet31",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet32",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet33",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet34",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet35",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet36",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 36
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5702JV.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5702JV.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a0bf81e43dd73e7ccc698d2d8a7690455cfc1e145f1497d985d9ef581aa433a5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5724v",
+      "manufacturer": "Raritan",
+      "model": "PX3-5724V",
+      "part_number": "PX3-5724V",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l15-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "1"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "2"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "3"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "4"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "5"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "6"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "7"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "8"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "9"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "10"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "11"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A",
+            "label": "12"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "13"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "14"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "15"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "16"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "17"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "18"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "19"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "20"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "21"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "22"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "23"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "B",
+            "label": "24"
+          },
+          {
+            "name": "Outlet25",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "25"
+          },
+          {
+            "name": "Outlet26",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "26"
+          },
+          {
+            "name": "Outlet27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "27"
+          },
+          {
+            "name": "Outlet28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "28"
+          },
+          {
+            "name": "Outlet29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "29"
+          },
+          {
+            "name": "Outlet30",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "30"
+          },
+          {
+            "name": "Outlet31",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "31"
+          },
+          {
+            "name": "Outlet32",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "32"
+          },
+          {
+            "name": "Outlet33",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "33"
+          },
+          {
+            "name": "Outlet34",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "34"
+          },
+          {
+            "name": "Outlet35",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "35"
+          },
+          {
+            "name": "Outlet36",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "C",
+            "label": "36"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 36
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5724V.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5724V.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a4e8f1c4a860a84608b5433306ad36be7c294d43e7907e2c9ecb91a273bc1427",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5729r",
+      "manufacturer": "Raritan",
+      "model": "PX3-5729R",
+      "part_number": "PX3-5729R",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 13.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5729R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5729R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "583f51ed3aacfb7bcf5eb2a260cdd8ff22a3cf7025b769268ecd70d896e1cf3f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5730-v2",
+      "manufacturer": "Raritan",
+      "model": "PX3-5730-V2",
+      "part_number": "PX3-5730-V2",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 7.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-3p-n-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 25",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 26",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 30",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 31",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 32",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 33",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 34",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 35",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 36",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 36
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5730-V2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5730-V2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "733f470b5496cc2fa72c4f9d3ba405b15c2b3b3311d28a6dde98e7dc5c7ff926",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3-5870v",
+      "manufacturer": "Raritan",
+      "model": "PX3-5870V",
+      "part_number": "PX3-5870V",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "nema-l6-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet11",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet12",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet16",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet17",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet18",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet21",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet22",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet23",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet24",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet25",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet26",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet28",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet29",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet30",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 30
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5870V.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3-5870V.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "57c79192f7ad7dce9d0c7dea1899bea40f0cf2f70d1d17b009a87a3cf85537d7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3ts-5184cr",
+      "manufacturer": "Raritan",
+      "model": "PX3TS-5184CR",
+      "part_number": "PX3TS-5184CR",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 12.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "iec-60320-c20"
+          },
+          {
+            "name": "Inlet2",
+            "type": "iec-60320-c20"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 2,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3TS-5184CR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3TS-5184CR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ecf79c12662297fee3be9366b1f2b4b18c7ff5754665529388941be8df9c38ff",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px3ts-5191cr",
+      "manufacturer": "Raritan",
+      "model": "PX3TS-5191CR",
+      "part_number": "PX3TS-5191CR",
+      "family": "PX3",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 12.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet1",
+            "type": "iec-60320-c20"
+          },
+          {
+            "name": "Inlet2",
+            "type": "iec-60320-c20"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet1",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "power_ports": 2,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3TS-5191CR.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX3TS-5191CR.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4665494e44a7c2ce145800f42f83aa153a7de47db26b591ae53ce2707e4391b7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px4-5161-e7m27",
+      "manufacturer": "Raritan",
+      "model": "PX4-5161-E7M27",
+      "part_number": "PX4-5161-E7M27",
+      "family": "PX4",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "USB-A 1",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-A 2",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-B",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "iec-60309-2p-e-6h"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-5161-E7M27.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-5161-E7M27.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0b5e0ba315de8e9752ae6ad73df2250c2097844e0f6b16427f8e982d3606a50a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px4-534aj-e7",
+      "manufacturer": "Raritan",
+      "model": "PX4-534AJ-E7",
+      "part_number": "PX4-534AJ-E7",
+      "family": "PX4",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 6.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "USB-A 1",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-A 2",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-B",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "nema-l15-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "B"
+          },
+          {
+            "name": "Outlet 25",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 26",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 27",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 28",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 29",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 30",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 31",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 32",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 33",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 34",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 35",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          },
+          {
+            "name": "Outlet 36",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 36
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-534AJ-E7.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-534AJ-E7.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e10ffbea9e78ea1df5a35af8d7d03ae6800d53c0ef0c96bcc7626dbbb64a931e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-px4-5884j-e7",
+      "manufacturer": "Raritan",
+      "model": "PX4-5884J-E7",
+      "part_number": "PX4-5884J-E7",
+      "family": "PX4",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.44,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "Eth2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "USB-A 1",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-A 2",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB-B",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet I1",
+            "type": "nema-l6-30p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 10",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 11",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 12",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 13",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 14",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 15",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 16",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 17",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 18",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 19",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 20",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 21",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 22",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 23",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          },
+          {
+            "name": "Outlet 24",
+            "type": "hdot-cx",
+            "power_port": "Inlet I1",
+            "feed_leg": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-5884J-E7.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/PX4-5884J-E7.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "54013088ba4ac402552729d9ce690a0d891715e0620e2b281dd04e536aa79469",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "raritan-t1700g2-led",
+      "manufacturer": "Raritan",
+      "model": "T1700G2-LED",
+      "part_number": "T1700G2-LED",
+      "family": "T17",
+      "generation": null,
+      "category": "kvm_drawer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 12.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_server_ports": [
+          {
+            "name": "DP",
+            "type": "other"
+          },
+          {
+            "name": "DVI-I",
+            "type": "other"
+          },
+          {
+            "name": "HDMI",
+            "type": "other"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a"
+          },
+          {
+            "name": "USB3",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PowerIn1",
+            "type": "iec-60320-c14"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_server_ports": 6,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/T1700G2-LED.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Raritan/T1700G2-LED.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cdd43f2b01df35e5d7318d6ff7879b8f5d8fe8f231b5035ab1516ae62ab8acb4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

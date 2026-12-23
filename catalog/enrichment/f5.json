@@ -1,0 +1,241 @@
+{
+  "sources_checked": [
+    {
+      "name": "F5 BIG-IP i5000/i7000/i10000/i11000 Platform Guide",
+      "url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 BIG-IP iSeries Hardware Datasheet",
+      "url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 BIG-IP r5000/r10000 Series Platform Guide",
+      "url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 VIPRION 2400 Platform Guide",
+      "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "f5-big-ip-i5800",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 442.0,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 11.11,
+        "status": "verified"
+      },
+      "notes": "1U (1.72 x 17.4 x 30.6 in), 24.5 lb (11.11 kg) with 1 PSU.",
+      "provenance": [
+        {
+          "source_name": "F5 i5000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i7800",
+      "dimensions_mm": {
+        "height_mm": 87.6,
+        "width_mm": 454.7,
+        "depth_mm": 767.1,
+        "status": "verified",
+        "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 34.47,
+        "status": "verified"
+      },
+      "notes": "Official F5 datasheet specifies 2U (3.45 x 17.9 x 30.2 in, 34.47 kg dual PSU); note upstream DTL lists 1U.",
+      "provenance": [
+        {
+          "source_name": "F5 i7000 Platform Datasheet",
+          "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "u_height": 2.0
+    },
+    {
+      "slug": "f5-big-ip-r5600",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 14.29,
+        "status": "verified"
+      },
+      "notes": "1U (1.72 x 17.1 x 30.6 in), 31.5 lb (14.29 kg) with 1 PSU.",
+      "provenance": [
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-r10600",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "notes": "1U (1.72 x 17.1 x 30.6 in), 36.0 lb (16.33 kg) with 2 PSUs.",
+      "provenance": [
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r5000",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 14.29,
+        "status": "verified"
+      },
+      "notes": "1U rSeries r5000 base chassis (1.72 x 17.1 x 30.6 in), 14.29 kg with 1 PSU.",
+      "provenance": [
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r10000-gen-2",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "notes": "1U rSeries r10000 base chassis (1.72 x 17.1 x 30.6 in), 16.33 kg with 2 PSUs.",
+      "provenance": [
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-vpr-c2400",
+      "dimensions_mm": {
+        "height_mm": 175.0,
+        "width_mm": 448.0,
+        "depth_mm": 538.0,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 19.3,
+        "status": "verified"
+      },
+      "notes": "4U 4-blade chassis (6.89 x 17.64 x 21.18 in); 19.3 kg empty (43.3-44.2 kg fully loaded).",
+      "provenance": [
+        {
+          "source_name": "F5 VIPRION 2400 Platform Guide",
+          "source_url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ]
+}

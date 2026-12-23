@@ -1,0 +1,276 @@
+{
+  "sources_checked": [
+    {
+      "name": "Inspur NF5180M6 Technical White Paper",
+      "url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5280M6 Product Specifications",
+      "url": "https://en.ieisystem.com/product/server/8405.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5280M7 Product Specifications",
+      "url": "https://en.ieisystem.com/product/server/11228.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5468M6 Product Specifications",
+      "url": "https://en.ieisystem.com/product/ai/9557.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "IEIT Systems (Inspur) NF5488A5 Product Specifications",
+      "url": "https://en.ieisystem.com/product/ai/9516.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy M4/M5 server generations (NF5180M5, NF5280M5) and newer M7/M8 AI systems (NF5688M6/M7, NF5468M7) remain to be added."
+  ],
+  "device_updates": [
+    {
+      "slug": "inspur-nf5180m6",
+      "dimensions_mm": {
+        "height_mm": 43.05,
+        "width_mm": 438.0,
+        "depth_mm": 780.0,
+        "status": "verified",
+        "source_url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 31.0,
+        "status": "verified"
+      },
+      "generation": "M6",
+      "notes": "Chassis without ears 43.05 x 438 x 780 mm (with ears 482 x 811.8 mm); full load weight < 31 kg.",
+      "provenance": [
+        {
+          "source_name": "Inspur NF5180M6 Technical White Paper",
+          "source_url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "inspur-nf5280m6",
+      "manufacturer": "Inspur",
+      "model": "NF5280M6",
+      "part_number": null,
+      "family": "NF5280",
+      "generation": "M6",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.0,
+        "width_mm": 435.0,
+        "depth_mm": 780.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/server/8405.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 37.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/server/8405.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5280M6 Product Page",
+          "source_url": "https://en.ieisystem.com/product/server/8405.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Without mounting ears 87 x 435 x 780 mm (with ears 478.8 x 811.7 mm); max configured weight < 37.5 kg."
+    },
+    {
+      "slug": "inspur-nf5280m7",
+      "manufacturer": "Inspur",
+      "model": "NF5280M7",
+      "part_number": null,
+      "family": "NF5280",
+      "generation": "M7",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.0,
+        "width_mm": 435.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/server/11228.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 33.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/server/11228.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5280M7 Product Page",
+          "source_url": "https://en.ieisystem.com/product/server/11228.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Without mounting ears 87 x 435 x 800 mm (with ears 482.4 x 828.4 mm); full configuration <= 33 kg."
+    },
+    {
+      "slug": "inspur-nf5468m6",
+      "manufacturer": "Inspur",
+      "model": "NF5468M6",
+      "part_number": null,
+      "family": "NF5468",
+      "generation": "M6",
+      "category": "server",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 175.5,
+        "width_mm": 483.0,
+        "depth_mm": 830.0,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 85.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5468M6 Product Page",
+          "source_url": "https://en.ieisystem.com/product/ai/9557.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U AI/GPU server; full load weight <= 85 kg."
+    },
+    {
+      "slug": "inspur-nf5488a5",
+      "manufacturer": "Inspur",
+      "model": "NF5488A5",
+      "part_number": null,
+      "family": "NF5488",
+      "generation": "A5",
+      "category": "server",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 175.35,
+        "width_mm": 448.0,
+        "depth_mm": 834.4,
+        "status": "verified",
+        "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 65.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEIT Systems NF5488A5 Product Page",
+          "source_url": "https://en.ieisystem.com/product/ai/9516.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 8-GPU NVIDIA HGX A100 server; net weight ~62-65 kg."
+    }
+  ]
+}

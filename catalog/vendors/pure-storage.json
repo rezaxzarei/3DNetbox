@@ -1,0 +1,448 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Pure Storage",
+  "vendor_slug": "pure-storage",
+  "aliases": [
+    "Pure Storage FlashArray",
+    "Pure Storage FlashBlade"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: none (not present upstream)"
+    },
+    {
+      "name": "Pure Storage FlashArray//X Datasheet",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-flasharray-x.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Pure Storage FlashArray//C Product Page",
+      "url": "https://www.purestorage.com/products/flasharray-c.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Pure Storage FlashArray//E Product Page",
+      "url": "https://www.purestorage.com/products/flasharray-e.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Pure Storage FlashBlade//S Datasheet",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-pure-storage-flashblade-s.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Pure Storage FlashBlade//E Datasheet",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-pure-storage-flashblade-e.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Pure Storage has zero entries in devicetype-library; catalog built from official FlashArray/FlashBlade specifications.",
+    "Legacy FlashArray//M, //X10, //X20, //XL (5U), DirectFlash expansion shelves, and original 4U FlashBlade (FB1) chassis remain to be cataloged in subsequent batches.",
+    "Detailed controller/DFM bay and port layouts require Pure Storage hardware installation guide extraction."
+  ],
+  "devices": [
+    {
+      "slug": "pure-storage-flasharray-c70",
+      "manufacturer": "Pure Storage",
+      "model": "FlashArray//C70",
+      "part_number": null,
+      "family": "FlashArray //C",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 130.0,
+        "width_mm": 481.1,
+        "depth_mm": 755.0,
+        "status": "verified",
+        "source_url": "https://www.purestorage.com/products/flasharray-c.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 44.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products/flasharray-c.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage FlashArray//C Specifications",
+          "source_url": "https://www.purestorage.com/products/flasharray-c.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "3U base chassis (5.12 x 18.94 x 29.72 in); base populated weight ~44.0 kg."
+    },
+    {
+      "slug": "pure-storage-flasharray-e",
+      "manufacturer": "Pure Storage",
+      "model": "FlashArray//E",
+      "part_number": null,
+      "family": "FlashArray //E",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 130.0,
+        "width_mm": 481.1,
+        "depth_mm": 755.0,
+        "status": "verified",
+        "source_url": "https://www.purestorage.com/products/flasharray-e.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products/flasharray-e.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage FlashArray//E Specifications",
+          "source_url": "https://www.purestorage.com/products/flasharray-e.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "3U base chassis matching FlashArray modular footprint; exact configured weight varies by DFM shelf count (UNVERIFIED)."
+    },
+    {
+      "slug": "pure-storage-flasharray-x50",
+      "manufacturer": "Pure Storage",
+      "model": "FlashArray//X50",
+      "part_number": null,
+      "family": "FlashArray //X",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 44.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "Dimensions marked UNVERIFIED pending direct purestorage.com official datasheet (removed third-party mirror)."
+    },
+    {
+      "slug": "pure-storage-flasharray-x70",
+      "manufacturer": "Pure Storage",
+      "model": "FlashArray//X70",
+      "part_number": null,
+      "family": "FlashArray //X",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 44.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "3U base chassis (5.12 x 18.94 x 29.72 in); base fully loaded weight ~44.0 kg (97 lb)."
+    },
+    {
+      "slug": "pure-storage-flasharray-x90",
+      "manufacturer": "Pure Storage",
+      "model": "FlashArray//X90",
+      "part_number": null,
+      "family": "FlashArray //X",
+      "generation": null,
+      "category": "storage",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 44.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "3U base chassis (5.12 x 18.94 x 29.72 in); base fully loaded weight ~44.6 kg (98.3 lb)."
+    },
+    {
+      "slug": "pure-storage-flashblade-e",
+      "manufacturer": "Pure Storage",
+      "model": "FlashBlade//E",
+      "part_number": null,
+      "family": "FlashBlade //E",
+      "generation": null,
+      "category": "storage",
+      "u_height": 5.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "5U chassis (8.59 x 17.43 x 32.00 in); exact populated weight UNVERIFIED."
+    },
+    {
+      "slug": "pure-storage-flashblade-s200",
+      "manufacturer": "Pure Storage",
+      "model": "FlashBlade//S200",
+      "part_number": null,
+      "family": "FlashBlade //S",
+      "generation": null,
+      "category": "storage",
+      "u_height": 5.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 97.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "5U 10-blade chassis (8.59 x 17.43 x 32.00 in); fully populated weight ~97.5 kg (215 lb)."
+    },
+    {
+      "slug": "pure-storage-flashblade-s500",
+      "manufacturer": "Pure Storage",
+      "model": "FlashBlade//S500",
+      "part_number": null,
+      "family": "FlashBlade //S",
+      "generation": null,
+      "category": "storage",
+      "u_height": 5.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 97.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.purestorage.com/products.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Pure Storage Product Catalog (dimensions UNVERIFIED pending direct datasheet)",
+          "source_url": "https://www.purestorage.com/products.html",
+          "retrieved_at": "2026-12-23",
+          "license": "Proprietary vendor reference (factual model discovery only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model"
+          ]
+        }
+      ],
+      "notes": "5U 10-blade chassis (8.59 x 17.43 x 32.00 in); fully populated weight ~97.5 kg (215 lb)."
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

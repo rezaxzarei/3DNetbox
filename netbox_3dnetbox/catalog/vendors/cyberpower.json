@@ -1,0 +1,2461 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "CyberPower",
+  "vendor_slug": "cyberpower",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: CyberPower"
+    }
+  ],
+  "known_gaps": [
+    "mm dimensions require datasheet verification."
+  ],
+  "devices": [
+    {
+      "slug": "cyberpower-br1000elcd",
+      "manufacturer": "CyberPower",
+      "model": "BR1000ELCD",
+      "part_number": null,
+      "family": "BR10",
+      "generation": null,
+      "category": "ups",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 6.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "ita-g",
+            "maximum_draw": 600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet-1",
+            "type": "ita-g"
+          },
+          {
+            "name": "Outlet-2",
+            "type": "ita-g"
+          },
+          {
+            "name": "Outlet-3",
+            "type": "ita-g"
+          },
+          {
+            "name": "Outlet-4 (Surge Only)",
+            "type": "ita-g"
+          },
+          {
+            "name": "Outlet-5 (Surge Only)",
+            "type": "ita-g"
+          },
+          {
+            "name": "Outlet-6 (Surge Only)",
+            "type": "ita-g"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/BR1000ELCD.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/BR1000ELCD.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "800fde17e7366419d690cee467b776420ce3e4c501fe1f660b2cfdaefc83850b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-cp1500avrlcd",
+      "manufacturer": "CyberPower",
+      "model": "CP1500AVRLCD",
+      "part_number": null,
+      "family": "CP15",
+      "generation": null,
+      "category": "ups",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.79,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "nema-5-15p",
+            "maximum_draw": 900
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet-1",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-2",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-3",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-4",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-5",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-6",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-7 (Surge Only)",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-8 (Surge Only)",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-9 (Surge Only)",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-10 (Surge Only)",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-11 (Surge Only)",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Outlet-12 (Surge Only)",
+            "type": "nema-5-15r"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CP1500AVRLCD.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CP1500AVRLCD.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "97900861e99ad428088fd40078b7d591452aae46a8e9e4884ecf7156dab97c16",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-cps-1220rms",
+      "manufacturer": "CyberPower",
+      "model": "CPS-1220RMS",
+      "part_number": "cps1220rms",
+      "family": "CPS-12",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-20p",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Front Outlet 1",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 2",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 1",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 2",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 3",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 4",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 5",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 6",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 7",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 8",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 9",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 10",
+            "type": "nema-5-20r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/cps1220rms.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/cps1220rms.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e03e2773a5f7f085726902decbe4226b79b59d9e1a7cb2f7188ab20037afde8c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-cps1215rm",
+      "manufacturer": "CyberPower",
+      "model": "CPS1215RM",
+      "part_number": "cps1215rm",
+      "family": "CPS12",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.268,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-15p",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Rear Outlet 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CPS1215RM.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CPS1215RM.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "200537aa4bc1ac940e4fba024f0ff70a7d09e9084bfdce1966c05f66b9411f4a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-cps1215rms",
+      "manufacturer": "CyberPower",
+      "model": "CPS1215RMS",
+      "part_number": "cps1215rms",
+      "family": "CPS12",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-15p",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Front Outlet 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CPS1215RMS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/CPS1215RMS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "72fe8c0f627a8842d552e8a3f49b7de46c3b6eac9919e6a89a0d5f90c1c40107",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-cps1500pfclcd",
+      "manufacturer": "CyberPower",
+      "model": "CP1500PFCLCD",
+      "part_number": "cps1500pfclcd",
+      "family": "CP15",
+      "generation": null,
+      "category": "ups",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-15p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Surge 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Surge + Battery 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/cps1500pfclcd.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/cps1500pfclcd.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f58b0ea66e10909a4b800e9b57655ef8bab32981de199a952995913a105c5dc9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-or1000lcdrm1u",
+      "manufacturer": "CyberPower",
+      "model": "OR1000LCDRM1U",
+      "part_number": "or1000lcdrm1u",
+      "family": "OR10",
+      "generation": null,
+      "category": "ups",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx",
+            "description": "RMCARD205",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial Port I",
+            "type": "de-9"
+          },
+          {
+            "name": "Serial Port II",
+            "type": "de-9"
+          },
+          {
+            "name": "USB",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "nema-5-15p",
+            "maximum_draw": 600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "power1",
+            "type": "nema-5-15r",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "power2",
+            "type": "nema-5-15r",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "power3",
+            "type": "nema-5-15r",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "power4",
+            "type": "nema-5-15r",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "power5",
+            "type": "nema-5-15r",
+            "description": "surge-only",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "power6",
+            "type": "nema-5-15r",
+            "description": "surge-only",
+            "power_port": "AC Input"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR1000LCDRM1U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR1000LCDRM1U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f13471c18dfc26cc3271022b640293e12322049fb499946d491596c1210161c3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-or1500lcdrtxl2u",
+      "manufacturer": "CyberPower",
+      "model": "OR1500LCDRTXL2U",
+      "part_number": null,
+      "family": "OR15",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "label": "1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial Port I",
+            "type": "de-9"
+          },
+          {
+            "name": "Serial Port II",
+            "type": "de-9"
+          },
+          {
+            "name": "USB",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "nema-5-15p",
+            "maximum_draw": 1125
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Right Top 1",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Top 2",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Bottom 1",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Bottom 2",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Top 1",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Top 2",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Bottom 1",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Bottom 2",
+            "type": "nema-5-15r",
+            "power_port": "AC Input"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR1500LCDRTXL2U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR1500LCDRTXL2U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "248586556f210d6be501f27526350b281a04aa3d7f10463eae4dd908bf036f39",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-or2200lcdrt2u",
+      "manufacturer": "CyberPower",
+      "model": "OR2200LCDRT2U",
+      "part_number": null,
+      "family": "OR22",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "Serial Port I",
+            "type": "de-9"
+          },
+          {
+            "name": "Serial Port II",
+            "type": "de-9"
+          },
+          {
+            "name": "USB",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "nema-5-20p",
+            "maximum_draw": 1320
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Right Top 1",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Top 2",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Bottom 1",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Right Bottom 2",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Top 1",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Top 2",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Bottom 1",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Left Bottom 2",
+            "type": "nema-5-20r",
+            "power_port": "AC Input"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 3,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR2200LCDRT2U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR2200LCDRT2U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "aa5c280dce86fc058daf29f2f084835b2f108a41895a9991235b74ec8604e0ca",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-or600elcdrm1u",
+      "manufacturer": "CyberPower",
+      "model": "OR600ELCDRM1U",
+      "part_number": "or600elcdrm1u",
+      "family": "OR60",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "Serial Port",
+            "type": "de-9"
+          },
+          {
+            "name": "USB",
+            "type": "usb-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "AC Input",
+            "type": "iec-60320-c14"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "description": "battery+surge",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "description": "surge-only",
+            "power_port": "AC Input"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "description": "surge-only",
+            "power_port": "AC Input"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR600ELCDRM1U.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/OR600ELCDRM1U.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1b687d79850c358c5f6e58039f5219e1ebb56db9e9ba3780f6e13ac4f33b24cd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu15m2f12r",
+      "manufacturer": "CyberPower",
+      "model": "PDU15M2F12R",
+      "part_number": null,
+      "family": "PDU15",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-15p",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Front Outlet 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Front Outlet 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 11",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "Rear Outlet 12",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 14
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU15M2F12R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU15M2F12R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "06803e8486bafe84560853d4fcb5e91a0d81b32f0f1e7194a817832f8a691eb4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu20bhviec12r",
+      "manufacturer": "CyberPower",
+      "model": "PDU20BHVIEC12R",
+      "part_number": null,
+      "family": "PDU20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "IN01",
+            "type": "iec-60320-c20",
+            "maximum_draw": 3600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "OUT1",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT2",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT3",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT4",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT5",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT6",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT7",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT8",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT9",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT10",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT11",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          },
+          {
+            "name": "OUT12",
+            "type": "iec-60320-c13",
+            "power_port": "IN01"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU20BHVIEC12R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU20BHVIEC12R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "086a53ba612ae2646f7220c61e911d159ba99d2007644f8fadd8705f7df63517",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu20mt8fnet",
+      "manufacturer": "CyberPower",
+      "model": "PDU20MT8FNET",
+      "part_number": null,
+      "family": "PDU20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.599,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Input",
+            "type": "nema-l5-20p",
+            "maximum_draw": 2000
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "nema-5-20r",
+            "power_port": "Power Input"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU20MT8FNET.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU20MT8FNET.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7f2f18cf9334aed1669ce9554b22161d6af5fd95b05c844155d71ca4b492ca5d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu24004",
+      "manufacturer": "CyberPower",
+      "model": "PDU24004",
+      "part_number": "PDU24004",
+      "family": "PDU24",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet A",
+            "type": "iec-60320-c14",
+            "maximum_draw": 2300
+          },
+          {
+            "name": "Inlet B",
+            "type": "iec-60320-c14",
+            "maximum_draw": 2300
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Power Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 9",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 10",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "power_ports": 2,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU24004.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU24004.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "531b07a3153f825ad204f500e7d13f0b7b2a5c7faedf90bcad9b334aa14bc34f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu41005",
+      "manufacturer": "CyberPower",
+      "model": "PDU41005",
+      "part_number": "PDU41005",
+      "family": "PDU41",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Sensor",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Daisy-Chain-In",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Daisy-Chain-Out",
+            "type": "1000base-t"
+          },
+          {
+            "name": "USB",
+            "type": "other"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port",
+            "type": "iec-60320-c20"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU41005.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU41005.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2bc4bc0144482e2ce8d4a9770305f8c24ff04b88ed9a6043b9278499c99f76a4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu44005",
+      "manufacturer": "CyberPower",
+      "model": "PDU44005",
+      "part_number": "PDU44005",
+      "family": "PDU44",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.76,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Inlet A",
+            "type": "iec-60320-c20"
+          },
+          {
+            "name": "Inlet B",
+            "type": "iec-60320-c20"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Power Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 9",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet A"
+          },
+          {
+            "name": "Power Outlet 10",
+            "type": "iec-60320-c19",
+            "power_port": "Inlet A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "power_ports": 2,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU44005.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU44005.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9097b8845f9e55e0f294eb4110021a38366800b1c8679ec2c377ec25ef9bbf8e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-pdu81005",
+      "manufacturer": "CyberPower",
+      "model": "PDU81005",
+      "part_number": "PDU81005",
+      "family": "PDU81",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Sensor",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Daisy-Chain-In",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Daisy-Chain-Out",
+            "type": "1000base-t"
+          },
+          {
+            "name": "USB",
+            "type": "other"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port",
+            "type": "iec-60320-c20"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Outlet 1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          },
+          {
+            "name": "Outlet 8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU81005.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/CyberPower/PDU81005.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7d17f18d599a54241470566d2267f0d711506d151223f74f601bdc861f7ef75a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "cyberpower-rmcard205",
+      "manufacturer": "CyberPower",
+      "model": "RMCARD205",
+      "part_number": "RMCARD205",
+      "module_class": "supervisor",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network [{module}]",
+            "type": "100base-tx"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "Universal I/O (RJ-45) [{module}]",
+            "type": "rj-45",
+            "description": "Enviromental Sensor Port"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_server_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/CyberPower/RMCARD205.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/CyberPower/RMCARD205.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e2bd8fca3844e386b5f5e60d2d6467dfbe27b225297107eaae56d8883d5b2afc",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cyberpower-rmcard400",
+      "manufacturer": "CyberPower",
+      "model": "RMCARD400",
+      "part_number": "RMCARD400",
+      "module_class": "supervisor",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Network [{module}]",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Universal I/O (RJ-45) [{module}]",
+            "type": "other",
+            "description": "Enviromental Sensor Port"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/CyberPower/RMCARD400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/CyberPower/RMCARD400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3d339ec1eac87a02ccbabdbdc5da847944dfb40b7708bb6aa6eec9b282b3aa84",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [
+    {
+      "slug": "cyberpower-cr45u40001",
+      "manufacturer": "CyberPower",
+      "model": "CR45U40001",
+      "form_factor": "4-post-frame",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2104.0,
+        "width_mm": 600.0,
+        "depth_mm": 1049.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/CyberPower/CR45U40001.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1016.0
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "max_load_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/CyberPower/CR45U40001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/CyberPower/CR45U40001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8e1d1b83db6467c55f16d7d99bd910f1be117fda7ea9f4e53fbddbbaf881f3ae",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_bay_types": []
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 895 881" width="895" height="881">
+  <title>Dell PowerEdge M1000e (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="895" height="881" rx="4" fill="#242a33" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="895" height="6" fill="#0ea5e9"/>
+  <rect x="2" y="6" width="28" height="871" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="865" y="6" width="28" height="871" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="220.2" r="3.2" fill="#0f172a"/>
+  <circle cx="879.0" cy="220.2" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="660.8" r="3.2" fill="#0f172a"/>
+  <circle cx="879.0" cy="660.8" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Dell PowerEdge M1000e</text>
+  <text x="853" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">10U | FRONT | T2</text>
+  <rect x="42.0" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.1" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 1</text>
+  <rect x="144.1" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.2" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 2</text>
+  <rect x="246.2" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="294.3" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 3</text>
+  <rect x="348.4" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="396.4" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 4</text>
+  <rect x="450.5" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="498.6" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 5</text>
+  <rect x="552.6" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="600.7" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 6</text>
+  <rect x="654.8" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="702.8" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 7</text>
+  <rect x="756.9" y="34.0" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="804.9" y="245.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 8</text>
+  <rect x="42.0" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.1" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 9</text>
+  <rect x="144.1" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.2" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 10</text>
+  <rect x="246.2" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="294.3" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 11</text>
+  <rect x="348.4" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="396.4" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 12</text>
+  <rect x="450.5" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="498.6" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 13</text>
+  <rect x="552.6" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="600.7" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 14</text>
+  <rect x="654.8" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="702.8" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 15</text>
+  <rect x="756.9" y="454.5" width="96.1" height="414.5" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="804.9" y="665.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Slot 16</text>
+</svg>

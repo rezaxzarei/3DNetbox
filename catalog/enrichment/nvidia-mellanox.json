@@ -1,0 +1,330 @@
+{
+  "sources_checked": [
+    {
+      "name": "NVIDIA DGX A100 Datasheet",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-dgx-a100-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA DGX H100 User Guide",
+      "url": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA DGX B200 User Guide",
+      "url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA Spectrum-2 SN3000 Hardware Specifications",
+      "url": "https://networking-docs.nvidia.com/sn3000hw/specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA Spectrum-3 SN4000 Hardware User Manual",
+      "url": "https://networking-docs.nvidia.com/sn4000hw/__attachments/a_fb50b704746d7345f4e4c6a12b2060d8ab98dcb60874189e21506eb167cff541/NVIDIA%20Spectrum-3%20SN4000%201U%20and%202U%20Switch%20Systems%20Hardware%20User%20Manual.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA Spectrum-4 SN5000 Hardware Specifications",
+      "url": "https://networking-docs.nvidia.com/sn5000hw/specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NVIDIA Quantum-2 QM9700 Hardware Specifications",
+      "url": "https://networking-docs.nvidia.com/qm97x0hw/specifications",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "DGX H200, DGX GB200 NVL72 liquid-cooled rack-scale system, and Quantum-X800 (Q3400) remain to be added."
+  ],
+  "device_updates": [
+    {
+      "slug": "mellanox-sn3700",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 428.0,
+        "depth_mm": 559.0,
+        "status": "verified",
+        "source_url": "https://networking-docs.nvidia.com/sn3000hw/specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 11.0,
+        "status": "verified"
+      },
+      "family": "Spectrum-2",
+      "notes": "1U (1.72 x 16.84 x 22.0 in), ~11 kg.",
+      "provenance": [
+        {
+          "source_name": "NVIDIA Spectrum-2 SN3000 Hardware Specifications",
+          "source_url": "https://networking-docs.nvidia.com/sn3000hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mellanox-sn4600",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 428.0,
+        "depth_mm": 566.4,
+        "status": "verified",
+        "source_url": "https://networking-docs.nvidia.com/sn4000hw/__attachments/a_fb50b704746d7345f4e4c6a12b2060d8ab98dcb60874189e21506eb167cff541/NVIDIA%20Spectrum-3%20SN4000%201U%20and%202U%20Switch%20Systems%20Hardware%20User%20Manual.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 14.8,
+        "status": "verified"
+      },
+      "family": "Spectrum-3",
+      "notes": "2U (3.46 x 16.85 x 22.3 in), ~14.64-14.8 kg.",
+      "provenance": [
+        {
+          "source_name": "NVIDIA Spectrum-3 SN4000 Hardware User Manual",
+          "source_url": "https://networking-docs.nvidia.com/sn4000hw/__attachments/a_fb50b704746d7345f4e4c6a12b2060d8ab98dcb60874189e21506eb167cff541/NVIDIA%20Spectrum-3%20SN4000%201U%20and%202U%20Switch%20Systems%20Hardware%20User%20Manual.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-sn5600",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 438.0,
+        "depth_mm": 720.0,
+        "status": "verified",
+        "source_url": "https://networking-docs.nvidia.com/sn5000hw/specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 23.5,
+        "status": "verified"
+      },
+      "family": "Spectrum-4",
+      "notes": "2U 64-port 800G OSFP switch; 720 mm chassis depth (745 mm with fan levers), 23.5 kg.",
+      "provenance": [
+        {
+          "source_name": "NVIDIA Spectrum-4 SN5000 Hardware Specifications",
+          "source_url": "https://networking-docs.nvidia.com/sn5000hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-qm9700",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 438.0,
+        "depth_mm": 660.0,
+        "status": "verified",
+        "source_url": "https://networking-docs.nvidia.com/qm97x0hw/specifications",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 14.8,
+        "status": "verified"
+      },
+      "family": "Quantum-2",
+      "notes": "1U 64-port NDR 400G InfiniBand switch (32x OSFP); 14.8 kg with dual PSUs (13.6 kg single PSU).",
+      "provenance": [
+        {
+          "source_name": "NVIDIA Quantum-2 QM9700 Hardware Specifications",
+          "source_url": "https://networking-docs.nvidia.com/qm97x0hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "nvidia-dgx-a100",
+      "manufacturer": "NVIDIA",
+      "model": "DGX A100",
+      "part_number": null,
+      "family": "DGX",
+      "generation": "Ampere",
+      "category": "server",
+      "u_height": 6.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 264.0,
+        "width_mm": 482.3,
+        "depth_mm": 897.1,
+        "status": "verified",
+        "source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-dgx-a100-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 123.16,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-dgx-a100-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NVIDIA DGX A100 Datasheet",
+          "source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-dgx-a100-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "6U 8x A100 AI system; max weight 123.16 kg (271.5 lb)."
+    },
+    {
+      "slug": "nvidia-dgx-h100",
+      "manufacturer": "NVIDIA",
+      "model": "DGX H100",
+      "part_number": null,
+      "family": "DGX",
+      "generation": "Hopper",
+      "category": "server",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 356.0,
+        "width_mm": 482.3,
+        "depth_mm": 897.1,
+        "status": "verified",
+        "source_url": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 130.45,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NVIDIA DGX H100 User Guide",
+          "source_url": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "8U 8x H100 AI system; max weight 130.45 kg (287.6 lb)."
+    },
+    {
+      "slug": "nvidia-dgx-b200",
+      "manufacturer": "NVIDIA",
+      "model": "DGX B200",
+      "part_number": null,
+      "family": "DGX",
+      "generation": "Blackwell",
+      "category": "server",
+      "u_height": 10.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 444.0,
+        "width_mm": 482.3,
+        "depth_mm": 897.1,
+        "status": "verified",
+        "source_url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 142.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NVIDIA DGX B200 User Guide",
+          "source_url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "10U 8x B200 AI system; weight 142.4 kg (313.9 lb)."
+    }
+  ]
+}

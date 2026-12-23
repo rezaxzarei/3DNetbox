@@ -1,0 +1,352 @@
+{
+  "sources_checked": [
+    {
+      "name": "NetApp AFF A250 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A400 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A800 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A900 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp FAS2700 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp FAS8300 Key Specifications",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp Disk Shelves Specifications",
+      "url": "https://www.netapp.com/data-storage/disk-shelves-storage-media/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Newer AFF A1K/A70/A90/C250/C400/C800, FAS500f/FAS9500, and DS460C/NS224 shelf mm dimensions remain to be added/verified."
+  ],
+  "device_updates": [
+    {
+      "slug": "netapp-aff-a250-chassis",
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 447.0,
+        "depth_mm": 543.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 24.6,
+        "status": "verified"
+      },
+      "category": "storage",
+      "family": "AFF A-Series",
+      "notes": "2U 24-bay NVMe HA chassis (44.7 x 54.3 cm); 24.6 kg; corrected category to storage.",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A250 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2750",
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 447.0,
+        "depth_mm": 483.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 27.6,
+        "status": "verified"
+      },
+      "category": "storage",
+      "family": "FAS2700",
+      "notes": "2U 24-bay chassis; depth 483 mm (612 mm with cable management bracket), 27.6 kg; corrected category to storage.",
+      "provenance": [
+        {
+          "source_name": "NetApp FAS2700 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-ds224c",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "fidelity_tier": "T2",
+      "category": "storage",
+      "family": "DS Disk Shelf",
+      "notes": "Official NetApp datasheet PDF blocked by WAF (HTTP 403); preserving upstream DTL 24.4 kg weight and marking dimensions UNVERIFIED until direct datasheet verification.",
+      "provenance": [
+        {
+          "source_name": "NetApp Disk Shelves Specifications",
+          "source_url": "https://www.netapp.com/data-storage/disk-shelves-storage-media/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "netapp-aff-a400",
+      "manufacturer": "NetApp",
+      "model": "AFF A400",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 828.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 49.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A400 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U HA controller chassis; depth 828 mm (881 mm with cable management bracket), 49.9 kg."
+    },
+    {
+      "slug": "netapp-aff-a800",
+      "manufacturer": "NetApp",
+      "model": "AFF A800",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 876.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 60.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A800 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 48-bay NVMe HA chassis; depth 876 mm (930 mm with cable management bracket), 60.1 kg."
+    },
+    {
+      "slug": "netapp-aff-a900",
+      "manufacturer": "NetApp",
+      "model": "AFF A900",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 355.6,
+        "width_mm": 450.0,
+        "depth_mm": 732.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 100.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A900 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "8U HA controller chassis; depth 732 mm (935 mm with cable management bracket), 100.0 kg."
+    },
+    {
+      "slug": "netapp-fas8300",
+      "manufacturer": "NetApp",
+      "model": "FAS8300",
+      "part_number": null,
+      "family": "FAS8000",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 828.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 49.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp FAS8300 Key Specifications",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U HA controller chassis; depth 828 mm (881 mm with cable management bracket), 49.2 kg."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "sources_checked": [
+    {
+      "name": "Extreme Networks 5520 Series Installation Guide",
+      "url": "https://documentation.extremenetworks.com/5520%20Series%20Installation%20Guide/downloads/5520_Series_Installation_Guide.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Extreme Networks 5720 Series Technical Specifications",
+      "url": "https://documentation.extremenetworks.com/5720%20Series%20Installation%20Guide/Universal_Hardware/5720_Series_Installation_Guide/topics/5720_series_technical_specifications.shtml",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Extreme Networks SLX 9150 Hardware Specifications",
+      "url": "https://documentation.extremenetworks.com/slxos/HW/20.1.1/slx9150/GUID-6093F076-E0A7-454C-9661-D1D7A785A657.shtml",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Extreme Networks SLX 9250 Hardware Specifications",
+      "url": "https://documentation.extremenetworks.com/slxos/hw/20xx/20.1.1/slx9250/GUID-3C0CA481-7E1B-4A8B-AE7A-CC37F8A32E14.shtml",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Extreme Networks VSP 7400 Hardware Documentation",
+      "url": "https://documentation.extremenetworks.com/VOSS/VSP7400/HW/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Extreme Networks X695 Hardware Specifications",
+      "url": "https://documentation.extremenetworks.com/summit/GUID-54A83CEF-1912-41F5-9397-4BD208543AB3.shtml",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "extreme-networks-fabricengine-5520-48t",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 441.0,
+        "depth_mm": 442.0,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/5520%20Series%20Installation%20Guide/downloads/5520_Series_Installation_Guide.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 5.76,
+        "status": "verified"
+      },
+      "category": "switch",
+      "notes": "1U chassis 44 x 441 x 442 mm (449 mm with PSU); 5.76 kg chassis without PSUs; corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Extreme 5520 Installation Guide",
+          "source_url": "https://documentation.extremenetworks.com/5520%20Series%20Installation%20Guide/downloads/5520_Series_Installation_Guide.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "extreme-networks-fabricengine-5720-48mw",
+      "dimensions_mm": {
+        "height_mm": 43.2,
+        "width_mm": 444.5,
+        "depth_mm": 525.8,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/5720%20Series%20Installation%20Guide/Universal_Hardware/5720_Series_Installation_Guide/topics/5720_series_technical_specifications.shtml",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 8.55,
+        "status": "verified"
+      },
+      "category": "switch",
+      "notes": "1U (1.7 x 17.5 x 20.7 in), 8.55 kg; corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Extreme 5720 Technical Specifications",
+          "source_url": "https://documentation.extremenetworks.com/5720%20Series%20Installation%20Guide/Universal_Hardware/5720_Series_Installation_Guide/topics/5720_series_technical_specifications.shtml",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "extreme-networks-br-slx-9150-48y",
+      "dimensions_mm": {
+        "height_mm": 43.4,
+        "width_mm": 439.6,
+        "depth_mm": 539.5,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/slxos/HW/20.1.1/slx9150/GUID-6093F076-E0A7-454C-9661-D1D7A785A657.shtml",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 9.04,
+        "status": "verified"
+      },
+      "notes": "1U unpackaged 43.4 x 439.6 x 539.5 mm; 9.04 kg with dual AC PSUs (7.39 kg without PSUs).",
+      "provenance": [
+        {
+          "source_name": "Extreme SLX 9150 Hardware Guide",
+          "source_url": "https://documentation.extremenetworks.com/slxos/HW/20.1.1/slx9150/GUID-6093F076-E0A7-454C-9661-D1D7A785A657.shtml",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "extreme-networks-br-slx-9250-32c",
+      "dimensions_mm": {
+        "height_mm": 43.4,
+        "width_mm": 439.6,
+        "depth_mm": 539.5,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/slxos/hw/20xx/20.1.1/slx9250/GUID-3C0CA481-7E1B-4A8B-AE7A-CC37F8A32E14.shtml",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 9.0,
+        "status": "verified"
+      },
+      "notes": "1U unpackaged 43.4 x 439.6 x 539.5 mm; 9.0 kg with single PSU (7.4 kg without PSU).",
+      "provenance": [
+        {
+          "source_name": "Extreme SLX 9250 Hardware Guide",
+          "source_url": "https://documentation.extremenetworks.com/slxos/hw/20xx/20.1.1/slx9250/GUID-3C0CA481-7E1B-4A8B-AE7A-CC37F8A32E14.shtml",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "extreme-networks-vsp-7400-48y-8c",
+      "dimensions_mm": {
+        "height_mm": 43.4,
+        "width_mm": 439.6,
+        "depth_mm": 539.5,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/VOSS/VSP7400/HW/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.39,
+        "status": "verified"
+      },
+      "category": "switch",
+      "notes": "1U chassis sharing SLX/X695 mechanical platform; 7.39 kg base chassis without PSUs; corrected category from storage to switch.",
+      "provenance": [
+        {
+          "source_name": "Extreme VSP 7400 Hardware Documentation",
+          "source_url": "https://documentation.extremenetworks.com/VOSS/VSP7400/HW/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "extreme-networks-x695-48y-8c",
+      "dimensions_mm": {
+        "height_mm": 43.4,
+        "width_mm": 439.6,
+        "depth_mm": 539.5,
+        "status": "verified",
+        "source_url": "https://documentation.extremenetworks.com/summit/GUID-54A83CEF-1912-41F5-9397-4BD208543AB3.shtml",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.39,
+        "status": "verified"
+      },
+      "category": "switch",
+      "notes": "1U unpackaged 43.4 x 439.6 x 539.5 mm; 7.39 kg without PSUs; corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Extreme X695 Hardware Guide",
+          "source_url": "https://documentation.extremenetworks.com/summit/GUID-54A83CEF-1912-41F5-9397-4BD208543AB3.shtml",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    }
+  ]
+}

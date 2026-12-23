@@ -1,0 +1,450 @@
+{
+  "sources_checked": [
+    {
+      "name": "Broadcom Brocade G610 Hardware TechDocs",
+      "url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/switches/g610-switch/1-0/GUID-0C7F5F71-2F73-443A-A7F4-FB02A392DE8F_3.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade G620 Hardware Installation Guide",
+      "url": "https://techdocs.broadcom.com/g620-switch",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade G630 Hardware Installation Guide",
+      "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g630-hig.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade G720 Hardware Installation Guide",
+      "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g720-hig.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade G730 Hardware Installation Guide",
+      "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g730-hig.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade X6-4 Director Installation Guide",
+      "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-x6andx7/x6-4-installguide.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade X6-8 Director TechDocs",
+      "url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/directors/x6-8-director/1-0/GUID-7E301F2D-AD60-41B6-AB7A-93590C1FC5B5_7.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Broadcom Brocade X7 Director Specifications",
+      "url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy Brocade 5100/5300/6510/6520, DCX/DCX 8510 directors, and Brocade G710/G730X/7850 extension switches remain to be cataloged."
+  ],
+  "device_updates": [
+    {
+      "slug": "brocade-g610",
+      "dimensions_mm": {
+        "height_mm": 43.9,
+        "width_mm": 440.0,
+        "depth_mm": 355.6,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/switches/g610-switch/1-0/GUID-0C7F5F71-2F73-443A-A7F4-FB02A392DE8F_3.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 4.8,
+        "status": "verified"
+      },
+      "category": "switch",
+      "family": "Brocade Gen 6 FC",
+      "generation": "Gen 6",
+      "notes": "1U 32G FC SAN switch; 4.80 kg fully loaded (4.20 kg empty); corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade G610 TechDocs",
+          "source_url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/switches/g610-switch/1-0/GUID-0C7F5F71-2F73-443A-A7F4-FB02A392DE8F_3.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brocade-g620",
+      "dimensions_mm": {
+        "height_mm": 43.9,
+        "width_mm": 440.0,
+        "depth_mm": 355.6,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/g620-switch",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 8.53,
+        "status": "verified"
+      },
+      "category": "switch",
+      "family": "Brocade Gen 6 FC",
+      "generation": "Gen 6",
+      "notes": "1U 32G FC SAN switch; 8.53 kg fully loaded (7.71 kg empty); corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade G620 Hardware Installation Guide",
+          "source_url": "https://techdocs.broadcom.com/g620-switch",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brocade-g630",
+      "dimensions_mm": {
+        "height_mm": 86.7,
+        "width_mm": 440.0,
+        "depth_mm": 609.6,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g630-hig.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 21.73,
+        "status": "verified"
+      },
+      "category": "switch",
+      "family": "Brocade Gen 6 FC",
+      "generation": "Gen 6",
+      "notes": "2U 32G FC SAN switch; 19.05 kg empty, ~21.73 kg loaded; corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade G630 Hardware Installation Guide",
+          "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g630-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brocade-g720",
+      "dimensions_mm": {
+        "height_mm": 43.9,
+        "width_mm": 440.0,
+        "depth_mm": 355.6,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g720-hig.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.34,
+        "status": "verified"
+      },
+      "category": "switch",
+      "family": "Brocade Gen 7 FC",
+      "generation": "Gen 7",
+      "notes": "1U 64G FC SAN switch; 7.34 kg empty (with dual PSUs/fans, no transceivers); corrected category to switch.",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade G720 Hardware Installation Guide",
+          "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g720-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "brocade-g730",
+      "manufacturer": "Brocade",
+      "model": "G730",
+      "part_number": null,
+      "family": "Brocade Gen 7 FC",
+      "generation": "Gen 7",
+      "category": "switch",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 86.7,
+        "width_mm": 440.0,
+        "depth_mm": 609.6,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g730-hig.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 21.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g730-hig.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade G730 Hardware Installation Guide",
+          "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g730-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "2U 64G FC SAN switch; 21.80 kg fully loaded (18.92 kg empty)."
+    },
+    {
+      "slug": "brocade-x6-4",
+      "manufacturer": "Brocade",
+      "model": "X6-4 Director",
+      "part_number": null,
+      "family": "Brocade X6 Director",
+      "generation": "Gen 6",
+      "category": "modular_switch",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 344.5,
+        "width_mm": 437.4,
+        "depth_mm": 610.4,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-x6andx7/x6-4-installguide.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 68.95,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-x6andx7/x6-4-installguide.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade X6-4 Installation Guide",
+          "source_url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-x6andx7/x6-4-installguide.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "8U 4-slot FC Director chassis; 24.49 kg empty, 68.95 kg fully loaded."
+    },
+    {
+      "slug": "brocade-x6-8",
+      "manufacturer": "Brocade",
+      "model": "X6-8 Director",
+      "part_number": null,
+      "family": "Brocade X6 Director",
+      "generation": "Gen 6",
+      "category": "modular_switch",
+      "u_height": 14.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 612.3,
+        "width_mm": 437.4,
+        "depth_mm": 610.4,
+        "status": "verified",
+        "source_url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/directors/x6-8-director/1-0/GUID-7E301F2D-AD60-41B6-AB7A-93590C1FC5B5_7.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 145.83,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/directors/x6-8-director/1-0/GUID-7E301F2D-AD60-41B6-AB7A-93590C1FC5B5_7.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade X6-8 TechDocs",
+          "source_url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/directors/x6-8-director/1-0/GUID-7E301F2D-AD60-41B6-AB7A-93590C1FC5B5_7.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "14U 8-slot FC Director chassis; 35.61 kg empty, 145.83 kg fully loaded."
+    },
+    {
+      "slug": "brocade-x7-4",
+      "manufacturer": "Brocade",
+      "model": "X7-4 Director",
+      "part_number": null,
+      "family": "Brocade X7 Director",
+      "generation": "Gen 7",
+      "category": "modular_switch",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 344.5,
+        "width_mm": 437.4,
+        "depth_mm": 610.4,
+        "status": "verified",
+        "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 68.95,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade X7 Director Specifications",
+          "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "8U 4-slot Gen 7 FC Director chassis; 24.50 kg empty, 68.95 kg fully loaded."
+    },
+    {
+      "slug": "brocade-x7-8",
+      "manufacturer": "Brocade",
+      "model": "X7-8 Director",
+      "part_number": null,
+      "family": "Brocade X7 Director",
+      "generation": "Gen 7",
+      "category": "modular_switch",
+      "u_height": 14.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 612.3,
+        "width_mm": 437.4,
+        "depth_mm": 610.4,
+        "status": "verified",
+        "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 145.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Broadcom Brocade X7 Director Specifications",
+          "source_url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "14U 8-slot Gen 7 FC Director chassis; 35.61 kg empty, 145.80 kg fully loaded."
+    }
+  ]
+}

@@ -1,0 +1,1697 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Belden",
+  "vendor_slug": "belden",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Belden"
+    }
+  ],
+  "known_gaps": [
+    "FX UHD/ECX fiber enclosures and racks require expansion."
+  ],
+  "devices": [
+    {
+      "slug": "belden-ax100041",
+      "manufacturer": "Belden",
+      "model": "AX100041",
+      "part_number": "NX7L26AA1",
+      "family": "AX10",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.126,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/AX100041.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/AX100041.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "824c0715405eadd629bc860ec2f2142749bba5a439c800661ccdbf169a884fab",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "belden-rv6ppf1u24bk",
+      "manufacturer": "Belden",
+      "model": "RV6PPF1U24BK",
+      "part_number": "RV6PPF1U24BK",
+      "family": "RV6",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.835,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "front_ports": [
+          {
+            "name": "F1",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F2",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F3",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F4",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F5",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F6",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F7",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F8",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F9",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F10",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F11",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F12",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F13",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F14",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F15",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F16",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F17",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F18",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F19",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F20",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F21",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F22",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F23",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F24",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "R1",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R2",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R3",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R4",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R5",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R6",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R7",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R8",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R9",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R10",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R11",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R12",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R13",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R14",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R15",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R16",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R17",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R18",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R19",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R20",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R21",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R22",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R23",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R24",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "F1",
+            "front_port_position": 1,
+            "rear_port": "R1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F2",
+            "front_port_position": 1,
+            "rear_port": "R2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F3",
+            "front_port_position": 1,
+            "rear_port": "R3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F4",
+            "front_port_position": 1,
+            "rear_port": "R4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F5",
+            "front_port_position": 1,
+            "rear_port": "R5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F6",
+            "front_port_position": 1,
+            "rear_port": "R6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F7",
+            "front_port_position": 1,
+            "rear_port": "R7",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F8",
+            "front_port_position": 1,
+            "rear_port": "R8",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F9",
+            "front_port_position": 1,
+            "rear_port": "R9",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F10",
+            "front_port_position": 1,
+            "rear_port": "R10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F11",
+            "front_port_position": 1,
+            "rear_port": "R11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F12",
+            "front_port_position": 1,
+            "rear_port": "R12",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F13",
+            "front_port_position": 1,
+            "rear_port": "R13",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F14",
+            "front_port_position": 1,
+            "rear_port": "R14",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F15",
+            "front_port_position": 1,
+            "rear_port": "R15",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F16",
+            "front_port_position": 1,
+            "rear_port": "R16",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F17",
+            "front_port_position": 1,
+            "rear_port": "R17",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F18",
+            "front_port_position": 1,
+            "rear_port": "R18",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F19",
+            "front_port_position": 1,
+            "rear_port": "R19",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F20",
+            "front_port_position": 1,
+            "rear_port": "R20",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F21",
+            "front_port_position": 1,
+            "rear_port": "R21",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F22",
+            "front_port_position": 1,
+            "rear_port": "R22",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F23",
+            "front_port_position": 1,
+            "rear_port": "R23",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F24",
+            "front_port_position": 1,
+            "rear_port": "R24",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 24,
+        "rear_ports": 24,
+        "port_mappings": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/RV6PPF1U24BK.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/RV6PPF1U24BK.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f57bc1c014d5a2a34eae39827ff903ce26c61847b3592b3a36a7b40f70ff885b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "belden-rv6ppf2u48bk",
+      "manufacturer": "Belden",
+      "model": "RV6PPF2U48BK",
+      "part_number": "RV6PPF2U48BK",
+      "family": "RV6",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.397,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "front_ports": [
+          {
+            "name": "F1",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F2",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F3",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F4",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F5",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F6",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F7",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F8",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F9",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F10",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F11",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F12",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F13",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F14",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F15",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F16",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F17",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F18",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F19",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F20",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F21",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F22",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F23",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F24",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F25",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F26",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F27",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F28",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F29",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F30",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F31",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F32",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F33",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F34",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F35",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F36",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F37",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F38",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F39",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F40",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F41",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F42",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F43",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F44",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F45",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F46",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F47",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "F48",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "R1",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R2",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R3",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R4",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R5",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R6",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R7",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R8",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R9",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R10",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R11",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R12",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R13",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R14",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R15",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R16",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R17",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R18",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R19",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R20",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R21",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R22",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R23",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R24",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R25",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R26",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R27",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R28",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R29",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R30",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R31",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R32",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R33",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R34",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R35",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R36",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R37",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R38",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R39",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R40",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R41",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R42",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R43",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R44",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R45",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R46",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R47",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          },
+          {
+            "name": "R48",
+            "type": "8p8c",
+            "color": "111111",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "F1",
+            "front_port_position": 1,
+            "rear_port": "R1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F2",
+            "front_port_position": 1,
+            "rear_port": "R2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F3",
+            "front_port_position": 1,
+            "rear_port": "R3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F4",
+            "front_port_position": 1,
+            "rear_port": "R4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F5",
+            "front_port_position": 1,
+            "rear_port": "R5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F6",
+            "front_port_position": 1,
+            "rear_port": "R6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F7",
+            "front_port_position": 1,
+            "rear_port": "R7",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F8",
+            "front_port_position": 1,
+            "rear_port": "R8",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F9",
+            "front_port_position": 1,
+            "rear_port": "R9",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F10",
+            "front_port_position": 1,
+            "rear_port": "R10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F11",
+            "front_port_position": 1,
+            "rear_port": "R11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F12",
+            "front_port_position": 1,
+            "rear_port": "R12",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F13",
+            "front_port_position": 1,
+            "rear_port": "R13",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F14",
+            "front_port_position": 1,
+            "rear_port": "R14",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F15",
+            "front_port_position": 1,
+            "rear_port": "R15",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F16",
+            "front_port_position": 1,
+            "rear_port": "R16",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F17",
+            "front_port_position": 1,
+            "rear_port": "R17",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F18",
+            "front_port_position": 1,
+            "rear_port": "R18",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F19",
+            "front_port_position": 1,
+            "rear_port": "R19",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F20",
+            "front_port_position": 1,
+            "rear_port": "R20",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F21",
+            "front_port_position": 1,
+            "rear_port": "R21",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F22",
+            "front_port_position": 1,
+            "rear_port": "R22",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F23",
+            "front_port_position": 1,
+            "rear_port": "R23",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F24",
+            "front_port_position": 1,
+            "rear_port": "R24",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F25",
+            "front_port_position": 1,
+            "rear_port": "R25",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F26",
+            "front_port_position": 1,
+            "rear_port": "R26",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F27",
+            "front_port_position": 1,
+            "rear_port": "R27",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F28",
+            "front_port_position": 1,
+            "rear_port": "R28",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F29",
+            "front_port_position": 1,
+            "rear_port": "R29",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F30",
+            "front_port_position": 1,
+            "rear_port": "R30",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F31",
+            "front_port_position": 1,
+            "rear_port": "R31",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F32",
+            "front_port_position": 1,
+            "rear_port": "R32",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F33",
+            "front_port_position": 1,
+            "rear_port": "R33",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F34",
+            "front_port_position": 1,
+            "rear_port": "R34",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F35",
+            "front_port_position": 1,
+            "rear_port": "R35",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F36",
+            "front_port_position": 1,
+            "rear_port": "R36",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F37",
+            "front_port_position": 1,
+            "rear_port": "R37",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F38",
+            "front_port_position": 1,
+            "rear_port": "R38",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F39",
+            "front_port_position": 1,
+            "rear_port": "R39",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F40",
+            "front_port_position": 1,
+            "rear_port": "R40",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F41",
+            "front_port_position": 1,
+            "rear_port": "R41",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F42",
+            "front_port_position": 1,
+            "rear_port": "R42",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F43",
+            "front_port_position": 1,
+            "rear_port": "R43",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F44",
+            "front_port_position": 1,
+            "rear_port": "R44",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F45",
+            "front_port_position": 1,
+            "rear_port": "R45",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F46",
+            "front_port_position": 1,
+            "rear_port": "R46",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F47",
+            "front_port_position": 1,
+            "rear_port": "R47",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "F48",
+            "front_port_position": 1,
+            "rear_port": "R48",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 48,
+        "rear_ports": 48,
+        "port_mappings": 48
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/RV6PPF2U48BK.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Belden/RV6PPF2U48BK.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6bf131643d86aef272def58efb6ac696d6b90eb5bc7fdefb84f75970038efe95",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "belden-ax100538-tw",
+      "manufacturer": "Belden",
+      "model": "AX100538+TW",
+      "part_number": "AX100538+TW",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:1",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "sc-upc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:1",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "sc-upc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "sc-upc",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:1",
+            "front_port_position": 1,
+            "rear_port": "{module}:1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:2",
+            "front_port_position": 1,
+            "rear_port": "{module}:2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:3",
+            "front_port_position": 1,
+            "rear_port": "{module}:3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:4",
+            "front_port_position": 1,
+            "rear_port": "{module}:4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:5",
+            "front_port_position": 1,
+            "rear_port": "{module}:5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:6",
+            "front_port_position": 1,
+            "rear_port": "{module}:6",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 6,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Belden/AX100538+TW.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Belden/AX100538+TW.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2fbae9979f50a5cab68aae0c8ccf1ebcbda1420235c25c14eecb80971c9fa49a",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

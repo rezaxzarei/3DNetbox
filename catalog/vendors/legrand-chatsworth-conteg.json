@@ -1,0 +1,2033 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Legrand / Chatsworth / Conteg",
+  "vendor_slug": "legrand-chatsworth-conteg",
+  "aliases": [
+    "Legrand",
+    "Chatsworth Products",
+    "CPI",
+    "Conteg"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Legrand, Chatsworth-Products, Conteg"
+    }
+  ],
+  "known_gaps": [
+    "CPI GlobalFrame/ZetaFrame and Legrand Nexpand cabinets require expansion."
+  ],
+  "devices": [
+    {
+      "slug": "chatsworth-products-12816-701",
+      "manufacturer": "Chatsworth-Products",
+      "model": "12816-701",
+      "part_number": "12816-701",
+      "family": "12816-701",
+      "generation": null,
+      "category": "ats_sts",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Input Power",
+            "type": "nema-5-15p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Power Outlet 1",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 2",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 3",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 4",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 5",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 6",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 7",
+            "type": "nema-5-20r"
+          },
+          {
+            "name": "Power Outlet 8",
+            "type": "nema-5-20r"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Chatsworth-Products/12816-701.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Chatsworth-Products/12816-701.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "45b2ab1577fb3352c138222cb439688084fb7246f7838a7819cb794ddefc2b05",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "legrand-6act8a",
+      "manufacturer": "Legrand",
+      "model": "6ACT8A",
+      "part_number": "6ACT8A",
+      "family": "6ACT8A",
+      "generation": null,
+      "category": "rack_accessory",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.458,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          },
+          {
+            "name": "3",
+            "position": "3"
+          },
+          {
+            "name": "4",
+            "position": "4"
+          },
+          {
+            "name": "5",
+            "position": "5"
+          },
+          {
+            "name": "6",
+            "position": "6"
+          },
+          {
+            "name": "7'",
+            "position": "7"
+          },
+          {
+            "name": "8",
+            "position": "8"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Legrand/6ACT8A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Legrand/6ACT8A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "40680c966b7bb4c5ee9871e8c94d616adad66d29b0a064be4fc632af173b8789",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "legrand-j06b0b",
+      "manufacturer": "Legrand",
+      "model": "J06B0B",
+      "part_number": "786776043884",
+      "family": "J06",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.361,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "Input Power",
+            "type": "nema-5-15p"
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "Power Outlet 1",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 2",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 3",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 4",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 5",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 6",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 7",
+            "type": "nema-5-15r"
+          },
+          {
+            "name": "Power Outlet 8",
+            "type": "nema-5-15r"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1,
+        "power_outlets": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Legrand/J06B0B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Legrand/J06B0B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d9fc5d0847a3951a7122c7ce1755973907ca86edcc83ab30a327b4e14a64ebc0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "racks": [
+    {
+      "slug": "conteg-ri7-15-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-15-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 15.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 778.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 65.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "655bada1dcd726c69caff7161875b31f5591403676c1b77f95b1060634d63e28",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-15-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-15-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 15.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 778.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 43.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "654e5b1130630b98ef9993769d10df035be3d9389a25061b1e969dd7fd858bda",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-15-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-15-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 15.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 778.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 54.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "152b4235773d8295f6374e1f589eee0ae7d273ba291462adc221a18410d962aa",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-15-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-15-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 15.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 778.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 74.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "40869f6a5ae4c468dd0b9bd39bc753bc34e5b9e146917f68dd0464587907b4db",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-15-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-15-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 15.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 778.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 65.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-15-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "710c5d61443d80b5ddad40f599c8defd9a54502adb219b93a8408e4aaf4af1c3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-21-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-21-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 21.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1045.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 70.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "23d648f814a126b010db993e631ba329957a7210ec02a8eea75cb201d83bf394",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-21-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-21-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 21.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1045.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 52.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9c84bdbf20361c72a6a246c72d6520304d48564bddecce62c33830982dd54a8d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-21-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-21-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 21.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1045.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 61.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ad105cd1c40d10eb86570c8c3cc6f593e28e3c1fc10c32f0c16466b70f58c510",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-21-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-21-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 21.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1045.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 82.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9a56ae3d44e4e07529c247dc5550c3ffa81fa90e0456fb92ee701510f72d1314",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-21-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-21-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 21.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1045.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 73.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-21-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7cc2e5fa848ec90ad8f0fd13cc20ae0410225367fb69beab352431ac34164c40",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-27-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-27-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 27.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1311.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 77.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "52af738c1dccb563df9133127a6698b8d0ac38ac25236c8e34375e1cb3976c99",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-27-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-27-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 27.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1311.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 61.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4bb8cec0fa6f04c8a4cbbd89a69848951cff3b54546dc3a0fa63da457d0e5e00",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-27-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-27-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 27.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1311.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 70.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1ebb7b772ba309e94f3fae5d57746b8a20e25ca8e673ee4f485a6209c9e70163",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-27-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-27-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 27.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1311.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 90.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e8a0d0c4dec88cfe7f96f92cc191ed3751e1aa6736718821e280745b7eb85f51",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-27-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-27-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 27.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1311.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 84.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-27-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "de9e594855e96d3d0fc5fd6ddfa0b01d67298c32bbeff4a134c29f3d770ec561",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 108.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ce4860fc57f5ef41a0f45181fa9e850a094ad73e1f338c1bc6f12f7630d19b59",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-60-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-60/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 600.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 116.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "07eb4ee58b609cb1256e8456c7d73ddf862b9a2fbad1112fcd0e2bfe3ccb60e1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 83.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "953327a2652a537aa7adca33b6a403987d75c6f926b290ec341f49cd5f66cc74",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 94.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "99b888e5797c8c4ec6385ab5f98588b409583aec901ac4d02bef7a06cb7f102d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 125.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ad401c65df5505b8acfc8a47cc06890889eecee0877f70d1d30e107cb1195da4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-80-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-80/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 800.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/rI7-42-80-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 143.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/rI7-42-80-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/rI7-42-80-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "229f4ada75649431d4b384a6ff71d2e8d55683a31414d3cf223d9f6d1a855a80",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-42-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-42-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 42.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 1978.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 116.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-42-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a5b793c7ee4ba39b0586b7ddc5d063b8e9fe099d726293d2704bf30c14c6dcf8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 115.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d03f3a2801335750ffff3094128b31cf5e09d547c5d8b9cda6252247e6b58326",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-60-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-60/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 600.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 123.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "dddad4f532ef4a81ba21e9437a5837ec5724adada34581c45c9b6f46f6a783c2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 88.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7fca863c8f8cf562a8fae390e99dfa66de12367ccf79f46791015c41df21cf7f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 100.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "892e54ba1ffdaa67aeba1afc45ac4b67d9f0d577c583a9f13637a7906f762d84",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 130.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8bb95c254cbac9bc403eeedb27b8ec8de6f61984bc657c32c05bd21a51cbb1bd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-80-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-80/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 800.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 149.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0af546873cce68505a61457fd5fa06a96a9a603c6e7fff8f1df81ea1fd8c7354",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-45-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-45-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 45.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2111.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 120.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-45-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8985601812703ca09057249345bb1b5d284c77100baff31760ca57cee34b50fe",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-60-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-60/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 600.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 120.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8a368183a05f86f6937be2d294e4f90a8b5ca5af1ba209175feb584d4627109a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-60-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-60/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 600.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 128.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7d79a511cb6a9c4341726b669a6c2d98f4693f31022a10e7dbea91003ed7ba5b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-60-60",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-60/60",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 600.0,
+        "depth_mm": 600.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-60.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 590.0
+      },
+      "weight": {
+        "value_kg": 95.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "aaa5e3d1e75e2a8313085c976d1ad6db70786564c3092d877f06daa395f8aeb2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-60-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-60/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 600.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 106.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-60-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "32708c1ef3041f925e68ea9d7db85092f8e049d191be3e8dbeded56e72e38bed",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-80-100",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-80/100",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 800.0,
+        "depth_mm": 1000.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-100.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 990.0
+      },
+      "weight": {
+        "value_kg": 139.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "67d365daa85b840af86855944d23a9380075deb95395e35d1a29ad69550fda47",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-80-120",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-80/120",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 800.0,
+        "depth_mm": 1200.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-120.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 1190.0
+      },
+      "weight": {
+        "value_kg": 157.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-120.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-120.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "977b3b54d430139ed323d7fec2cf11ddf3bbd8a7cefd201fe6deff2fae4c252d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "conteg-ri7-48-80-80",
+      "manufacturer": "Conteg",
+      "model": "Ri7-48-80/80",
+      "form_factor": "4-post-cabinet",
+      "rack_width_inches": 19.0,
+      "u_height": 48.0,
+      "starting_unit": 1,
+      "desc_units": false,
+      "dimensions_mm": {
+        "height_mm": 2245.0,
+        "width_mm": 800.0,
+        "depth_mm": 800.0,
+        "status": "verified",
+        "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-80.yaml",
+        "retrieved_at": "2026-12-23",
+        "mounting_depth_max_mm": 790.0
+      },
+      "weight": {
+        "value_kg": 124.0,
+        "status": "verified"
+      },
+      "fidelity_tier": "T0",
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-80.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/rack-types/Conteg/RI7-48-80-80.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ca0c45a2664952a557c329bcbc0a1d0da4d33c1c5a80fb0f701a8d8dbe32db33",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "form_factor",
+            "width",
+            "u_height",
+            "outer_dimensions",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_bay_types": []
+}

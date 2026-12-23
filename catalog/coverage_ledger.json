@@ -1,0 +1,6050 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-22T21:25:26Z",
+  "totals": {
+    "vendors": 54,
+    "devices": 5150,
+    "modules": 1877,
+    "racks": 114,
+    "module_bay_types": 144,
+    "devices_dims_verified": 296,
+    "racks_dims_verified": 114,
+    "upstream_img_refs": 1505,
+    "tier_T0": 6825,
+    "tier_T1": 26,
+    "tier_T2": 281,
+    "tier_T3": 9,
+    "standards_entries": 208
+  },
+  "vendors": [
+    {
+      "vendor": "A10",
+      "vendor_slug": "a10",
+      "devices_found": 7,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "eos": 6,
+        "UNVERIFIED": 1
+      },
+      "tiers": {
+        "T0": 1,
+        "T1": 0,
+        "T2": 6,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Thunder ADC",
+          "found": 5,
+          "dims_verified": 5,
+          "tier_T2": 5
+        },
+        {
+          "family": "Thunder",
+          "found": 2,
+          "dims_verified": 1,
+          "tier_T2": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: A10"
+        },
+        {
+          "name": "A10 Networks Thunder Series Hardware Installation Portal",
+          "url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "A10 Networks End-of-Sales Notice Hub",
+          "url": "https://www.a10networks.com/support/end-of-sales/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Only 2 models in devicetype-library; AX and Thunder ADC/CGN/CFW families require official datasheet expansion.",
+        "Current-generation Thunder 1060S/3060S/5460S/5860S/7655S/14045 and legacy AX Series models remain to be added from current A10 datasheets."
+      ]
+    },
+    {
+      "vendor": "Allied Telesis",
+      "vendor_slug": "allied-telesis",
+      "devices_found": 79,
+      "modules_found": 36,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 79
+      },
+      "tiers": {
+        "T0": 115,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "X53",
+          "found": 14,
+          "tier_T0": 14
+        },
+        {
+          "family": "X51",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "X23",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "GS98",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "X93",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "IE20",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "IE34",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "X33",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "X95",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "SwitchBlade",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "AR20",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "GS94",
+          "found": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Allied Telesis"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require vendor datasheet verification."
+      ]
+    },
+    {
+      "vendor": "APC / Schneider Electric",
+      "vendor_slug": "apc-schneider",
+      "devices_found": 173,
+      "modules_found": 7,
+      "racks_found": 9,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 9,
+      "devices_with_upstream_img_ref_non_redistributable": 38,
+      "lifecycle": {
+        "UNVERIFIED": 166,
+        "active": 7
+      },
+      "tiers": {
+        "T0": 177,
+        "T1": 0,
+        "T2": 11,
+        "T3": 1
+      },
+      "top_families": [
+        {
+          "family": "AP44",
+          "found": 20,
+          "tier_T0": 20,
+          "upstream_img_ref": 16
+        },
+        {
+          "family": "AP79",
+          "found": 14,
+          "tier_T0": 14,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "AP95",
+          "found": 12,
+          "tier_T0": 12
+        },
+        {
+          "family": "AP78",
+          "found": 10,
+          "tier_T0": 10
+        },
+        {
+          "family": "Smart-UPS SRT",
+          "found": 10,
+          "tier_T0": 9,
+          "dims_verified": 1,
+          "upstream_img_ref": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "AP88",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "AP89",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "SMT22",
+          "found": 5,
+          "tier_T0": 5,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "AP60",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "AP75",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "SMT15",
+          "found": 4,
+          "tier_T0": 4,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "AP77",
+          "found": 3,
+          "tier_T0": 3
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: APC, Schneider Electric"
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter SX 42U 600x1070 mm (AR3100)",
+          "url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Pilot #7 rack verified: 1991 x 600 x 1070 mm, mounting depth 190.5-914.9 mm (191-915 mm), net weight 125 kg."
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter SX 42U 750x1070 mm (AR3150)",
+          "url": "https://shop.se.com/pro/us/en/product/apc-netshelter-sx-server-rack-enclosure-42u-black-1991-4h-x-750w-x-1070d-mm/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter SX 42U 600x1200 mm (AR3300)",
+          "url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1200d-mm-ar3300.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter SX 42U 750x1200 mm (AR3350)",
+          "url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter SX 48U 600x1070 mm (AR3107)",
+          "url": "https://www.se.com/be/en/product/AR3107/apc-netshelter-sx-server-rack-enclosure-48u-black-2258h-x-600w-x-1070d-mm/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC Rack PDU 2G Metered 0U (AP8858)",
+          "url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Pilot #8 device verified: 902 x 56 x 44 mm, net weight 2.93 kg."
+        },
+        {
+          "name": "Schneider Electric / APC Rack PDU 2G Switched 0U 32A 230V (AP8953)",
+          "url": "https://www.se.com/il/en/product/AP8953/rack-pdu-2g-switched-zerou-32a-230v-21-c13-3-c19/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC Rack PDU 2G Switched 0U 16A/20A (AP8959)",
+          "url": "https://www.se.com/il/en/product/AP8959/rack-pdu-2g-switched-zerou-20a-208v-16a-230v-21-c13-3-c19/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC NetShelter Rack ATS 1U 10A 230V (AP4421A)",
+          "url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC Smart-UPS 1500VA RM 2U Datasheet (SMT1500RM2U)",
+          "url": "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC Smart-UPS 3000VA RM 2U (SMT3000RM2U)",
+          "url": "https://www.se.com/us/en/product/SMT3000RM2U/apc-smartups-line-interactive-3kva-rackmount-2u-120v-6x-nema-515r+2x-nema-520r-outlets-smartslot-avr-lcd/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Schneider Electric / APC Smart-UPS On-Line 5000VA RM 3U Datasheet (SRT5KRMXLT)",
+          "url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "download.schneider-electric.com PDFs return 403 to bare curl; se.com product pages accessible."
+      ]
+    },
+    {
+      "vendor": "Arista",
+      "vendor_slug": "arista",
+      "devices_found": 294,
+      "modules_found": 90,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 186,
+      "lifecycle": {
+        "UNVERIFIED": 294
+      },
+      "tiers": {
+        "T0": 378,
+        "T1": 0,
+        "T2": 6,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "DCS-70",
+          "found": 103,
+          "upstream_img_ref": 78,
+          "tier_T0": 100,
+          "dims_verified": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "DCS-72",
+          "found": 96,
+          "tier_T0": 94,
+          "upstream_img_ref": 68,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "DCS-71",
+          "found": 44,
+          "tier_T0": 44,
+          "upstream_img_ref": 6
+        },
+        {
+          "family": "CCS-72",
+          "found": 23,
+          "upstream_img_ref": 22,
+          "tier_T0": 22,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "DCS-73",
+          "found": 7,
+          "tier_T0": 7,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "DCS-75",
+          "found": 5,
+          "upstream_img_ref": 4,
+          "tier_T0": 5
+        },
+        {
+          "family": "CCS-71",
+          "found": 3,
+          "upstream_img_ref": 2,
+          "tier_T0": 3
+        },
+        {
+          "family": "CCS-75",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "AWE-72",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "DCS-78",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "AP-C330",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "AP-C360",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Arista"
+        },
+        {
+          "name": "Arista 7050X3 Series Datasheet",
+          "url": "https://www.arista.com/assets/data/pdf/Datasheets/7050X3-Datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Arista 7280R3 1RU Gen3 QSG",
+          "url": "https://www.arista.com/jp/qsg-7280-series-1ru-gen3/7280-series-1ru-gen3-overview",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Arista 7280R3 Series Overview",
+          "url": "https://www.arista.com/en/qsg-7280r3-series/7280r3-series-overview",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Arista 7060X5 Series Datasheet",
+          "url": "https://www.arista.com/assets/data/pdf/Datasheets/7060X5-Datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Arista CCS-720XP Series Datasheet",
+          "url": "https://www.arista.com/assets/data/pdf/Datasheets/CCS-720XP-Datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Older 7124/7150/7500E EOL chassis and newer 7800R4/7060X6 variants partially missing."
+      ]
+    },
+    {
+      "vendor": "Avocent",
+      "vendor_slug": "avocent",
+      "devices_found": 40,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 40
+      },
+      "tiers": {
+        "T0": 40,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "ACS",
+          "found": 12,
+          "tier_T0": 12
+        },
+        {
+          "family": "PM10",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "PM20",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "PM30",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ACS16",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "ACS48",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "ACS60",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "Cyclades",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DSR20",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DSRIQ-PS2",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DSRIQ-SRL",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DSRIQ-USB",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Avocent"
+        }
+      ],
+      "known_gaps": [
+        "KVM drawers and ACS console servers require mm dimension verification."
+      ]
+    },
+    {
+      "vendor": "Belden",
+      "vendor_slug": "belden",
+      "devices_found": 3,
+      "modules_found": 1,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 2,
+      "lifecycle": {
+        "UNVERIFIED": 3
+      },
+      "tiers": {
+        "T0": 4,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "RV6",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "AX10",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Belden"
+        }
+      ],
+      "known_gaps": [
+        "FX UHD/ECX fiber enclosures and racks require expansion."
+      ]
+    },
+    {
+      "vendor": "Broadcom",
+      "vendor_slug": "broadcom",
+      "devices_found": 0,
+      "modules_found": 24,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {},
+      "tiers": {
+        "T0": 24,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Broadcom Corporation, Qlogic"
+        }
+      ],
+      "known_gaps": [
+        "HBA/NIC module-types only in devicetype-library."
+      ]
+    },
+    {
+      "vendor": "Brocade",
+      "vendor_slug": "brocade",
+      "devices_found": 33,
+      "modules_found": 6,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 9,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 33
+      },
+      "tiers": {
+        "T0": 30,
+        "T1": 0,
+        "T2": 9,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "ICX",
+          "found": 20,
+          "tier_T0": 20
+        },
+        {
+          "family": "Brocade Gen 6 FC",
+          "found": 3,
+          "dims_verified": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "Brocade Gen 7 FC",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "Brocade X6 Director",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "Brocade X7 Director",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "FastIron",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "300",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SAN",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Brocade"
+        },
+        {
+          "name": "Broadcom Brocade G610 Hardware TechDocs",
+          "url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/switches/g610-switch/1-0/GUID-0C7F5F71-2F73-443A-A7F4-FB02A392DE8F_3.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade G620 Hardware Installation Guide",
+          "url": "https://techdocs.broadcom.com/g620-switch",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade G630 Hardware Installation Guide",
+          "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g630-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade G720 Hardware Installation Guide",
+          "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g720-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade G730 Hardware Installation Guide",
+          "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-switches/g730-hig.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade X6-4 Director Installation Guide",
+          "url": "https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/pdf/fc-networking/hardware-x6andx7/x6-4-installguide.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade X6-8 Director TechDocs",
+          "url": "https://techdocs.broadcom.com/us/en/fibre-channel-networking/directors/x6-8-director/1-0/GUID-7E301F2D-AD60-41B6-AB7A-93590C1FC5B5_7.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Broadcom Brocade X7 Director Specifications",
+          "url": "https://docs.broadcom.com/docs/X7-Director-Recycle-RM",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Fibre Channel SAN switches & directors (G610/G620/G720/X6/X7/DCX) heavily under-represented in devicetype-library.",
+        "Legacy Brocade 5100/5300/6510/6520, DCX/DCX 8510 directors, and Brocade G710/G730X/7850 extension switches remain to be cataloged."
+      ]
+    },
+    {
+      "vendor": "Check Point",
+      "vendor_slug": "check-point",
+      "devices_found": 57,
+      "modules_found": 13,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 3,
+      "lifecycle": {
+        "UNVERIFIED": 57
+      },
+      "tiers": {
+        "T0": 63,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "SG15",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "SG25",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "SG39",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "SG14",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "SG16",
+          "found": 3,
+          "tier_T0": 2,
+          "upstream_img_ref": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "SG19",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "SG29",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "CPAC-15",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MHO-14",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MHO-17",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "Quantum",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "SG11",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Check Point"
+        },
+        {
+          "name": "Check Point 6200 Security Gateway Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/6200-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point 6600 Security Gateway Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/6600HS-MHS-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point 7000 Security Gateway Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/7000-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point Quantum Force 9100 Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/quantum-force-9100-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point Quantum Force 9400 Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/quantum-force-9400-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point 16200 Security Gateway Datasheet",
+          "url": "https://www.checkpoint.com/downloads/products/16200-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Check Point Quantum LightSpeed QLS250 Datasheet",
+          "url": "https://community.checkpoint.com/fyrhh23835/attachments/fyrhh23835/appliances-and-gaia/33174/1/ds-QLS250-appliance.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy 4000/12000/21000 and newest Quantum Force generations partially missing."
+      ]
+    },
+    {
+      "vendor": "Ciena",
+      "vendor_slug": "ciena",
+      "devices_found": 73,
+      "modules_found": 34,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 58,
+      "lifecycle": {
+        "UNVERIFIED": 73
+      },
+      "tiers": {
+        "T0": 107,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "3926",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "3928",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "3948",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "3984",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5130",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5132",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5134",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5144",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5164",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5166",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5168",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5169",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Ciena"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require Ciena hardware manual verification."
+      ]
+    },
+    {
+      "vendor": "Cisco",
+      "vendor_slug": "cisco",
+      "devices_found": 1150,
+      "modules_found": 561,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 26,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 452,
+      "lifecycle": {
+        "UNVERIFIED": 1134,
+        "eol": 4,
+        "active": 11,
+        "eos": 1
+      },
+      "tiers": {
+        "T0": 1683,
+        "T1": 6,
+        "T2": 19,
+        "T3": 3
+      },
+      "top_families": [
+        {
+          "family": "Meraki",
+          "found": 126,
+          "tier_T0": 125,
+          "upstream_img_ref": 30,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "ISR",
+          "found": 47,
+          "tier_T0": 47,
+          "upstream_img_ref": 6
+        },
+        {
+          "family": "Aironet",
+          "found": 38,
+          "tier_T0": 38
+        },
+        {
+          "family": "C93",
+          "found": 17,
+          "upstream_img_ref": 1,
+          "tier_T0": 17
+        },
+        {
+          "family": "ASA55",
+          "found": 16,
+          "upstream_img_ref": 9,
+          "tier_T0": 15,
+          "dims_verified": 1,
+          "tier_T1": 1
+        },
+        {
+          "family": "SG25",
+          "found": 14,
+          "tier_T0": 14,
+          "upstream_img_ref": 11
+        },
+        {
+          "family": "SG35",
+          "found": 14,
+          "tier_T0": 14,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "N54",
+          "found": 13,
+          "upstream_img_ref": 10,
+          "tier_T0": 13
+        },
+        {
+          "family": "ASR-99",
+          "found": 12,
+          "upstream_img_ref": 12,
+          "tier_T0": 12
+        },
+        {
+          "family": "CBS35",
+          "found": 11,
+          "upstream_img_ref": 2,
+          "tier_T0": 11
+        },
+        {
+          "family": "ASR10",
+          "found": 10,
+          "upstream_img_ref": 10,
+          "tier_T0": 9,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "CBS25",
+          "found": 10,
+          "upstream_img_ref": 9,
+          "tier_T0": 10
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Cisco"
+        },
+        {
+          "name": "Cisco Catalyst 9400 Series Data Sheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-ser-data-sheet-cte-en.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Akamai WAF returned HTTP 403 to bare curl; verified via search index grounding."
+        },
+        {
+          "name": "Cisco Catalyst 9200/9300/9500/9600/2960-X/3850/6500-E Data Sheets & HIGs",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Official Cisco datasheets and hardware installation guides verified via search index grounding."
+        },
+        {
+          "name": "Cisco Nexus 9000 & MDS 9148T Hardware Installation Guides",
+          "url": "https://www.cisco.com/c/en/us/td/docs/dcn/hw/nx-os/nexus9000/93180yc-fx3/cisco-nexus-93180yc-fx3-nx-os-mode-switch-hardware-installation-guide/m_n93xxx_system_specs.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Official Nexus 93180YC-FX3, N9K-C9504, N9K-C9508, and MDS 9148T specifications verified via search index grounding."
+        },
+        {
+          "name": "Cisco ASR/ISR/NCS/7600 & Secure Firewall / ASA / UCS / WLC / Meraki Datasheets",
+          "url": "https://documentation.meraki.com/SASE_and_SD-WAN/MX/Product_Information/Overviews_and_Datasheets/MX250_Datasheet",
+          "retrieved_at": "2026-12-22",
+          "access_status": "partial",
+          "notes": "Verified official physical dimensions and Cisco End-of-Sale / Last Date of Support milestones."
+        }
+      ],
+      "known_gaps": [
+        "Legacy Catalyst 2960/3560/3750/4500/6500, 7600, CRS, older ASA/ISR/MDS, and newer UCS X-Series / Catalyst 9000X SKUs only partially covered in devicetype-library; www.cisco.com blocks bare automated HTTP fetches via Akamai WAF.",
+        "Legacy CRS-1/CRS-3/CRS-X carrier routing chassis, full Catalyst 4500/6500/7600 line-card matrices, and newer Catalyst 9350/Nexus 9800 SKUs still require per-card mm dimension verification in subsequent batches.",
+        "www.cisco.com enforces Akamai WAF blocking automated crawlers (HTTP 403 to bare curl)."
+      ]
+    },
+    {
+      "vendor": "CommScope",
+      "vendor_slug": "commscope",
+      "devices_found": 18,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 7,
+      "lifecycle": {
+        "UNVERIFIED": 18
+      },
+      "tiers": {
+        "T0": 26,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "HTK-19",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "360-E-MOD-1U-24",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "360-IPR-1100-E-GS6-1U-24",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "360-iP-1100-E-GS6-1U-24",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "360-imV-CNTRLR",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "360G2-1U-MOD-FX",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "360G2-1U-MOD-SD",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "CPP-SDDM-SL-1U-24",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "CPP-UDDM-M-1U-24",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "CPPA-UDDM-M-2U-48",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "FMS-K2BI-L1A1-48-SP",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "HD-1",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: CommScope"
+        }
+      ],
+      "known_gaps": [
+        "FACT/NG4/Propel ODF racks and panels require datasheet expansion."
+      ]
+    },
+    {
+      "vendor": "Corning",
+      "vendor_slug": "corning",
+      "devices_found": 6,
+      "modules_found": 7,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 3,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "active": 3,
+        "UNVERIFIED": 3
+      },
+      "tiers": {
+        "T0": 8,
+        "T1": 0,
+        "T2": 2,
+        "T3": 3
+      },
+      "top_families": [
+        {
+          "family": "EDGE",
+          "found": 3,
+          "dims_verified": 3,
+          "tier_T3": 1,
+          "tier_T2": 2
+        },
+        {
+          "family": "CCH-01",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "EDGE-01",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MAXCSV-02",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Corning"
+        },
+        {
+          "name": "Corning Optical Communications eCatalog — EDGE-01U 1U Housing",
+          "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Verified EDGE-01U dimensions (44 x 432 x 561 mm) and weight (5.4 kg)."
+        },
+        {
+          "name": "Corning Optical Communications eCatalog — EDGE-02U 2U Housing",
+          "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Verified EDGE-02U dimensions (88 x 432 x 561 mm) and weight (8.6 kg)."
+        },
+        {
+          "name": "Corning Optical Communications eCatalog — EDGE-04U 4U Housing",
+          "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Verified EDGE-04U dimensions (177 x 432 x 561 mm) and weight (14.5 kg)."
+        },
+        {
+          "name": "Corning EDGE Solutions Family Specification (LAN-2267-AEN)",
+          "url": "https://www.corning.com/catalog/coc/documents/solution-specifications/LAN-2267-AEN.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Corning eCatalog — EDGE Module ECM-UM12-05-93Q (OM4 12F LC Duplex to MTP)",
+          "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Verified 12 x 92 x 125 mm, OM4 50um multimode, 6x shuttered LC Duplex aqua front to pinned MTP rear."
+        },
+        {
+          "name": "Corning eCatalog — EDGE Module ECM-UM12-04-89G (OS2 12F LC Duplex to MTP)",
+          "url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Verified 12 x 90 x 125 mm, OS2 bend-improved single-mode, 6x shuttered LC Duplex blue front to pinned MTP rear."
+        }
+      ],
+      "known_gaps": [
+        "Centrix ODF frames and CCH/EDGE8 cassette variants partially covered."
+      ]
+    },
+    {
+      "vendor": "CyberPower",
+      "vendor_slug": "cyberpower",
+      "devices_found": 17,
+      "modules_found": 2,
+      "racks_found": 1,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 1,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 17
+      },
+      "tiers": {
+        "T0": 20,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "CP15",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "CPS12",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "PDU20",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "BR10",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "CPS-12",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "OR10",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "OR15",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "OR22",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "OR60",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "PDU15",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "PDU24",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "PDU41",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: CyberPower"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Dell",
+      "vendor_slug": "dell",
+      "devices_found": 180,
+      "modules_found": 103,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 28,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 45,
+      "lifecycle": {
+        "UNVERIFIED": 161,
+        "eol": 4,
+        "active": 15
+      },
+      "tiers": {
+        "T0": 254,
+        "T1": 6,
+        "T2": 22,
+        "T3": 1
+      },
+      "top_families": [
+        {
+          "family": "PowerEdge R",
+          "found": 14,
+          "dims_verified": 14,
+          "upstream_img_ref": 5,
+          "tier_T2": 10,
+          "tier_T1": 3,
+          "tier_T3": 1
+        },
+        {
+          "family": "PowerConnect",
+          "found": 12,
+          "tier_T0": 12,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "OptiPlex",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "VxRail",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "PowerScale",
+          "found": 3,
+          "tier_T0": 3,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "PowerEdge MX",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "PowerSwitch S3048-ON",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "Powerscale",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "UPS",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "Unity",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "49H29",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "Compellent SC",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T1": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Dell"
+        },
+        {
+          "name": "Dell Technologies Product Documentation & Support Manuals (www.dell.com/support/manuals)",
+          "url": "https://www.dell.com/support/manuals/en-us/poweredge-r770/r770_ism_pub/chassis-dimensions?guid=guid-d0d91829-2483-4a5a-a4bd-8c0de309610e&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Direct automated HTTP requests receive HTTP 403 (Akamai WAF); Installation and Service Manual dimension/weight tables verified via search index grounding."
+        },
+        {
+          "name": "Dell Technologies Spec Sheets & Technical Guidebooks CDN (i.dell.com)",
+          "url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-mx7000-spec-sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Direct HTTP 200 verified on i.dell.com PDF spec sheets and technical guidebooks for PowerEdge, EqualLogic, and Force10."
+        }
+      ],
+      "known_gaps": [
+        "Legacy PowerEdge 9G-13G, Force10, EqualLogic, Compellent, PowerVault, Unity, and PowerStore generations under-represented in devicetype-library; www.dell.com enforces Akamai WAF blocking automated crawlers.",
+        "Dell does not publish a centralized public model-wide EOSL table for PowerEdge servers; support lifecycle is tracked per unit Service Tag (EOSL dates for R710/R720/R730 and EqualLogic PS6100 are only publicly summarized by third-party trackers).",
+        "PowerEdge tower servers (T550/T560/T640), PowerEdge C-series (C6520/C6620), PowerMax, PowerScale expansion nodes, and older Force10 Z-series/C-series modular switches require follow-up official datasheet enrichment.",
+        "Additional devices added from official Dell documentation carry empty components ({}) until detailed per-port NetBox component extraction is completed in Phase 1/2.",
+        "Dell Force10 S4810 exact weight varies by PSU/fan SKU and is left UNVERIFIED pending installation manual lookup."
+      ]
+    },
+    {
+      "vendor": "Eaton",
+      "vendor_slug": "eaton",
+      "devices_found": 76,
+      "modules_found": 4,
+      "racks_found": 2,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 2,
+      "devices_with_upstream_img_ref_non_redistributable": 22,
+      "lifecycle": {
+        "UNVERIFIED": 76
+      },
+      "tiers": {
+        "T0": 82,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Tripp",
+          "found": 27,
+          "tier_T0": 27,
+          "upstream_img_ref": 14
+        },
+        {
+          "family": "Tripp-Lite",
+          "found": 22,
+          "tier_T0": 22,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "5PX1500iRT",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5PX2200IRT",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5PX3000IRT2U",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5PX3000RTN",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5SX1750RAU",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "9PX",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "9PX3000iRT2U",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "9PX3000iRT3U",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "9PX5KIRTN",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "9PX6K",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Eaton"
+        }
+      ],
+      "known_gaps": [
+        "Additional ePDU G3/G4, 9PX/93PM UPS, and rack enclosures require datasheet expansion."
+      ]
+    },
+    {
+      "vendor": "Edgecore",
+      "vendor_slug": "edgecore",
+      "devices_found": 19,
+      "modules_found": 11,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 6,
+      "lifecycle": {
+        "UNVERIFIED": 19
+      },
+      "tiers": {
+        "T0": 30,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "AS73",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "AS46",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ECS45",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ES35",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "5812-54X-O-AC-B",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5912-54X-O-AC-F",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5912-54XM-O-AC-F",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "7726-32X-O",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "AS57",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "AS59",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "ECS20",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "ECS41",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Edgecore"
+        }
+      ],
+      "known_gaps": [
+        "Additional OCP/SONiC whitebox switches require datasheet expansion."
+      ]
+    },
+    {
+      "vendor": "Extreme Networks",
+      "vendor_slug": "extreme-networks",
+      "devices_found": 231,
+      "modules_found": 86,
+      "racks_found": 0,
+      "module_bay_types_found": 2,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 42,
+      "lifecycle": {
+        "UNVERIFIED": 231
+      },
+      "tiers": {
+        "T0": 311,
+        "T1": 0,
+        "T2": 6,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "X44",
+          "found": 28,
+          "tier_T0": 28,
+          "upstream_img_ref": 12
+        },
+        {
+          "family": "X45",
+          "found": 20,
+          "tier_T0": 20
+        },
+        {
+          "family": "X46",
+          "found": 19,
+          "tier_T0": 19
+        },
+        {
+          "family": "FABRICENGINE-54",
+          "found": 15,
+          "tier_T0": 15
+        },
+        {
+          "family": "FABRICENGINE-55",
+          "found": 11,
+          "tier_T0": 10,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "FABRICENGINE-53",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "X25",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "FABRICENGINE-42",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "X62",
+          "found": 5,
+          "upstream_img_ref": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "X67",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "FABRICENGINE-57",
+          "found": 4,
+          "tier_T0": 3,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "X43",
+          "found": 4,
+          "tier_T0": 4
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Extreme Networks"
+        },
+        {
+          "name": "Extreme Networks 5520 Series Installation Guide",
+          "url": "https://documentation.extremenetworks.com/5520%20Series%20Installation%20Guide/downloads/5520_Series_Installation_Guide.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Extreme Networks 5720 Series Technical Specifications",
+          "url": "https://documentation.extremenetworks.com/5720%20Series%20Installation%20Guide/Universal_Hardware/5720_Series_Installation_Guide/topics/5720_series_technical_specifications.shtml",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Extreme Networks SLX 9150 Hardware Specifications",
+          "url": "https://documentation.extremenetworks.com/slxos/HW/20.1.1/slx9150/GUID-6093F076-E0A7-454C-9661-D1D7A785A657.shtml",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Extreme Networks SLX 9250 Hardware Specifications",
+          "url": "https://documentation.extremenetworks.com/slxos/hw/20xx/20.1.1/slx9250/GUID-3C0CA481-7E1B-4A8B-AE7A-CC37F8A32E14.shtml",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Extreme Networks VSP 7400 Hardware Documentation",
+          "url": "https://documentation.extremenetworks.com/VOSS/VSP7400/HW/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Extreme Networks X695 Hardware Specifications",
+          "url": "https://documentation.extremenetworks.com/summit/GUID-54A83CEF-1912-41F5-9397-4BD208543AB3.shtml",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy Summit/BlackDiamond/Avaya ERS models partially missing."
+      ]
+    },
+    {
+      "vendor": "F5",
+      "vendor_slug": "f5",
+      "devices_found": 23,
+      "modules_found": 4,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 15,
+      "lifecycle": {
+        "UNVERIFIED": 23
+      },
+      "tiers": {
+        "T0": 20,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "BIG-IP rSeries",
+          "found": 6,
+          "upstream_img_ref": 6,
+          "tier_T0": 4,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "BIG-IP 2000",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP 3900",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP 4000s",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP 4200v",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP 5200v",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP 5250v",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP VPR-C2400",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "BIG-IP i2600",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP i2800",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP i4600",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "BIG-IP i4800",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: F5"
+        },
+        {
+          "name": "F5 BIG-IP i5000/i7000/i10000/i11000 Platform Guide",
+          "url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "F5 BIG-IP iSeries Hardware Datasheet",
+          "url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "F5 BIG-IP r5000/r10000 Series Platform Guide",
+          "url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "F5 VIPRION 2400 Platform Guide",
+          "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy BIG-IP 1600/3600/6900/8900/VIPRION blades and newest VELOS/rSeries partially missing."
+      ]
+    },
+    {
+      "vendor": "Fortinet",
+      "vendor_slug": "fortinet",
+      "devices_found": 193,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 32,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 62,
+      "lifecycle": {
+        "UNVERIFIED": 180,
+        "active": 13
+      },
+      "tiers": {
+        "T0": 169,
+        "T1": 2,
+        "T2": 30,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "FortiAP",
+          "found": 21,
+          "tier_T0": 21
+        },
+        {
+          "family": "FortiAnalyzer",
+          "found": 6,
+          "dims_verified": 5,
+          "tier_T2": 5,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "FortiWeb",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "FortiGate Rugged",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "FortiGate 50G",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "FortiManager",
+          "found": 3,
+          "dims_verified": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "FortiADC",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FortiAuthenticator",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FortiExtender",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FortiGate 7000F",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "FortiProxy",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FortiSwitch 100F",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2,
+          "upstream_img_ref": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Fortinet"
+        },
+        {
+          "name": "Fortinet Official Data Sheets CDN (www.fortinet.com/content/dam/fortinet/assets/data-sheets/*.pdf)",
+          "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/Fortinet_Product_Matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Direct HTTP 200 PDFs verified for Product Matrix, FortiGate 40F/60F/80F/120G/400F/900G/1000F/1800F/2600F/3000F/4200F/7000F, FortiSwitch Secure Access (124F/148F), and FortiAnalyzer (810G/3100G)."
+        },
+        {
+          "name": "Archived Official Fortinet Data Sheets via Internet Archive Wayback Machine",
+          "url": "https://web.archive.org/web/20201103043609if_/https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortigate-200f-series.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Direct HTTP 200 archived official fortinet.com PDFs used for models superseded on fortinet.com: FG-100F, FG-200F (Pilot #4), FG-600F, FG-6500F, FG-100E, FG-200E, FS-448E, FS-1048E, FS-3032E, FAZ-200F/800G/3000G, and FMG-200G/1000F/3000G."
+        },
+        {
+          "name": "Fortinet Document Library Hardware Guides (docs.fortinet.com)",
+          "url": "https://docs.fortinet.com/product/fortigate/hardware",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "QuickStart Guides checked for FG-100E/200E/100F/200F/600F; QSGs omit full metric dimension tables, so primary dimension/weight extraction used official Fortinet PDF data sheets."
+        },
+        {
+          "name": "Fortinet Support Portal Product Life Cycle (support.fortinet.com)",
+          "url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx",
+          "retrieved_at": "2026-12-22",
+          "access_status": "partial",
+          "notes": "Official hardware EOO/LSED/EOSL calendar table requires authenticated Fortinet customer account login; models not present in the live Product Matrix retain lifecycle.status='UNVERIFIED'."
+        }
+      ],
+      "known_gaps": [
+        "Legacy B/C/D/E FortiGate generations and FortiAnalyzer/FortiManager/FortiADC/FortiWeb appliances only partially represented in devicetype-library.",
+        "Fortinet gates exact hardware End-of-Order (EOO) and End-of-Support (EOSL) dates behind authenticated support.fortinet.com login; models not listed in the live Fortinet Product Matrix (including legacy E-series FG-100E/200E and superseded F/G models) carry lifecycle.status='UNVERIFIED' with null dates rather than relying on unverified third-party EOSL trackers.",
+        "8 additional verified Fortinet models added from official datasheets (FG-4200F, FG-6500F, FAZ-200F/800G/3000G, FMG-200G/1000F/3000G) carry empty components ({}) until per-port NetBox component extraction is completed.",
+        "Remaining 161 baseline Fortinet DTL devices (FortiAPs, FortiWeb, FortiProxy, FortiGate D/E/G sub-variants, FortiSwitch PoE/FPOE/D/G variants) and 8 PSU modules retain T0/UNVERIFIED dimensions pending Batch 2 enrichment."
+      ]
+    },
+    {
+      "vendor": "FS",
+      "vendor_slug": "fs",
+      "devices_found": 51,
+      "modules_found": 75,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 6,
+      "lifecycle": {
+        "UNVERIFIED": 51
+      },
+      "tiers": {
+        "T0": 126,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "S58",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "S39",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "FHD-1",
+          "found": 4,
+          "upstream_img_ref": 3,
+          "tier_T0": 4
+        },
+        {
+          "family": "S34",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "C6",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "IES31",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "N85",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "S55",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FHD-2",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "FHD-4",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "FHD-FPP5DRL",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "FHU-96",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: FS"
+        }
+      ],
+      "known_gaps": [
+        "Switches, FHD/FHX fiber panels, and transceiver/DAC lines partially covered."
+      ]
+    },
+    {
+      "vendor": "Generic",
+      "vendor_slug": "generic",
+      "devices_found": 68,
+      "modules_found": 2,
+      "racks_found": 0,
+      "module_bay_types_found": 138,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 18,
+      "lifecycle": {
+        "UNVERIFIED": 68
+      },
+      "tiers": {
+        "T0": 70,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Wall",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "48-port",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "LC-48",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "LSH",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "SC-24",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "24-port",
+          "found": 3,
+          "upstream_img_ref": 2,
+          "tier_T0": 3
+        },
+        {
+          "family": "Blanking",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "SC-12",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "Storage",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "12-port",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "8-port",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "Cable",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Generic"
+        }
+      ],
+      "known_gaps": [
+        "Generic blanking panels, shelves, and 138 standard module-bay-types from devicetype-library."
+      ]
+    },
+    {
+      "vendor": "H3C",
+      "vendor_slug": "h3c",
+      "devices_found": 13,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 13,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 13
+      },
+      "tiers": {
+        "T0": 0,
+        "T1": 0,
+        "T2": 13,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "S12500X-AF",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "S5130S",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "S5560X",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "S6850",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "S9850",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "UniServer R4900",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "S6520X",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: none (not present upstream)"
+        },
+        {
+          "name": "H3C S5130S-EI Series Datasheet",
+          "url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C S5560X-EI Series Datasheet",
+          "url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C S6520X Series Datasheet",
+          "url": "https://www.h3c.com/en/d_202205/1603582_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C S6850 Series Product & Datasheet",
+          "url": "https://downloadcdn.h3c.com/en/202309/04/20230904_9591393_H3C%20S6850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134286_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C S9850 Series Datasheet",
+          "url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C S12500X-AF Series Datasheet",
+          "url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C UniServer R4900 G5 Datasheet",
+          "url": "https://www.h3c.com/en/d_202107/1425601_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "H3C UniServer R4900 G6 Datasheet",
+          "url": "https://www.h3c.com/en/d_202310/1955085_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "H3C has zero entries in devicetype-library; catalog relies on official H3C datasheets.",
+        "H3C routers (CR16000/CR19000/MSR), firewalls (SecPath F1000/F5000), older S5120/S5500/S5800/S7500E generations, and UniServer G3/G4/R4700/R5300/R5500 models remain to be cataloged in subsequent batches.",
+        "Detailed per-port interface component arrays for added H3C models require hardware manual port-table extraction."
+      ]
+    },
+    {
+      "vendor": "Hitachi Vantara",
+      "vendor_slug": "hitachi",
+      "devices_found": 8,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 5,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 8
+      },
+      "tiers": {
+        "T0": 3,
+        "T1": 0,
+        "T2": 5,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Compute",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "VSP E Series",
+          "found": 3,
+          "dims_verified": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "VSP 5000 Series",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: HITACHI"
+        },
+        {
+          "name": "Hitachi Vantara VSP E Series Family Matrix",
+          "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Hitachi Vantara VSP 5200/5600 Specification Table",
+          "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Hitachi Vantara VSP 5000 Controller Chassis Hardware Overview",
+          "url": "https://docs.hitachivantara.com/r/en-us/mk-98rd9013/latest/hardware-overview/hardware-components/controller-chassis",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Only 3 entries in devicetype-library; VSP G/F/E/5000/One Block storage arrays require official datasheet expansion.",
+        "Legacy VSP G/F series, VSP One Block 20/24/26/28, and drive expansion boxes (DBN/DBS/DBL) remain to be cataloged.",
+        "Existing devicetype-library Compute Blade 2000 / E55R3 / E55R4 mm dimensions remain UNVERIFIED."
+      ]
+    },
+    {
+      "vendor": "HPE",
+      "vendor_slug": "hpe",
+      "devices_found": 589,
+      "modules_found": 206,
+      "racks_found": 8,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 29,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 8,
+      "devices_with_upstream_img_ref_non_redistributable": 193,
+      "lifecycle": {
+        "UNVERIFIED": 567,
+        "active": 16,
+        "eol": 6
+      },
+      "tiers": {
+        "T0": 774,
+        "T1": 7,
+        "T2": 21,
+        "T3": 1
+      },
+      "top_families": [
+        {
+          "family": "ProCurve",
+          "found": 45,
+          "tier_T0": 45,
+          "upstream_img_ref": 9
+        },
+        {
+          "family": "FlexNetwork",
+          "found": 34,
+          "tier_T0": 34
+        },
+        {
+          "family": "OfficeConnect",
+          "found": 20,
+          "tier_T0": 20,
+          "upstream_img_ref": 12
+        },
+        {
+          "family": "HPE",
+          "found": 19,
+          "tier_T0": 19,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "FlexFabric",
+          "found": 18,
+          "tier_T0": 18,
+          "upstream_img_ref": 5
+        },
+        {
+          "family": "PROCURVE-19",
+          "found": 13,
+          "tier_T0": 13
+        },
+        {
+          "family": "HP",
+          "found": 12,
+          "tier_T0": 12,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "ProLiant DL380",
+          "found": 9,
+          "dims_verified": 7,
+          "tier_T2": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 2,
+          "tier_T1": 4
+        },
+        {
+          "family": "Aruba 1930",
+          "found": 7,
+          "tier_T0": 7,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "MSA",
+          "found": 7,
+          "upstream_img_ref": 1,
+          "tier_T0": 7
+        },
+        {
+          "family": "StoreEver",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "Aruba 1830",
+          "found": 6,
+          "tier_T0": 6
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: HPE, HP, 3Com"
+        },
+        {
+          "name": "HPE QuickSpecs & Collateral Portal (www.hpe.com/psnow & /collaterals)",
+          "url": "https://www.hpe.com/psnow/doc/c04815113.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "timeout",
+          "notes": "Direct curl timed out (HTTP/WAF tarpit on psnow); official QuickSpecs documents verified via search index grounding."
+        },
+        {
+          "name": "HPE Support Center Public Document API (support.hpe.com)",
+          "url": "https://support.hpe.com/hpesc/public/api/document/a50004292enw",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Direct HTTP 200 verified on HPE Support Center document endpoints for ProLiant, BladeSystem, Apollo, Cray, Moonshot, MSA, Alletra, StoreOnce, and Aruba CX hardware specifications."
+        },
+        {
+          "name": "HPE Community QuickSpecs & EOL Discussion Archive",
+          "url": "https://community.hpe.com/t5/servers-general/proliant-dl380-gen9-end-of-support-life-is-when/td-p/7121502",
+          "retrieved_at": "2026-12-22",
+          "access_status": "partial",
+          "notes": "Used for historical ProLiant G7 QuickSpecs PDF attachment and DL380 Gen9 EOS/EOSL milestone verification."
+        }
+      ],
+      "known_gaps": [
+        "Legacy ProLiant G1-G6, Integrity, Moonshot, Cray EX/XC, and older MSA/EVA/3PAR/tape generations only partially represented in devicetype-library; mm dimensions require QuickSpecs verification where www.hpe.com/psnow blocks automated fetches.",
+        "HPE does not publish a single public master JSON/CSV of all historical EOS/EOSL dates; many models (including Synergy 12000 Frame and current Gen11/Gen12 servers) have no announced EOSL date.",
+        "HPE 3PAR legacy StoreServ 7000/10000/20000, Cray EX liquid-cooled supercomputer cabinets, Superdome Flex, and older ProCurve/Comware switch families require additional QuickSpecs passes for complete mm dimensions.",
+        "Additional devices added from official QuickSpecs carry empty components ({}) until detailed per-port NetBox component extraction is completed in Phase 1/2.",
+        "HPE Cray XD670 and BladeSystem c3000 exact unboxed weights vary widely by cooling/blade configuration and remain UNVERIFIED pending SKU-specific datasheet extraction."
+      ]
+    },
+    {
+      "vendor": "Huawei",
+      "vendor_slug": "huawei",
+      "devices_found": 107,
+      "modules_found": 56,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 4,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 29,
+      "lifecycle": {
+        "UNVERIFIED": 107
+      },
+      "tiers": {
+        "T0": 158,
+        "T1": 0,
+        "T2": 5,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "S57",
+          "found": 30,
+          "tier_T0": 30,
+          "upstream_img_ref": 12
+        },
+        {
+          "family": "S67",
+          "found": 11,
+          "tier_T0": 11,
+          "upstream_img_ref": 7
+        },
+        {
+          "family": "CE68",
+          "found": 9,
+          "tier_T0": 7,
+          "tier_T2": 2,
+          "dims_verified": 1
+        },
+        {
+          "family": "NE80",
+          "found": 6,
+          "dims_verified": 2,
+          "upstream_img_ref": 1,
+          "tier_T2": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "AIRENGINE57",
+          "found": 5,
+          "tier_T0": 5,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "AIRENGINE67",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "ATN91",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "CE88",
+          "found": 3,
+          "dims_verified": 1,
+          "tier_T2": 1,
+          "tier_T0": 2
+        },
+        {
+          "family": "EUDEMON10",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "NE40",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "S17",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "AR61",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Huawei"
+        },
+        {
+          "name": "Huawei Info-Finder CE6881 Hardware Center",
+          "url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02353LHN&productModel=CE6881E-48S6CQ",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Huawei Info-Finder CE6885-48YS8CQ",
+          "url": "https://info.support.huawei.com/info-finder/search-center/en/enterprise/Switches/ce6885-48ys8cq-pid-257795345",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Huawei Info-Finder CE8850-64CQ-EI Hardware Center",
+          "url": "https://info.support.huawei.com/info-finder/vue/mbTool/en/enterprise/hardwarecenter?partNum=02351RFF&productModel=CE8850-64CQ-EI",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Huawei NetEngine 8000 F1A Product Documentation",
+          "url": "https://info.support.huawei.com/network/ptmngsys/Web/OnlineCourse_NE/en/mooc_product.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Huawei NetEngine 8000 M8 Info-Finder",
+          "url": "https://info.support.huawei.com/info-finder/vue/en/enterprise/openSearch?keyword=CR8BM8BKPAC1",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "FusionServer, OceanStor, CloudEngine, and NetEngine full generations sparsely represented in devicetype-library."
+      ]
+    },
+    {
+      "vendor": "Inspur",
+      "vendor_slug": "inspur",
+      "devices_found": 6,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 5,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 6
+      },
+      "tiers": {
+        "T0": 1,
+        "T1": 0,
+        "T2": 5,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "NF5280",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "NF51",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "NF5468",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "NF5488",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "NF82",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Inspur"
+        },
+        {
+          "name": "Inspur NF5180M6 Technical White Paper",
+          "url": "https://www.inspur.com/eportal/fileDir/en/resource/cms/2022/04/2022040215480066931.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "IEIT Systems (Inspur) NF5280M6 Product Specifications",
+          "url": "https://en.ieisystem.com/product/server/8405.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "IEIT Systems (Inspur) NF5280M7 Product Specifications",
+          "url": "https://en.ieisystem.com/product/server/11228.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "IEIT Systems (Inspur) NF5468M6 Product Specifications",
+          "url": "https://en.ieisystem.com/product/ai/9557.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "IEIT Systems (Inspur) NF5488A5 Product Specifications",
+          "url": "https://en.ieisystem.com/product/ai/9516.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Only 2 entries in devicetype-library; NF5180/NF5280/NF5468/NF5488 M5-M7 families require official datasheet expansion.",
+        "Legacy M4/M5 server generations (NF5180M5, NF5280M5) and newer M7/M8 AI systems (NF5688M6/M7, NF5468M7) remain to be added."
+      ]
+    },
+    {
+      "vendor": "Intel",
+      "vendor_slug": "intel",
+      "devices_found": 10,
+      "modules_found": 32,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 10
+      },
+      "tiers": {
+        "T0": 42,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "H23",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "NUC11",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "CD1",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "HNS26",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "NUC8",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "R12",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "R13",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "R23",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Intel"
+        }
+      ],
+      "known_gaps": [
+        "Server systems and NIC module-types require dimension verification."
+      ]
+    },
+    {
+      "vendor": "Juniper",
+      "vendor_slug": "juniper",
+      "devices_found": 300,
+      "modules_found": 136,
+      "racks_found": 0,
+      "module_bay_types_found": 4,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 62,
+      "lifecycle": {
+        "UNVERIFIED": 300
+      },
+      "tiers": {
+        "T0": 429,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "QFX51",
+          "found": 45,
+          "upstream_img_ref": 16,
+          "tier_T0": 42,
+          "dims_verified": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "QFX52",
+          "found": 43,
+          "tier_T0": 43
+        },
+        {
+          "family": "EX44",
+          "found": 20,
+          "tier_T0": 19,
+          "upstream_img_ref": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "EX43",
+          "found": 19,
+          "upstream_img_ref": 4,
+          "tier_T0": 19
+        },
+        {
+          "family": "EX41",
+          "found": 15,
+          "tier_T0": 15,
+          "upstream_img_ref": 4
+        },
+        {
+          "family": "EX40",
+          "found": 10,
+          "upstream_img_ref": 10,
+          "tier_T0": 10
+        },
+        {
+          "family": "EX23",
+          "found": 9,
+          "tier_T0": 9,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "EX45",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "QFX10",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "ACX71",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "EX34",
+          "found": 7,
+          "tier_T0": 7,
+          "upstream_img_ref": 2
+        },
+        {
+          "family": "EX42",
+          "found": 7,
+          "tier_T0": 7
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Juniper"
+        },
+        {
+          "name": "Juniper HCT QFX5120-48Y Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/QFX5120-48Y/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT QFX5120-32C Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/QFX5120-32C/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT QFX5130-32CD Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/QFX5130-32CD/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT EX4400 Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/EX4400/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT MX204 Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/MX204/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT MX480 Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/MX480/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Juniper HCT SRX4600 Hardware Specs",
+          "url": "https://apps.juniper.net/hct/product/SRX4600/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy EOL M/T/EX/MX/SRX series and older PIC/MIC modules partially missing."
+      ]
+    },
+    {
+      "vendor": "Lantronix",
+      "vendor_slug": "lantronix",
+      "devices_found": 84,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 2,
+      "lifecycle": {
+        "UNVERIFIED": 84
+      },
+      "tiers": {
+        "T0": 92,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "SLC80",
+          "found": 32,
+          "tier_T0": 32
+        },
+        {
+          "family": "SLC90",
+          "found": 20,
+          "tier_T0": 20
+        },
+        {
+          "family": "EMG85",
+          "found": 10,
+          "tier_T0": 10
+        },
+        {
+          "family": "SLC81",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "EMG75",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "LANTRONIX-50",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "SLC82",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ETS16",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "ETS32",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "LM80",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "LM83",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SLC83",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Lantronix"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Legrand / Chatsworth / Conteg",
+      "vendor_slug": "legrand-chatsworth-conteg",
+      "devices_found": 3,
+      "modules_found": 0,
+      "racks_found": 36,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 36,
+      "devices_with_upstream_img_ref_non_redistributable": 1,
+      "lifecycle": {
+        "UNVERIFIED": 3
+      },
+      "tiers": {
+        "T0": 39,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "12816-701",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "6ACT8A",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "J06",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Legrand, Chatsworth-Products, Conteg"
+        }
+      ],
+      "known_gaps": [
+        "CPI GlobalFrame/ZetaFrame and Legrand Nexpand cabinets require expansion."
+      ]
+    },
+    {
+      "vendor": "Lenovo / IBM",
+      "vendor_slug": "lenovo-ibm",
+      "devices_found": 52,
+      "modules_found": 76,
+      "racks_found": 1,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 5,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 1,
+      "devices_with_upstream_img_ref_non_redistributable": 15,
+      "lifecycle": {
+        "UNVERIFIED": 47,
+        "eol": 2,
+        "active": 3
+      },
+      "tiers": {
+        "T0": 124,
+        "T1": 0,
+        "T2": 5,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "System",
+          "found": 6,
+          "tier_T0": 6,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "ThinkSystem SR650",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 3,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "ThinkCentre",
+          "found": 3,
+          "tier_T0": 3,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "ThinkSystem SR630",
+          "found": 3,
+          "tier_T0": 2,
+          "upstream_img_ref": 2,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "BladeCenter",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FlashSystem",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "SAN",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "System x",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "ThinkSystem DE2000H",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ThinkSystem DM5100F",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ThinkSystem SR665",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "00P3663",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Lenovo, IBM"
+        },
+        {
+          "name": "Lenovo Press ThinkSystem SR630 V3 Product Guide",
+          "url": "https://lenovopress.lenovo.com/lp1600.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Lenovo Press ThinkSystem SR650 V3 Product Guide",
+          "url": "https://lenovopress.lenovo.com/lp1601-thinksystem-sr650-v3-server",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Lenovo Press ThinkSystem SR675 V3 Product Guide",
+          "url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Lenovo Press IBM System x3650 M4 Product Guide",
+          "url": "https://lenovopress.lenovo.com/tips0850-system-x3650-m4-e5-2600-v2",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Lenovo Press IBM System x3550 M4 Product Guide",
+          "url": "https://lenovopress.lenovo.com/lp0038-system-x3550-m4-e5-2600",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy IBM System x, BladeCenter, Flex System, and full ThinkSystem V1-V4 generations under-represented in devicetype-library.",
+        "Legacy IBM BladeCenter H/S, Flex System Enterprise Chassis, System x M2/M3, and ThinkSystem V4/SR850 V3/SR860 V3/SR950 V3 remain to be expanded."
+      ]
+    },
+    {
+      "vendor": "Leviton",
+      "vendor_slug": "leviton",
+      "devices_found": 10,
+      "modules_found": 5,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 3,
+      "lifecycle": {
+        "UNVERIFIED": 10
+      },
+      "tiers": {
+        "T0": 15,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "24",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "48",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5R1UM-F03",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5R2UM-F06",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5R3UM-F09",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "5R3UM-F12",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "69270-U24",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "69270-U48",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "69586-U48",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "69586-U96",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Leviton"
+        }
+      ],
+      "known_gaps": [
+        "Opt-X UHDX/SDX fiber enclosures and QuickPort panels require dimension verification."
+      ]
+    },
+    {
+      "vendor": "MikroTik",
+      "vendor_slug": "mikrotik",
+      "devices_found": 120,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 25,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 27,
+      "lifecycle": {
+        "UNVERIFIED": 95,
+        "active": 22,
+        "eos": 3
+      },
+      "tiers": {
+        "T0": 103,
+        "T1": 0,
+        "T2": 25,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "hAP",
+          "found": 12,
+          "dims_verified": 1,
+          "tier_T2": 1,
+          "tier_T0": 11,
+          "upstream_img_ref": 3
+        },
+        {
+          "family": "CCR10",
+          "found": 9,
+          "tier_T0": 9,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "RB20",
+          "found": 6,
+          "tier_T0": 6,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "CRS32",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "cAP",
+          "found": 4,
+          "upstream_img_ref": 3,
+          "tier_T0": 3,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "wAP",
+          "found": 4,
+          "upstream_img_ref": 1,
+          "tier_T0": 4
+        },
+        {
+          "family": "CRS12",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "CRS31",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "hEX",
+          "found": 3,
+          "dims_verified": 1,
+          "upstream_img_ref": 2,
+          "tier_T2": 1,
+          "tier_T0": 2
+        },
+        {
+          "family": "CCR2004",
+          "found": 2,
+          "dims_verified": 2,
+          "upstream_img_ref": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "CRS10",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "CRS11",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: MikroTik"
+        },
+        {
+          "name": "MikroTik Product Catalog & Specification Pages (mikrotik.com/product/*)",
+          "url": "https://mikrotik.com/products",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Open robots.txt (User-agent: * / Disallow:). Direct HTTP 200 verified across 25 target CCR, CRS, CSS, hEX, RB5009, RouterBOARD, and wireless product pages."
+        },
+        {
+          "name": "MikroTik Official Product Brochures & Dimension Sheets (cdn.mikrotik.com)",
+          "url": "https://cdn.mikrotik.com/web-assets/product_files/CRS518-16XS-2XQ-RM_220739.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Direct HTTP 200 PDF brochures used for CRS518-16XS-2XQ-RM, CRS520-4XS-16XQ-RM, cAP ax, and hAP ax3 where dimensions are omitted from the HTML spec table."
+        }
+      ],
+      "known_gaps": [
+        "Older discontinued RouterBOARD/hEX/wireless SKUs from mikrotik.com sitemap require batch-by-batch datasheet extraction beyond devicetype-library baseline.",
+        "MikroTik product pages do not consistently publish net device weights; models without DTL weight retain weight.status='UNVERIFIED' pending brochure/shipping-weight verification.",
+        "MikroTik marks retired hardware as 'Discontinued' on product pages without publishing formal calendar EOS/EOL dates; discontinued CCR1000 models are recorded with lifecycle.status='eos' and null dates.",
+        "Remaining 95 baseline MikroTik models (older RB2011/RB951/SXT/wAP/hAP/CRS1xx/2xx variants and 8 PSU/PoE modules) retain T0/UNVERIFIED dimensions pending Batch 2 enrichment."
+      ]
+    },
+    {
+      "vendor": "NetApp",
+      "vendor_slug": "netapp",
+      "devices_found": 33,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 8,
+      "lifecycle": {
+        "UNVERIFIED": 33
+      },
+      "tiers": {
+        "T0": 34,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "AFF",
+          "found": 5,
+          "upstream_img_ref": 2,
+          "tier_T0": 5
+        },
+        {
+          "family": "AFF A-Series",
+          "found": 4,
+          "dims_verified": 4,
+          "tier_T2": 4
+        },
+        {
+          "family": "FAS27",
+          "found": 4,
+          "tier_T0": 4,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "E28",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "AFF-C60",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "FAS26",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FAS28",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FAS82",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "AFF-C30",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DE46",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DS Disk Shelf",
+          "found": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "DS21",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: NetApp"
+        },
+        {
+          "name": "NetApp AFF A250 Hardware Overview",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp AFF A400 Hardware Overview",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp AFF A800 Hardware Overview",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp AFF A900 Hardware Overview",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp FAS2700 Hardware Overview",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp FAS8300 Key Specifications",
+          "url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NetApp Disk Shelves Specifications",
+          "url": "https://www.netapp.com/data-storage/disk-shelves-storage-media/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy FAS2000/3000/6000/8000, AFF A-Series/C-Series, DS224C/DS460C disk shelves partially missing.",
+        "Newer AFF A1K/A70/A90/C250/C400/C800, FAS500f/FAS9500, and DS460C/NS224 shelf mm dimensions remain to be added/verified."
+      ]
+    },
+    {
+      "vendor": "Nokia",
+      "vendor_slug": "nokia",
+      "devices_found": 68,
+      "modules_found": 89,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 4,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 20,
+      "lifecycle": {
+        "UNVERIFIED": 68
+      },
+      "tiers": {
+        "T0": 153,
+        "T1": 0,
+        "T2": 4,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "7750",
+          "found": 14,
+          "dims_verified": 1,
+          "upstream_img_ref": 4,
+          "tier_T2": 1,
+          "tier_T0": 13
+        },
+        {
+          "family": "7220",
+          "found": 10,
+          "upstream_img_ref": 10,
+          "tier_T0": 10
+        },
+        {
+          "family": "OS64",
+          "found": 9,
+          "upstream_img_ref": 1,
+          "tier_T0": 9
+        },
+        {
+          "family": "OS68",
+          "found": 8,
+          "upstream_img_ref": 2,
+          "tier_T0": 8
+        },
+        {
+          "family": "7210",
+          "found": 7,
+          "upstream_img_ref": 2,
+          "tier_T0": 7
+        },
+        {
+          "family": "7250",
+          "found": 5,
+          "dims_verified": 2,
+          "tier_T2": 2,
+          "tier_T0": 3
+        },
+        {
+          "family": "OS69",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "OAW-47",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "OS22",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "OS63",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "OS65",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "7750-SR-7s",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Nokia, Alcatel-Lucent"
+        },
+        {
+          "name": "Nokia 7750 SR-1 Datasheet",
+          "url": "https://www.nokia.com/asset/f/212738/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Nokia 7750 SR-s Series Datasheet",
+          "url": "https://www.nokia.com/asset/i/205421/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Nokia 7250 IXR-s Datasheet",
+          "url": "https://www.nokia.com/asset/f/210319/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Nokia 7250 IXR-e3 Datasheet",
+          "url": "https://onestore.nokia.com/asset/f/215309/",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Full 7750 SR / 7250 IXR / 7210 SAS MDA/IMM/IOM combinations partially missing."
+      ]
+    },
+    {
+      "vendor": "NVIDIA / Mellanox",
+      "vendor_slug": "nvidia-mellanox",
+      "devices_found": 33,
+      "modules_found": 11,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 2,
+      "lifecycle": {
+        "UNVERIFIED": 33
+      },
+      "tiers": {
+        "T0": 37,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "SX60",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "DGX",
+          "found": 4,
+          "dims_verified": 3,
+          "tier_T2": 3,
+          "tier_T0": 1
+        },
+        {
+          "family": "SX10",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "Jetson",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MSN21",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MSN27",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "QM87",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "Quantum-2",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "SB78",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SN20",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SN21",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SN22",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Nvidia, Mellanox"
+        },
+        {
+          "name": "NVIDIA DGX A100 Datasheet",
+          "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-dgx-a100-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA DGX H100 User Guide",
+          "url": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA DGX B200 User Guide",
+          "url": "https://docs.nvidia.com/dgx/dgxb200-user-guide/introduction-to-dgxb200.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA Spectrum-2 SN3000 Hardware Specifications",
+          "url": "https://networking-docs.nvidia.com/sn3000hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA Spectrum-3 SN4000 Hardware User Manual",
+          "url": "https://networking-docs.nvidia.com/sn4000hw/__attachments/a_fb50b704746d7345f4e4c6a12b2060d8ab98dcb60874189e21506eb167cff541/NVIDIA%20Spectrum-3%20SN4000%201U%20and%202U%20Switch%20Systems%20Hardware%20User%20Manual.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA Spectrum-4 SN5000 Hardware Specifications",
+          "url": "https://networking-docs.nvidia.com/sn5000hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "NVIDIA Quantum-2 QM9700 Hardware Specifications",
+          "url": "https://networking-docs.nvidia.com/qm97x0hw/specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "DGX A100/H100/H200/B200/GB200 NVL72, Spectrum-4, and Quantum-2/X800 switches partially missing from devicetype-library.",
+        "DGX H200, DGX GB200 NVL72 liquid-cooled rack-scale system, and Quantum-X800 (Q3400) remain to be added."
+      ]
+    },
+    {
+      "vendor": "Opengear",
+      "vendor_slug": "opengear",
+      "devices_found": 69,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 4,
+      "lifecycle": {
+        "UNVERIFIED": 69
+      },
+      "tiers": {
+        "T0": 63,
+        "T1": 0,
+        "T2": 6,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "OM22",
+          "found": 24,
+          "tier_T0": 22,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "CM81",
+          "found": 8,
+          "upstream_img_ref": 3,
+          "tier_T0": 6,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "OM12",
+          "found": 8,
+          "tier_T0": 8
+        },
+        {
+          "family": "IM72",
+          "found": 7,
+          "tier_T0": 6,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "CM71",
+          "found": 6,
+          "tier_T0": 5,
+          "upstream_img_ref": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "ACM70",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "CM80",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "OM13",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "IM42",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "ACM50",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Opengear"
+        },
+        {
+          "name": "Opengear OM2000 Operations Manager Datasheet",
+          "url": "https://opengear.com/wp-content/uploads/2018/09/OM2000-Operations-Manager-Data-Sheet-Ver1.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Opengear CM8100-10G Datasheet",
+          "url": "https://resources.opengear.com/cm/datasheets/cm8100-10G/cm8100-10g-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Opengear CM8100 Datasheet",
+          "url": "https://opengear.com/wp-content/uploads/2022/06/DS_CM8100_FR_GP_060722_fr-fr.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Opengear CM7100 Datasheet",
+          "url": "https://opengear.com/wp-content/uploads/2020/01/DS_CM7100_EN_GP_050420.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Opengear IM7200 Datasheet",
+          "url": "https://opengear.com/wp-content/uploads/2018/03/IM7200_Infrastructure_Manager-Data_Sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification across OM/CM/IM/ACM families."
+      ]
+    },
+    {
+      "vendor": "Palo Alto Networks",
+      "vendor_slug": "palo-alto-networks",
+      "devices_found": 84,
+      "modules_found": 8,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 7,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 34,
+      "lifecycle": {
+        "UNVERIFIED": 84
+      },
+      "tiers": {
+        "T0": 85,
+        "T1": 0,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "ION",
+          "found": 11,
+          "tier_T0": 11
+        },
+        {
+          "family": "PA-45",
+          "found": 6,
+          "upstream_img_ref": 1,
+          "tier_T0": 6
+        },
+        {
+          "family": "PA-54",
+          "found": 6,
+          "tier_T0": 4,
+          "dims_verified": 2,
+          "upstream_img_ref": 4,
+          "tier_T2": 2
+        },
+        {
+          "family": "PA-41",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "PA-50",
+          "found": 5,
+          "upstream_img_ref": 3,
+          "tier_T0": 5
+        },
+        {
+          "family": "PA-52",
+          "found": 5,
+          "tier_T0": 4,
+          "dims_verified": 1,
+          "upstream_img_ref": 4,
+          "tier_T2": 1
+        },
+        {
+          "family": "PAN-1",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "PA-15",
+          "found": 4,
+          "tier_T0": 4,
+          "upstream_img_ref": 3
+        },
+        {
+          "family": "PA-34",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 3,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "PA-22",
+          "found": 3,
+          "upstream_img_ref": 1,
+          "tier_T0": 3
+        },
+        {
+          "family": "PA-30",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "PA-32",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Palo Alto Networks"
+        },
+        {
+          "name": "Palo Alto Networks PA-400 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-400-hardware-reference/pa-400-firewall-specifications/physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Palo Alto Networks PA-1400 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-1400-hardware-reference/pa-1400-series-specifications/physical-specs-pa-1400-series",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Palo Alto Networks PA-3400 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-3400-hardware-reference/pa-3400-series-specifications/physical-specs-pa-3400-series",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Palo Alto Networks PA-5200 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-5200-hardware-reference/pa-5200-series-firewall-specifications/pa-5200-series-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Palo Alto Networks PA-5400 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-5400-hardware-reference/pa-5400-series-firewall-specifications/pa-5400-series-firewall-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Palo Alto Networks PA-7000 Physical Specifications",
+          "url": "https://docs.paloaltonetworks.com/hardware/pa-7000-hardware-reference/pa-7000-series-firewall-specifications/pa-7000-series-firewall-physical-specifications",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy PA-200/500/2000/3000/4000/5000 EOL appliances partially missing."
+      ]
+    },
+    {
+      "vendor": "Panduit",
+      "vendor_slug": "panduit",
+      "devices_found": 61,
+      "modules_found": 44,
+      "racks_found": 38,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 6,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 38,
+      "devices_with_upstream_img_ref_non_redistributable": 23,
+      "lifecycle": {
+        "UNVERIFIED": 55,
+        "active": 6
+      },
+      "tiers": {
+        "T0": 135,
+        "T1": 1,
+        "T2": 7,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Opticom",
+          "found": 22,
+          "dims_verified": 1,
+          "upstream_img_ref": 2,
+          "tier_T2": 1,
+          "tier_T0": 21
+        },
+        {
+          "family": "Mini-Com",
+          "found": 18,
+          "tier_T0": 15,
+          "dims_verified": 3,
+          "upstream_img_ref": 13,
+          "tier_T2": 3
+        },
+        {
+          "family": "Cat",
+          "found": 3,
+          "upstream_img_ref": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "FMT2",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "DP5",
+          "found": 2,
+          "upstream_img_ref": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FMT1",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "G6",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "Quicknet",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "SmartZone",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "FTM1",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "NK6",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "P36",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Panduit"
+        },
+        {
+          "name": "Panduit Mini-Com All Metal Shielded Modular Patch Panels (CP48BLY / CP24BLY)",
+          "url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Official Panduit product documentation for CP48BLY (48-port 2RU) and CP24BLY (24-port 1RU) shielded modular patch panels."
+        },
+        {
+          "name": "Panduit Copper Cabling Systems Selection Guide (CP24BLY / CP48BLY / CPA48BLY)",
+          "url": "https://www.panduit.com/content/dam/panduit/en/website/solutions/solution-pdf/NI-ENT-CopperCablingSystemsCOCB29.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Panduit DP486X88TGY Cat 6A 48-Port Punchdown Patch Panel Specification",
+          "url": "https://www.panduit.com/content/dam/panduit/en/products/media/0/70/370/1370/109881370.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Panduit Opticom FCE1U 1RU Fiber Cassette Enclosure Specification",
+          "url": "https://www.panduit.com/content/dam/panduit/en/products/media/3/13/313/0313/110590313.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Panduit PatchLink Horizontal Cable Manager Selection Guide (WMPF1E)",
+          "url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Panduit R2P & R4P Open Frame Rack Systems Specification",
+          "url": "https://www.panduit.com/content/dam/panduit/en/website/about-us/awards/documents/110151836.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Panduit R4P 4-Post Rack System Specification Sheet",
+          "url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Additional NetRunner/PatchRunner cable managers and HD Flex ODF enclosures require expansion."
+      ]
+    },
+    {
+      "vendor": "Pure Storage",
+      "vendor_slug": "pure-storage",
+      "devices_found": 8,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 2,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 8
+      },
+      "tiers": {
+        "T0": 0,
+        "T1": 0,
+        "T2": 8,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "FlashArray //X",
+          "found": 3,
+          "tier_T2": 3
+        },
+        {
+          "family": "FlashBlade //S",
+          "found": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "FlashArray //C",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "FlashArray //E",
+          "found": 1,
+          "dims_verified": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "FlashBlade //E",
+          "found": 1,
+          "tier_T2": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: none (not present upstream)"
+        },
+        {
+          "name": "Pure Storage FlashArray//X Datasheet",
+          "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-flasharray-x.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Pure Storage FlashArray//C Product Page",
+          "url": "https://www.purestorage.com/products/flasharray-c.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Pure Storage FlashArray//E Product Page",
+          "url": "https://www.purestorage.com/products/flasharray-e.html",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Pure Storage FlashBlade//S Datasheet",
+          "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-pure-storage-flashblade-s.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Pure Storage FlashBlade//E Datasheet",
+          "url": "https://www.everpuredata.com/content/dam/pdf/en/datasheets/ds-pure-storage-flashblade-e.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Pure Storage has zero entries in devicetype-library; catalog built from official FlashArray/FlashBlade specifications.",
+        "Legacy FlashArray//M, //X10, //X20, //XL (5U), DirectFlash expansion shelves, and original 4U FlashBlade (FB1) chassis remain to be cataloged in subsequent batches.",
+        "Detailed controller/DFM bay and port layouts require Pure Storage hardware installation guide extraction."
+      ]
+    },
+    {
+      "vendor": "QNAP",
+      "vendor_slug": "qnap",
+      "devices_found": 56,
+      "modules_found": 10,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 15,
+      "lifecycle": {
+        "UNVERIFIED": 56
+      },
+      "tiers": {
+        "T0": 66,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "TS-43",
+          "found": 8,
+          "upstream_img_ref": 4,
+          "tier_T0": 8
+        },
+        {
+          "family": "TS-45",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "TS-46",
+          "found": 5,
+          "tier_T0": 5,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "TS-23",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "TS-25",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "TS-87",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "TS-12",
+          "found": 3,
+          "upstream_img_ref": 1,
+          "tier_T0": 3
+        },
+        {
+          "family": "TS-16",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TS-21",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TS-85",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "ES16",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "TS-24",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: QNAP"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Raritan",
+      "vendor_slug": "raritan",
+      "devices_found": 28,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 28
+      },
+      "tiers": {
+        "T0": 28,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "PX3",
+          "found": 18,
+          "tier_T0": 18
+        },
+        {
+          "family": "DSX2",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "PX4",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "PX2",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "DKX3",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "T17",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Raritan"
+        }
+      ],
+      "known_gaps": [
+        "PX3/PX4 PDU physical dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Rittal",
+      "vendor_slug": "rittal",
+      "devices_found": 8,
+      "modules_found": 0,
+      "racks_found": 17,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 17,
+      "devices_with_upstream_img_ref_non_redistributable": 5,
+      "lifecycle": {
+        "UNVERIFIED": 8
+      },
+      "tiers": {
+        "T0": 25,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "DK",
+          "found": 8,
+          "upstream_img_ref": 5,
+          "tier_T0": 8
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Rittal"
+        }
+      ],
+      "known_gaps": [
+        "VX IT / TS IT cabinets and Liquid Cooling Package (LCP) units partially covered."
+      ]
+    },
+    {
+      "vendor": "Server Technology",
+      "vendor_slug": "server-technology",
+      "devices_found": 7,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 7
+      },
+      "tiers": {
+        "T0": 7,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "C2",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "C1",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "PRO3",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Server Technology"
+        }
+      ],
+      "known_gaps": [
+        "PRO2/PRO3X/PRO4X rack PDUs require datasheet expansion."
+      ]
+    },
+    {
+      "vendor": "Siemon",
+      "vendor_slug": "siemon",
+      "devices_found": 14,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 14
+      },
+      "tiers": {
+        "T0": 14,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "24-port",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "48-port",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "32-port",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "96-port",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "16-port",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "RIC3",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Siemon"
+        }
+      ],
+      "known_gaps": [
+        "Patch panels and LightHouse/RIC fiber enclosures require mm dimension verification."
+      ]
+    },
+    {
+      "vendor": "Smartoptics",
+      "vendor_slug": "smartoptics",
+      "devices_found": 7,
+      "modules_found": 21,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 1,
+      "lifecycle": {
+        "UNVERIFIED": 7
+      },
+      "tiers": {
+        "T0": 28,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "DCP-2",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DCP-M40-PAM4-ER",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "DCP-M40-PAM4-ER+",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "H-CHASSI-1RU",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "H-MD-32-9140-9605",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "H-MD-40-921-960",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "M-38",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Smartoptics"
+        }
+      ],
+      "known_gaps": [
+        "Optical DWDM mux/transponder dimensions require verification."
+      ]
+    },
+    {
+      "vendor": "SonicWall",
+      "vendor_slug": "sonicwall",
+      "devices_found": 37,
+      "modules_found": 11,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 37
+      },
+      "tiers": {
+        "T0": 48,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "NSa",
+          "found": 10,
+          "tier_T0": 10
+        },
+        {
+          "family": "TZ30",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "TZ57",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "NSsp",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ25",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ27",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ35",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ37",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ40",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ47",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ50",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "TZ60",
+          "found": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: SonicWall"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Sophos",
+      "vendor_slug": "sophos",
+      "devices_found": 24,
+      "modules_found": 5,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 6,
+      "lifecycle": {
+        "UNVERIFIED": 24
+      },
+      "tiers": {
+        "T0": 29,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "XGS",
+          "found": 13,
+          "upstream_img_ref": 5,
+          "tier_T0": 13
+        },
+        {
+          "family": "XG",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "SD-RED",
+          "found": 2,
+          "tier_T0": 2,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "AP6",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "APX32",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "APX53",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Sophos"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Supermicro",
+      "vendor_slug": "supermicro",
+      "devices_found": 125,
+      "modules_found": 48,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 23,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 29,
+      "lifecycle": {
+        "UNVERIFIED": 113,
+        "active": 12
+      },
+      "tiers": {
+        "T0": 150,
+        "T1": 4,
+        "T2": 19,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "Motherboard",
+          "found": 13,
+          "tier_T0": 13
+        },
+        {
+          "family": "SYS-20",
+          "found": 11,
+          "upstream_img_ref": 2,
+          "tier_T0": 11
+        },
+        {
+          "family": "SuperStorage",
+          "found": 10,
+          "upstream_img_ref": 2,
+          "tier_T0": 8,
+          "dims_verified": 2,
+          "tier_T1": 1,
+          "tier_T2": 1
+        },
+        {
+          "family": "SYS-10",
+          "found": 7,
+          "tier_T0": 7,
+          "upstream_img_ref": 3
+        },
+        {
+          "family": "SYS-60",
+          "found": 7,
+          "upstream_img_ref": 3,
+          "tier_T0": 7
+        },
+        {
+          "family": "AS-11",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "BigTwin",
+          "found": 3,
+          "dims_verified": 3,
+          "tier_T2": 3,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "Hyper SuperServer",
+          "found": 3,
+          "dims_verified": 3,
+          "upstream_img_ref": 1,
+          "tier_T2": 3
+        },
+        {
+          "family": "SuperChassis",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "A+ GPU Server",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "GPU SuperServer",
+          "found": 2,
+          "dims_verified": 2,
+          "tier_T2": 2
+        },
+        {
+          "family": "IoT",
+          "found": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Supermicro"
+        },
+        {
+          "name": "Supermicro Official Product Pages & Datasheets (www.supermicro.com)",
+          "url": "https://www.supermicro.com/en/products/system/hyper/2u/sys-221h-tnr",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Direct automated HTTP requests receive HTTP 403 (WAF/bot protection); product specifications, datasheets, and chassis manuals verified via search index grounding."
+        },
+        {
+          "name": "Supermicro Official SuperBlade & Chassis PDF Manuals (www.supermicro.com/datasheet & /manuals)",
+          "url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+          "retrieved_at": "2026-12-22",
+          "access_status": "blocked_waf",
+          "notes": "Direct automated PDF fetch receives HTTP 403; exact HxWxD mm dimensions and weights verified via search index grounding."
+        }
+      ],
+      "known_gaps": [
+        "Supermicro reuses ~150-250 CSE chassis across thousands of SuperServer/SuperBlade/GPU board SKUs; www.supermicro.com enforces Akamai WAF blocking automated crawlers.",
+        "Supermicro does not publish a public centralized EOS/EOL date feed; lifecycle dates for legacy X10/X11 systems require distributor/EOL bulletin lookup and remain UNVERIFIED unless explicitly confirmed.",
+        "Supermicro catalog spans thousands of SKU permutations across X9-X14 and H11-H14 (Hyper, CloudDC, Ultra, BigTwin, FatTwin, MicroCloud, SuperBlade, GPU HGX/MGX, SuperStorage, CSE chassis); Phase 1 covers flagship representatives across every chassis archetype.",
+        "Additional devices added from official Supermicro specs carry empty components ({}) until detailed per-port NetBox component extraction is completed in Phase 1/2.",
+        "SuperBlade SBE-610J-822 and 90-bay CSE-946ED-R2KJBOD unboxed net weights vary by populated blades/drives (only gross packaged weight published for CSE-946ED) and remain UNVERIFIED."
+      ]
+    },
+    {
+      "vendor": "Synology",
+      "vendor_slug": "synology",
+      "devices_found": 69,
+      "modules_found": 10,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 11,
+      "lifecycle": {
+        "UNVERIFIED": 69
+      },
+      "tiers": {
+        "T0": 79,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "RS24",
+          "found": 7,
+          "upstream_img_ref": 1,
+          "tier_T0": 7
+        },
+        {
+          "family": "DS18",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "DS21",
+          "found": 6,
+          "tier_T0": 6,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "DS15",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "RS36",
+          "found": 4,
+          "upstream_img_ref": 2,
+          "tier_T0": 4
+        },
+        {
+          "family": "RS81",
+          "found": 4,
+          "tier_T0": 4,
+          "upstream_img_ref": 1
+        },
+        {
+          "family": "RS82",
+          "found": 4,
+          "upstream_img_ref": 1,
+          "tier_T0": 4
+        },
+        {
+          "family": "RS12",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "DS22",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "DS24",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "DS42",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "DS71",
+          "found": 2,
+          "tier_T0": 2
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Synology"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    },
+    {
+      "vendor": "Ubiquiti",
+      "vendor_slug": "ubiquiti",
+      "devices_found": 243,
+      "modules_found": 3,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 5,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 51,
+      "lifecycle": {
+        "UNVERIFIED": 243
+      },
+      "tiers": {
+        "T0": 241,
+        "T1": 0,
+        "T2": 5,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "UniFi",
+          "found": 101,
+          "tier_T0": 96,
+          "upstream_img_ref": 27,
+          "dims_verified": 5,
+          "tier_T2": 5
+        },
+        {
+          "family": "Unifi",
+          "found": 18,
+          "tier_T0": 18,
+          "upstream_img_ref": 4
+        },
+        {
+          "family": "EdgeRouter",
+          "found": 11,
+          "tier_T0": 11
+        },
+        {
+          "family": "EdgeSwitch",
+          "found": 9,
+          "tier_T0": 9
+        },
+        {
+          "family": "U7",
+          "found": 9,
+          "tier_T0": 9,
+          "upstream_img_ref": 3
+        },
+        {
+          "family": "AC",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "Rocket",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "U6",
+          "found": 7,
+          "tier_T0": 7
+        },
+        {
+          "family": "NanoStation",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "PowerBeam",
+          "found": 5,
+          "tier_T0": 5
+        },
+        {
+          "family": "Enterprise",
+          "found": 4,
+          "upstream_img_ref": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "NanoBeam",
+          "found": 4,
+          "tier_T0": 4
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Ubiquiti"
+        },
+        {
+          "name": "Ubiquiti TechSpecs UDM-Pro",
+          "url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro?subcategory=all-cloud-gateways",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Ubiquiti TechSpecs UDM-Pro-Max",
+          "url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro-max?subcategory=all-cloud-gateways",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Ubiquiti TechSpecs USW-Pro-Aggregation",
+          "url": "https://techspecs.ui.com/unifi/switching/usw-pro-aggregation?subcategory=all-switching",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Ubiquiti TechSpecs USW-Pro-Max-48-PoE",
+          "url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-48-poe?subcategory=switching-professional-max-xg",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        },
+        {
+          "name": "Ubiquiti TechSpecs USW-Enterprise-48-PoE",
+          "url": "https://techspecs.ui.com/unifi/switching/usw-enterprise-48-poe?subcategory=all-switching",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok"
+        }
+      ],
+      "known_gaps": [
+        "Legacy EdgeSwitch/EdgeRouter/airFiber SKUs partially missing mm depth verification."
+      ]
+    },
+    {
+      "vendor": "Vertiv",
+      "vendor_slug": "vertiv",
+      "devices_found": 21,
+      "modules_found": 0,
+      "racks_found": 2,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 2,
+      "devices_with_upstream_img_ref_non_redistributable": 0,
+      "lifecycle": {
+        "UNVERIFIED": 21
+      },
+      "tiers": {
+        "T0": 23,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "ACS80",
+          "found": 6,
+          "tier_T0": 6
+        },
+        {
+          "family": "VP5",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "VP95",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "VP7",
+          "found": 2,
+          "tier_T0": 2
+        },
+        {
+          "family": "GXT5",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MG01",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "MPUIQ-VMCHS",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "SA1",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "VP0",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "VP4",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: Vertiv"
+        }
+      ],
+      "known_gaps": [
+        "Liebert CRAC/CRAH/CDU, Geist rPDUs, and VR racks under-represented in devicetype-library."
+      ]
+    },
+    {
+      "vendor": "WTI",
+      "vendor_slug": "wti",
+      "devices_found": 62,
+      "modules_found": 0,
+      "racks_found": 0,
+      "module_bay_types_found": 0,
+      "devices_dims_verified": 0,
+      "devices_dims_partial": 0,
+      "racks_dims_verified": 0,
+      "devices_with_upstream_img_ref_non_redistributable": 2,
+      "lifecycle": {
+        "UNVERIFIED": 62
+      },
+      "tiers": {
+        "T0": 62,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0
+      },
+      "top_families": [
+        {
+          "family": "REM-4",
+          "found": 17,
+          "tier_T0": 17
+        },
+        {
+          "family": "CPM-80",
+          "found": 12,
+          "tier_T0": 12
+        },
+        {
+          "family": "REM-0",
+          "found": 12,
+          "tier_T0": 12
+        },
+        {
+          "family": "CPM-16",
+          "found": 4,
+          "upstream_img_ref": 1,
+          "tier_T0": 4
+        },
+        {
+          "family": "VMR-8",
+          "found": 4,
+          "tier_T0": 4
+        },
+        {
+          "family": "DSM-24",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "DSM-40",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "DSM-8",
+          "found": 3,
+          "tier_T0": 3
+        },
+        {
+          "family": "NBB-20",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "NPS-8",
+          "found": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "VMR-16",
+          "found": 1,
+          "upstream_img_ref": 1,
+          "tier_T0": 1
+        },
+        {
+          "family": "VMR-HD4D16H",
+          "found": 1,
+          "tier_T0": 1
+        }
+      ],
+      "sources_checked": [
+        {
+          "name": "netbox-community/devicetype-library@9ebe32181457",
+          "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+          "retrieved_at": "2026-12-22",
+          "access_status": "ok",
+          "notes": "Ingested DTL directories: WTI"
+        }
+      ],
+      "known_gaps": [
+        "mm dimensions require datasheet verification."
+      ]
+    }
+  ],
+  "standards": [
+    {
+      "domain": "cables_and_transceivers",
+      "file": "cables_and_transceivers.json",
+      "entries_count": 114,
+      "categories": {
+        "copper_cable": 18,
+        "direct_attach_and_aoc": 27,
+        "fiber_optic": 31,
+        "power_cord_and_connector": 20,
+        "transceiver": 18
+      },
+      "sources_checked": [
+        {
+          "name": "NetBox v4.7.7 DCIM Choices",
+          "url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "notes": "Verified CableTypeChoices, CableProfileChoices, PortTypeChoices, InterfaceTypeChoices, PowerPortTypeChoices, PowerOutletTypeChoices, ConsolePortTypeChoices."
+        },
+        {
+          "name": "Cisco 100GBASE QSFP-100G Modules Data Sheet",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/datasheet-c78-736282.html",
+          "retrieved_at": "2026-12-22",
+          "notes": "Verified Pilot #9 Cisco QSFP-100G-CU3M specifications."
+        },
+        {
+          "name": "Corning EDGE MTP Trunks Product Documentation",
+          "url": "https://www.corning.com/worldwide/en/products/communication-networks/products/fiber-optic-hardware/edge-mtp-trunks.html",
+          "retrieved_at": "2026-12-22",
+          "notes": "Verified Pilot #10 Corning EDGE 12F OM4 MTP Trunk specifications."
+        },
+        {
+          "name": "SNIA SFF Specifications Directory",
+          "url": "https://www.snia.org/sff/specifications",
+          "retrieved_at": "2026-12-22",
+          "notes": "SFF-8053, INF-8074i, INF-8077i, SFF-8402, SFF-8431, SFF-8432, SFF-8436, SFF-8661, SFF-8665, SFF-8644, SFF-8654."
+        },
+        {
+          "name": "QSFP-DD MSA",
+          "url": "https://www.qsfp-dd.com/",
+          "retrieved_at": "2026-12-22",
+          "notes": "QSFP-DD mechanical and electrical specification."
+        },
+        {
+          "name": "OSFP MSA",
+          "url": "https://www.osfpmsa.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "OSFP mechanical and thermal specification."
+        },
+        {
+          "name": "SFP-DD MSA",
+          "url": "http://www.sfp-dd.com/",
+          "retrieved_at": "2026-12-22",
+          "notes": "SFP-DD mechanical specification."
+        },
+        {
+          "name": "CFP MSA",
+          "url": "http://www.cfp-msa.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "CFP, CFP2, CFP4, CFP8 mechanical dimensions."
+        },
+        {
+          "name": "IEC Webstore",
+          "url": "https://webstore.iec.ch/",
+          "retrieved_at": "2026-12-22",
+          "notes": "IEC 60320, IEC 60309, IEC 60603-7, IEC 61169-8, IEC 61754 series."
+        },
+        {
+          "name": "ISO Standards Catalogue",
+          "url": "https://www.iso.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ISO/IEC 11801-1 balanced copper and optical fiber classes."
+        },
+        {
+          "name": "TIA Standards Portal",
+          "url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ANSI/TIA-568.2-D, ANSI/TIA-568.3, ANSI/TIA-598-D, TIA-604-5, TIA-604-18, TIA-604-19, TIA-232-F."
+        },
+        {
+          "name": "IEEE 802.3 Ethernet Standards",
+          "url": "https://standards.ieee.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "IEEE 802.3ba, 802.3bj, 802.3by, 802.3cd, 802.3bs, 802.3ck."
+        },
+        {
+          "name": "NEMA Standards",
+          "url": "https://www.nema.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "NEMA WD 6 straight-blade and twist-locking power connectors."
+        },
+        {
+          "name": "InfiniBand Trade Association (IBTA)",
+          "url": "https://www.infinibandta.org/ibta-specifications-download",
+          "retrieved_at": "2026-12-22",
+          "notes": "InfiniBand copper twinax cable specifications."
+        },
+        {
+          "name": "BSI Standards",
+          "url": "https://www.bsigroup.com/",
+          "retrieved_at": "2026-12-22",
+          "notes": "BS 1363 UK 13A plug and socket standard."
+        },
+        {
+          "name": "Standards Australia",
+          "url": "https://www.standards.org.au/",
+          "retrieved_at": "2026-12-22",
+          "notes": "AS/NZS 3112 Australian/NZ plug and socket standard."
+        },
+        {
+          "name": "US Conec Technical Documentation",
+          "url": "https://www.usconec.com/",
+          "retrieved_at": "2026-12-22",
+          "notes": "MTP and MDC optical connector interfaces."
+        },
+        {
+          "name": "Senko Advanced Components Documentation",
+          "url": "https://www.senko.com/",
+          "retrieved_at": "2026-12-22",
+          "notes": "SN and CS optical connector interfaces."
+        }
+      ]
+    },
+    {
+      "domain": "patch_panels_and_odf",
+      "file": "patch_panels_and_odf.json",
+      "entries_count": 43,
+      "categories": {
+        "copper_patch_panel": 18,
+        "fiber_patch_panel": 6,
+        "mpo_mtp_cassette": 4,
+        "odf_and_ocdf": 6,
+        "splice_and_telecom_frames": 9
+      },
+      "sources_checked": [
+        {
+          "name": "ECIA EIA-310 19-Inch Rack Standard",
+          "url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "19-inch panel width 482.6 mm, 1U height 44.45 mm, rail mounting pitch 465.1 mm."
+        },
+        {
+          "name": "TIA Structured Cabling Standards",
+          "url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ANSI/TIA-568.2-D copper patch panel performance, ANSI/TIA-568.3 fiber hardware, TIA-569 pathways/spaces."
+        },
+        {
+          "name": "ISO/IEC 11801 Generic Cabling Standard",
+          "url": "https://www.iso.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "Cat5e/6/6A/8, OM1-OM5/OS1-OS2, MDF/IDF/telecom distribution frames."
+        },
+        {
+          "name": "ETSI EN 300 119-3",
+          "url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ETSI telecom racks & miscellaneous frames: 600 mm width, 300 mm / 600 mm coordination depths, 2200 mm standard height."
+        },
+        {
+          "name": "Corning EDGE Fiber Hardware",
+          "url": "https://www.corning.com/worldwide/en/products/communication-networks/products/fiber-optic-hardware/edge-mtp-trunks.html",
+          "retrieved_at": "2026-12-22",
+          "notes": "High-density EDGE 12F/24F MTP-to-LC cassette envelope (~90-92 x 12 x 125-176 mm)."
+        },
+        {
+          "name": "IEC 61754 Fiber Connector Standards",
+          "url": "https://webstore.iec.ch/",
+          "retrieved_at": "2026-12-22",
+          "notes": "LC, SC, MPO/MTP adapter interfaces."
+        },
+        {
+          "name": "NetBox v4.7.7 DCIM Choices",
+          "url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "notes": "FrontPort/RearPort PortTypeChoices (8p8c, 110-punch, lc, sc, mpo, bnc, splice)."
+        }
+      ]
+    },
+    {
+      "domain": "power_and_facility",
+      "file": "power_and_facility.json",
+      "entries_count": 30,
+      "categories": {
+        "cooling": 7,
+        "facility": 11,
+        "power": 12
+      },
+      "sources_checked": [
+        {
+          "name": "IEC 60320 Appliance couplers for household and similar general purposes",
+          "url": "https://webstore.iec.ch/en/publication/64901",
+          "retrieved_at": "2026-12-22",
+          "notes": "Standard IT rack power connectors (C13/C14, C19/C20) used on rack PDUs, ATS, UPS, and server PSUs."
+        },
+        {
+          "name": "IEC 60309 Plugs, socket-outlets and couplers for industrial purposes",
+          "url": "https://webstore.iec.ch/en/publication/70380",
+          "retrieved_at": "2026-12-22",
+          "notes": "Industrial single-phase and 3-phase power connectors (16A/32A/63A) for PDU whips, busway drops, and UPS inputs."
+        },
+        {
+          "name": "ETSI EN 300 132-2 Power supply interface (-48V DC Telecom)",
+          "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30013202/02.08.01_60/en_30013202v020801p.pdf",
+          "retrieved_at": "2026-12-22",
+          "notes": "Telecommunications -48V DC power supply interface and rectifier shelf requirements."
+        },
+        {
+          "name": "OCP Open Rack Base Specification v3 (ORv3) & Power Shelf",
+          "url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ORv3 1OU 18 kW and 2OU 33 kW HPR 48V/50V DC power shelves (537 mm W x 720-788.7 mm D)."
+        },
+        {
+          "name": "OCP Rack Manifold Requirements & Qualification v3",
+          "url": "https://www.opencompute.org/documents/ocp-white-paper-rack-manifold-requirements-and-qualification-v3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "notes": "Vertical liquid cooling rack manifold design, blind-mate UQDB fittings, and ISO 11926 port interfaces."
+        },
+        {
+          "name": "OCP Liquid-to-Liquid CDU Test Methodology & Performance Rating",
+          "url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+          "retrieved_at": "2026-12-22",
+          "notes": "4U in-rack and row/freestanding liquid cooling distribution unit (CDU) reference parameters."
+        },
+        {
+          "name": "ASHRAE TC 9.9 Thermal Guidelines for Data Processing Environments",
+          "url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "notes": "Air-cooling classes (A1-A4), liquid-cooling facility water classes (W17-W45+), containment, CRAC/CRAH/InRow/RDHx guidance."
+        },
+        {
+          "name": "ANSI/TIA-942 Telecommunications Infrastructure Standard for Data Centers",
+          "url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "notes": "Datacenter power topology (UPS, STS, busway, RPP), cooling, pathways, and physical access security."
+        },
+        {
+          "name": "ANSI/TIA-569 Pathways & Spaces and ANSI/TIA-607 Grounding & Bonding",
+          "url": "https://tiaonline.org/our-work/standards/",
+          "retrieved_at": "2026-12-22",
+          "notes": "600x600 mm raised floor grid, overhead pathways, and TMGB/TGB copper grounding busbar dimensions."
+        },
+        {
+          "name": "NEMA VE 1 Metal Cable Tray Systems",
+          "url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+          "retrieved_at": "2026-12-22",
+          "notes": "Metallic overhead cable trays, wire mesh baskets, and ladder rack load/dimension standards."
+        },
+        {
+          "name": "NFPA 2001 Standard on Clean Agent Fire Extinguishing Systems",
+          "url": "https://www.nfpa.org/product/nfpa-2001-standard/p2001code",
+          "retrieved_at": "2026-12-22",
+          "notes": "Clean-agent gaseous fire suppression cylinders, piping, discharge nozzles, and room enclosure integrity."
+        },
+        {
+          "name": "ISO 14520 Gaseous Fire-Extinguishing Systems (ISO/TC 21/SC 8)",
+          "url": "https://committee.iso.org/committee/46700.html?view=catalogue&angularParam=p/0/u/1/w/0/d/0",
+          "retrieved_at": "2026-12-22",
+          "notes": "International clean-agent gaseous suppression design standard."
+        },
+        {
+          "name": "IEC 62676 Video Surveillance Systems for Security Applications",
+          "url": "https://webstore.iec.ch/en/iec-search/result?q=62676&p=1&f=eyJkYXRlUmFuZ2VzIjp7fSwidGVybXMiOnt9LCJ2YWxpZE9ubHkiOnRydWUsInB1YmxpY2F0aW9uSWRzIjpudWxsLCJzaG93VHJmIjpmYWxzZSwiZGlzcGxheU1vZGUiOiJsaXN0In0=",
+          "retrieved_at": "2026-12-22",
+          "notes": "IP security camera surveillance requirements for datacenter aisles and cages."
+        },
+        {
+          "name": "ISO/IEC 14443 Contactless Proximity Identification Cards",
+          "url": "https://webstore.iec.ch/en/publication/62997",
+          "retrieved_at": "2026-12-22",
+          "notes": "13.56 MHz RFID proximity smart-card interface used by datacenter access control readers."
+        }
+      ]
+    },
+    {
+      "domain": "racks_and_accessories",
+      "file": "racks_and_accessories.json",
+      "entries_count": 21,
+      "categories": {
+        "rack": 14,
+        "rack_accessory": 7
+      },
+      "sources_checked": [
+        {
+          "name": "IEC 60297-3-100 Mechanical structures for electronic equipment (19-inch series)",
+          "url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "notes": "Canonical 19-inch (482.6 mm) subrack, rack unit (1U = 44.45 mm), 465.1 mm horizontal pitch, and >=450.85 mm clear opening specification."
+        },
+        {
+          "name": "ANSI / EIA/ECA-310-E Cabinets, Racks, Panels, and Associated Equipment",
+          "url": "https://webstore.ansi.org/",
+          "retrieved_at": "2026-12-22",
+          "notes": "North American 19-inch and 23-inch rack mounting rail geometry and repeating 3-hole 1U pattern (15.875 / 15.875 / 12.7 mm)."
+        },
+        {
+          "name": "ETSI EN 300 119-3 Environmental Engineering; Equipment Practice (Cabinets & Racks)",
+          "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+          "retrieved_at": "2026-12-22",
+          "notes": "European telecommunications 600 mm W x 300/600 mm D rack footprint, 535 mm subrack mounting pitch, and 25 mm System Unit (SU)."
+        },
+        {
+          "name": "Open Compute Project (OCP) Open Rack Base Specification v3 (ORv3)",
+          "url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "notes": "ORv3 600 mm outer width, 21-inch (538 mm nominal) IT equipment envelope, 1OU = 48 mm vertical pitch, 48V/50V DC rear busbar."
+        },
+        {
+          "name": "Open Compute Project (OCP) Open Rack v2 Power & Rack Architecture",
+          "url": "https://www.opencompute.org/wp-content/uploads/2026/07/4bad3f22db494225ad6b09f9b7f7e206cfd475a2.pdf",
+          "retrieved_at": "2026-12-22",
+          "notes": "ORv2 600 mm outer width, 21-inch internal equipment bay, 1OU = 48 mm, 12V DC dual-zone busbar."
+        },
+        {
+          "name": "IEC 60529 Degrees of protection provided by enclosures (IP Code)",
+          "url": "https://webstore.iec.ch/en/publication/2447",
+          "retrieved_at": "2026-12-22",
+          "notes": "IP55 dust protection and water-jet ingress protection for outdoor telecom cabinets."
+        },
+        {
+          "name": "NEMA 250 Enclosures for Electrical Equipment (1000 Volts Maximum)",
+          "url": "https://www.nema.org/docs/default-source/standards-document-library/nema-250-2018-contents-and-scope.pdf?sfvrsn=96e44a99_1",
+          "retrieved_at": "2026-12-22",
+          "notes": "NEMA Type 3R, 4, 4X, and 12 outdoor/industrial enclosure protection classes."
+        },
+        {
+          "name": "ANSI/TIA-942 Telecommunications Infrastructure Standard for Data Centers",
+          "url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "notes": "Datacenter rack clearances, cabinet widths (600/750/800 mm), depths (1000/1070/1200 mm), and airflow management practices."
+        }
+      ]
+    }
+  ]
+}

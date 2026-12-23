@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 178" width="894" height="178">
+  <title>NetApp FAS2750 (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="894" height="178" rx="4" fill="#272d36" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="894" height="6" fill="#f59e0b"/>
+  <rect x="2" y="6" width="28" height="168" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="864" y="6" width="28" height="168" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="44.5" r="3.2" fill="#0f172a"/>
+  <circle cx="878.0" cy="44.5" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="133.5" r="3.2" fill="#0f172a"/>
+  <circle cx="878.0" cy="133.5" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">NetApp FAS2750</text>
+  <text x="852" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">2U | FRONT | T2</text>
+  <rect x="42.0" y="34.0" width="402.0" height="132.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="243.0" y="104.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">A</text>
+  <rect x="450.0" y="34.0" width="402.0" height="132.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="651.0" y="104.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">B</text>
+</svg>

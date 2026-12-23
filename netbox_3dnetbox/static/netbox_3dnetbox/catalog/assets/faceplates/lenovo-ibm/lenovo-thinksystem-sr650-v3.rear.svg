@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 174" width="890" height="174">
+  <title>Lenovo ThinkSystem SR650 V3 (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="890" height="174" rx="4" fill="#2b3038" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="890" height="6" fill="#3b82f6"/>
+  <rect x="2" y="6" width="28" height="164" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="860" y="6" width="28" height="164" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="43.5" r="3.2" fill="#0f172a"/>
+  <circle cx="874.0" cy="43.5" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="130.5" r="3.2" fill="#0f172a"/>
+  <circle cx="874.0" cy="130.5" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Lenovo ThinkSystem SR650 V3</text>
+  <text x="848" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">2U | REAR | T2</text>
+  <rect x="42.0" y="34.0" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.5" y="57.3" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU1</text>
+  <rect x="245.0" y="34.0" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.5" y="57.3" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU2</text>
+  <rect x="448.0" y="34.0" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="546.5" y="57.3" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">OCP slot 1</text>
+  <rect x="651.0" y="34.0" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="749.5" y="57.3" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 1 - PCIe s</text>
+  <rect x="42.0" y="78.7" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.5" y="102.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 1 - PCIe s</text>
+  <rect x="245.0" y="78.7" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.5" y="102.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 1 - PCIe s</text>
+  <rect x="448.0" y="78.7" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="546.5" y="102.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 2 - PCIe s</text>
+  <rect x="651.0" y="78.7" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="749.5" y="102.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 2 - PCIe s</text>
+  <rect x="42.0" y="123.3" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.5" y="146.7" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 2 - PCIe s</text>
+  <rect x="245.0" y="123.3" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.5" y="146.7" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 3 - PCIe s</text>
+  <rect x="448.0" y="123.3" width="197.0" height="38.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="546.5" y="146.7" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Riser 3 - PCIe s</text>
+</svg>

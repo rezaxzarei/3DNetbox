@@ -1,0 +1,462 @@
+{
+  "sources_checked": [
+    {
+      "name": "Schneider Electric / APC NetShelter SX 42U 600x1070 mm (AR3100)",
+      "url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Pilot #7 rack verified: 1991 x 600 x 1070 mm, mounting depth 190.5-914.9 mm (191-915 mm), net weight 125 kg."
+    },
+    {
+      "name": "Schneider Electric / APC NetShelter SX 42U 750x1070 mm (AR3150)",
+      "url": "https://shop.se.com/pro/us/en/product/apc-netshelter-sx-server-rack-enclosure-42u-black-1991-4h-x-750w-x-1070d-mm/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC NetShelter SX 42U 600x1200 mm (AR3300)",
+      "url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1200d-mm-ar3300.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC NetShelter SX 42U 750x1200 mm (AR3350)",
+      "url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC NetShelter SX 48U 600x1070 mm (AR3107)",
+      "url": "https://www.se.com/be/en/product/AR3107/apc-netshelter-sx-server-rack-enclosure-48u-black-2258h-x-600w-x-1070d-mm/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC Rack PDU 2G Metered 0U (AP8858)",
+      "url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Pilot #8 device verified: 902 x 56 x 44 mm, net weight 2.93 kg."
+    },
+    {
+      "name": "Schneider Electric / APC Rack PDU 2G Switched 0U 32A 230V (AP8953)",
+      "url": "https://www.se.com/il/en/product/AP8953/rack-pdu-2g-switched-zerou-32a-230v-21-c13-3-c19/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC Rack PDU 2G Switched 0U 16A/20A (AP8959)",
+      "url": "https://www.se.com/il/en/product/AP8959/rack-pdu-2g-switched-zerou-20a-208v-16a-230v-21-c13-3-c19/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC NetShelter Rack ATS 1U 10A 230V (AP4421A)",
+      "url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC Smart-UPS 1500VA RM 2U Datasheet (SMT1500RM2U)",
+      "url": "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC Smart-UPS 3000VA RM 2U (SMT3000RM2U)",
+      "url": "https://www.se.com/us/en/product/SMT3000RM2U/apc-smartups-line-interactive-3kva-rackmount-2u-120v-6x-nema-515r+2x-nema-520r-outlets-smartslot-avr-lcd/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Schneider Electric / APC Smart-UPS On-Line 5000VA RM 3U Datasheet (SRT5KRMXLT)",
+      "url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "rack_updates": [
+    {
+      "slug": "apc-ar3100",
+      "pilot_item": true,
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 1991.0,
+        "width_mm": 600.0,
+        "depth_mm": 1070.0,
+        "mounting_depth_min_mm": 191.0,
+        "mounting_depth_max_mm": 915.0,
+        "status": "verified",
+        "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 125.0,
+        "max_load_kg": 1701.0,
+        "status": "verified"
+      },
+      "notes": "Pilot #7. APC NetShelter SX 42U server rack enclosure (1991 x 600 x 1070 mm; mounting depth 190.5-914.9 mm / 191-915 mm; net weight 125 kg; static load 1701 kg).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC NetShelter SX AR3100 Specification",
+          "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "pilot_item", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ar3150",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 1991.0,
+        "width_mm": 750.0,
+        "depth_mm": 1070.0,
+        "mounting_depth_min_mm": 261.9,
+        "mounting_depth_max_mm": 914.9,
+        "status": "verified",
+        "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-sx-server-rack-enclosure-42u-black-1991-4h-x-750w-x-1070d-mm/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 156.0,
+        "max_load_kg": 1701.0,
+        "status": "verified"
+      },
+      "notes": "APC NetShelter SX 42U wide server enclosure (1991 x 750 x 1070 mm; mounting depth 261.9-914.9 mm; net weight 156 kg).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC NetShelter SX AR3150 Specification",
+          "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-sx-server-rack-enclosure-42u-black-1991-4h-x-750w-x-1070d-mm/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ar3300",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 1991.0,
+        "width_mm": 600.0,
+        "depth_mm": 1200.0,
+        "mounting_depth_min_mm": 190.5,
+        "mounting_depth_max_mm": 1048.0,
+        "status": "verified",
+        "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1200d-mm-ar3300.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 134.09,
+        "max_load_kg": 1701.0,
+        "status": "verified"
+      },
+      "notes": "APC NetShelter SX 42U deep server enclosure (1991 x 600 x 1200 mm; mounting depth 190.5-1048 mm; net weight 134.09 kg).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC NetShelter SX AR3300 Specification",
+          "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1200d-mm-ar3300.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ar3350",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 1991.0,
+        "width_mm": 750.0,
+        "depth_mm": 1200.0,
+        "mounting_depth_min_mm": 261.9,
+        "mounting_depth_max_mm": 1048.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC NetShelter SX 42U wide & deep enclosure (1991 x 750 x 1200 mm; mounting depth 261.9-1048 mm; net weight 161.36 kg).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC NetShelter SX AR3350 Specification",
+          "source_url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ar3107",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 2258.0,
+        "width_mm": 600.0,
+        "depth_mm": 1070.0,
+        "mounting_depth_min_mm": 191.0,
+        "mounting_depth_max_mm": 915.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/be/en/product/AR3107/apc-netshelter-sx-server-rack-enclosure-48u-black-2258h-x-600w-x-1070d-mm/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC NetShelter SX 48U server rack enclosure (2258 x 600 x 1070 mm; mounting depth 191-915 mm; net weight 138.23 kg).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC NetShelter SX AR3107 Specification",
+          "source_url": "https://www.se.com/be/en/product/AR3107/apc-netshelter-sx-server-rack-enclosure-48u-black-2258h-x-600w-x-1070d-mm/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "fidelity_tier"]
+        }
+      ]
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "apc-ap8858",
+      "pilot_item": true,
+      "fidelity_tier": "T2",
+      "family": "Rack PDU 2G",
+      "category": "pdu",
+      "dimensions_mm": {
+        "height_mm": 902.0,
+        "width_mm": 56.0,
+        "depth_mm": 44.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 2.93,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Pilot #8. APC Rack PDU 2G Metered 0U vertical PDU, 16A/230V (20A/208V), 902 x 56 x 44 mm (35.5 x 2.2 x 1.7 in), 2.93 kg net.",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC AP8858 Product Specification",
+          "source_url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "pilot_item", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ap8953",
+      "fidelity_tier": "T2",
+      "family": "Rack PDU 2G",
+      "category": "pdu",
+      "dimensions_mm": {
+        "height_mm": 1829.0,
+        "width_mm": 56.0,
+        "depth_mm": 46.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/il/en/product/AP8953/rack-pdu-2g-switched-zerou-32a-230v-21-c13-3-c19/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 7.59,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.se.com/il/en/product/AP8953/rack-pdu-2g-switched-zerou-32a-230v-21-c13-3-c19/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC Rack PDU 2G Switched 0U vertical PDU, 32A 230V, (21) C13 & (3) C19 outlets; 1829 x 56 x 46 mm, 7.59 kg net.",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC AP8953 Product Specification",
+          "source_url": "https://www.se.com/il/en/product/AP8953/rack-pdu-2g-switched-zerou-32a-230v-21-c13-3-c19/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ap8959",
+      "fidelity_tier": "T2",
+      "family": "Rack PDU 2G",
+      "category": "pdu",
+      "dimensions_mm": {
+        "height_mm": 1791.0,
+        "width_mm": 56.0,
+        "depth_mm": 46.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/il/en/product/AP8959/rack-pdu-2g-switched-zerou-20a-208v-16a-230v-21-c13-3-c19/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 5.73,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.se.com/il/en/product/AP8959/rack-pdu-2g-switched-zerou-20a-208v-16a-230v-21-c13-3-c19/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC Rack PDU 2G Switched 0U vertical PDU, 16A/230V (20A/208V), (21) C13 & (3) C19 outlets; 1791 x 56 x 46 mm, 5.73 kg net.",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC AP8959 Product Specification",
+          "source_url": "https://www.se.com/il/en/product/AP8959/rack-pdu-2g-switched-zerou-20a-208v-16a-230v-21-c13-3-c19/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-ap4421a",
+      "fidelity_tier": "T2",
+      "family": "NetShelter Rack ATS",
+      "category": "ats_sts",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 432.0,
+        "depth_mm": 236.0,
+        "status": "verified",
+        "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 3.93,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC NetShelter Rack Automatic Transfer Switch, 1U, 10A 230V, dual C14 inputs to (12) C13 outlets; 44 x 432 x 236 mm, 3.93 kg net.",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC AP4421A Product Specification",
+          "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-smt1500rm2u",
+      "fidelity_tier": "T2",
+      "family": "Smart-UPS",
+      "category": "ups",
+      "dimensions_mm": {
+        "height_mm": 89.0,
+        "width_mm": 432.0,
+        "depth_mm": 457.0,
+        "status": "verified",
+        "source_url": "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 28.64,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC Smart-UPS 1500VA LCD RM 2U line-interactive UPS (89 x 432 x 457 mm; 28.64 kg net).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC Smart-UPS 1500VA RM 2U Datasheet",
+          "source_url": "https://iportal.se.com/Contents/docs/UPS_SMT1500RMI2U_DATA%20SHEET.PDF",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-smt3000rm2u",
+      "fidelity_tier": "T2",
+      "family": "Smart-UPS",
+      "category": "ups",
+      "dimensions_mm": {
+        "height_mm": 86.0,
+        "width_mm": 480.0,
+        "depth_mm": 683.0,
+        "status": "verified",
+        "source_url": "https://www.se.com/us/en/product/SMT3000RM2U/apc-smartups-line-interactive-3kva-rackmount-2u-120v-6x-nema-515r+2x-nema-520r-outlets-smartslot-avr-lcd/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 44.28,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.se.com/us/en/product/SMT3000RM2U/apc-smartups-line-interactive-3kva-rackmount-2u-120v-6x-nema-515r+2x-nema-520r-outlets-smartslot-avr-lcd/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC Smart-UPS 3000VA LCD RM 2U line-interactive UPS (86 x 480 x 683 mm overall; 432 mm body width; 44.28 kg net).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC SMT3000RM2U Product Specification",
+          "source_url": "https://www.se.com/us/en/product/SMT3000RM2U/apc-smartups-line-interactive-3kva-rackmount-2u-120v-6x-nema-515r+2x-nema-520r-outlets-smartslot-avr-lcd/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "apc-srt5krmxlt",
+      "fidelity_tier": "T2",
+      "family": "Smart-UPS SRT",
+      "category": "ups",
+      "dimensions_mm": {
+        "height_mm": 130.0,
+        "width_mm": 432.0,
+        "depth_mm": 719.0,
+        "status": "verified",
+        "source_url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 55.79,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "APC Smart-UPS On-Line SRT 5000VA RM 3U double-conversion UPS, 208V (130 x 432 x 719 mm; 55.79 kg net).",
+      "provenance": [
+        {
+          "source_name": "Schneider Electric / APC SRT5KRMXLT Datasheet",
+          "source_url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    }
+  ]
+}

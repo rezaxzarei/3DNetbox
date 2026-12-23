@@ -1,0 +1,258 @@
+{
+  "sources_checked": [
+    {
+      "name": "Juniper HCT QFX5120-48Y Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/QFX5120-48Y/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT QFX5120-32C Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/QFX5120-32C/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT QFX5130-32CD Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/QFX5130-32CD/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT EX4400 Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/EX4400/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT MX204 Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/MX204/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT MX480 Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/MX480/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Juniper HCT SRX4600 Hardware Specs",
+      "url": "https://apps.juniper.net/hct/product/SRX4600/hwspecs",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "juniper-qfx5120-48y-afo2",
+      "dimensions_mm": {
+        "height_mm": 43.69,
+        "width_mm": 440.94,
+        "depth_mm": 520.19,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/QFX5120-48Y/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 10.75,
+        "status": "verified"
+      },
+      "notes": "Depth 520.19 mm chassis (576.58 mm with FRUs); 10.75 kg fully loaded.",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT QFX5120-48Y",
+          "source_url": "https://apps.juniper.net/hct/product/QFX5120-48Y/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-qfx5120-32c-afo",
+      "dimensions_mm": {
+        "height_mm": 43.18,
+        "width_mm": 438.4,
+        "depth_mm": 514.86,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/QFX5120-32C/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 9.58,
+        "status": "verified"
+      },
+      "notes": "Depth 514.86 mm chassis (548.39 mm with FRUs); 9.58 kg fully loaded.",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT QFX5120-32C",
+          "source_url": "https://apps.juniper.net/hct/product/QFX5120-32C/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-qfx5130-32cd-afo",
+      "dimensions_mm": {
+        "height_mm": 43.69,
+        "width_mm": 438.4,
+        "depth_mm": 535.94,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/QFX5130-32CD/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 11.11,
+        "status": "verified"
+      },
+      "notes": "1U 32x 400G switch; 11.11 kg fully loaded.",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT QFX5130-32CD",
+          "source_url": "https://apps.juniper.net/hct/product/QFX5130-32CD/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-ex4400-48p",
+      "dimensions_mm": {
+        "height_mm": 43.69,
+        "width_mm": 441.71,
+        "depth_mm": 399.03,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/EX4400/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 5.88,
+        "status": "verified"
+      },
+      "notes": "Depth 399.03 mm chassis (~440.69 mm with FRUs); spare chassis ~5.66-5.88 kg.",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT EX4400",
+          "source_url": "https://apps.juniper.net/hct/product/EX4400/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-mx204",
+      "dimensions_mm": {
+        "height_mm": 43.69,
+        "width_mm": 447.0,
+        "depth_mm": 469.9,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/MX204/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 10.5,
+        "status": "verified"
+      },
+      "notes": "Depth 469.90 mm chassis (518.92 mm with FRUs); 10.5 kg fully loaded.",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT MX204",
+          "source_url": "https://apps.juniper.net/hct/product/MX204/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-mx480",
+      "dimensions_mm": {
+        "height_mm": 355.6,
+        "width_mm": 444.5,
+        "depth_mm": 705.0,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/MX480/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 100.36,
+        "status": "verified"
+      },
+      "notes": "8U modular router; 705.0 mm depth with FRUs; 100.36 kg fully loaded (29.71 kg spare chassis).",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT MX480",
+          "source_url": "https://apps.juniper.net/hct/product/MX480/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juniper-srx4600",
+      "dimensions_mm": {
+        "height_mm": 43.69,
+        "width_mm": 440.94,
+        "depth_mm": 673.1,
+        "status": "verified",
+        "source_url": "https://apps.juniper.net/hct/product/SRX4600/hwspecs",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 17.24,
+        "status": "verified"
+      },
+      "notes": "Depth 673.10 mm chassis (693.17 mm AC with FRUs); 17.24 kg AC (18.14 kg DC).",
+      "provenance": [
+        {
+          "source_name": "Juniper HCT SRX4600",
+          "source_url": "https://apps.juniper.net/hct/product/SRX4600/hwspecs",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ]
+}

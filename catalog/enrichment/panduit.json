@@ -1,0 +1,316 @@
+{
+  "sources_checked": [
+    {
+      "name": "Panduit Mini-Com All Metal Shielded Modular Patch Panels (CP48BLY / CP24BLY)",
+      "url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Official Panduit product documentation for CP48BLY (48-port 2RU) and CP24BLY (24-port 1RU) shielded modular patch panels."
+    },
+    {
+      "name": "Panduit Copper Cabling Systems Selection Guide (CP24BLY / CP48BLY / CPA48BLY)",
+      "url": "https://www.panduit.com/content/dam/panduit/en/website/solutions/solution-pdf/NI-ENT-CopperCablingSystemsCOCB29.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Panduit DP486X88TGY Cat 6A 48-Port Punchdown Patch Panel Specification",
+      "url": "https://www.panduit.com/content/dam/panduit/en/products/media/0/70/370/1370/109881370.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Panduit Opticom FCE1U 1RU Fiber Cassette Enclosure Specification",
+      "url": "https://www.panduit.com/content/dam/panduit/en/products/media/3/13/313/0313/110590313.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Panduit PatchLink Horizontal Cable Manager Selection Guide (WMPF1E)",
+      "url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Panduit R2P & R4P Open Frame Rack Systems Specification",
+      "url": "https://www.panduit.com/content/dam/panduit/en/website/about-us/awards/documents/110151836.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Panduit R4P 4-Post Rack System Specification Sheet",
+      "url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "panduit-cp48bly",
+      "pilot_item": true,
+      "fidelity_tier": "T2",
+      "family": "Mini-Com",
+      "category": "patch_panel",
+      "dimensions_mm": {
+        "height_mm": 88.13,
+        "width_mm": 482.6,
+        "depth_mm": 17.8,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Pilot #5. Mini-Com All Metal Shielded 48-port flat modular patch panel, 2RU (3.47 x 19.0 x 0.70 in / 88.13 x 482.6 x 17.78 mm). Accepts Mini-Com shielded keystone jack modules.",
+      "provenance": [
+        {
+          "source_name": "Panduit Mini-Com All Metal Shielded Patch Panel Product Page (CP48BLY)",
+          "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "pilot_item",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-cp24bly",
+      "fidelity_tier": "T2",
+      "family": "Mini-Com",
+      "category": "patch_panel",
+      "dimensions_mm": {
+        "height_mm": 43.68,
+        "width_mm": 482.6,
+        "depth_mm": 17.8,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Mini-Com All Metal Shielded 24-port flat modular patch panel, 1RU (1.72 x 19.0 x 0.70 in / 43.68 x 482.6 x 17.78 mm).",
+      "provenance": [
+        {
+          "source_name": "Panduit Mini-Com All Metal Shielded Patch Panel Product Page (CP24BLY)",
+          "source_url": "https://www.panduit.com/en/products/copper-systems/copper-patch-panels/copper-patch-panels/p202473.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-cpa48bly",
+      "fidelity_tier": "T2",
+      "family": "Mini-Com",
+      "category": "patch_panel",
+      "dimensions_mm": {
+        "height_mm": 88.1,
+        "width_mm": 482.6,
+        "depth_mm": 107.1,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/website/solutions/solution-pdf/NI-ENT-CopperCablingSystemsCOCB29.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/website/solutions/solution-pdf/NI-ENT-CopperCablingSystemsCOCB29.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Mini-Com All Metal Shielded 48-port angled modular patch panel, 2RU (3.47 x 19.0 x 4.22 in / 88.1 x 482.6 x 107.1 mm).",
+      "provenance": [
+        {
+          "source_name": "Panduit Copper Cabling Systems Catalog (CPA48BLY)",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/website/solutions/solution-pdf/NI-ENT-CopperCablingSystemsCOCB29.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-dp486x88tgy",
+      "fidelity_tier": "T2",
+      "family": "PanNet",
+      "category": "patch_panel",
+      "dimensions_mm": {
+        "height_mm": 88.1,
+        "width_mm": 482.6,
+        "depth_mm": 29.7,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/0/70/370/1370/109881370.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/0/70/370/1370/109881370.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "PanNet Cat 6A 48-port flat punchdown patch panel, 2RU (3.47 x 19.0 x 1.17 in / 88.1 x 482.6 x 29.7 mm).",
+      "provenance": [
+        {
+          "source_name": "Panduit DP486X88TGY Specification Sheet",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/0/70/370/1370/109881370.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-fce1u",
+      "fidelity_tier": "T2",
+      "family": "Opticom",
+      "category": "odf_fiber_enclosure",
+      "dimensions_mm": {
+        "height_mm": 43.8,
+        "width_mm": 447.0,
+        "depth_mm": 455.0,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/3/13/313/0313/110590313.pdf",
+        "retrieved_at": "2026-12-23"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/3/13/313/0313/110590313.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Opticom 1RU rackmount fiber cassette enclosure (1.72 x 17.6 x 17.9 in / 43.8 x 447.0 x 455.0 mm per Panduit PDF 110590313.pdf).",
+      "provenance": [
+        {
+          "source_name": "Panduit Opticom FCE1U Specification Sheet",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/3/13/313/0313/110590313.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "category",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-wmpf1e",
+      "fidelity_tier": "T1",
+      "family": "PatchLink",
+      "category": "rack_accessory",
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 483.0,
+        "depth_mm": 94.2,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "PatchLink horizontal single-sided cable manager, 2RU (88.9 x 483.0 x 94.2 mm).",
+      "provenance": [
+        {
+          "source_name": "Panduit PatchLink Selection Guide (WMPF1E)",
+          "source_url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    }
+  ],
+  "rack_updates": [
+    {
+      "slug": "panduit-r2p",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 2134.0,
+        "width_mm": 516.0,
+        "depth_mm": 381.0,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/website/about-us/awards/documents/110151836.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Panduit R2P 45RU 2-post extruded aluminum equipment rack (84.0 in / 2134 mm H x 516 mm W, 3-in / 76 mm channel, 381 mm base depth, 1,000 lb / 453.6 kg static load rating).",
+      "provenance": [
+        {
+          "source_name": "Panduit R2P / R4P Rack Systems Specification",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/website/about-us/awards/documents/110151836.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panduit-r4p",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 2134.0,
+        "width_mm": 591.0,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "max_load_kg": 1134.0,
+        "status": "UNVERIFIED"
+      },
+      "notes": "Panduit R4P 45RU 4-post open steel rack (84.0 in / 2134 mm H x 23.25 in / 591 mm W x 30.0 in / 762 mm nominal depth; 2,500 lb / 1,134 kg static load rating).",
+      "provenance": [
+        {
+          "source_name": "Panduit R4P 4-Post Rack System Specification Sheet",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    }
+  ]
+}

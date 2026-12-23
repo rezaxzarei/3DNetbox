@@ -1,0 +1,722 @@
+{
+  "sources_checked": [
+    {
+      "name": "H3C S5130S-EI Series Datasheet",
+      "url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C S5560X-EI Series Datasheet",
+      "url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C S6520X Series Datasheet",
+      "url": "https://www.h3c.com/en/d_202205/1603582_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C S6850 Series Product & Datasheet",
+      "url": "https://downloadcdn.h3c.com/en/202309/04/20230904_9591393_H3C%20S6850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134286_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C S9850 Series Datasheet",
+      "url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C S12500X-AF Series Datasheet",
+      "url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C UniServer R4900 G5 Datasheet",
+      "url": "https://www.h3c.com/en/d_202107/1425601_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "H3C UniServer R4900 G6 Datasheet",
+      "url": "https://www.h3c.com/en/d_202310/1955085_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "H3C routers (CR16000/CR19000/MSR), firewalls (SecPath F1000/F5000), older S5120/S5500/S5800/S7500E generations, and UniServer G3/G4/R4700/R5300/R5500 models remain to be cataloged in subsequent batches.",
+    "Detailed per-port interface component arrays for added H3C models require hardware manual port-table extraction."
+  ],
+  "additional_devices": [
+    {
+      "slug": "h3c-s5130s-28p-ei",
+      "manufacturer": "H3C",
+      "model": "S5130S-28P-EI",
+      "part_number": null,
+      "family": "S5130S",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 160.0,
+        "status": "verified",
+        "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 2.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S5130S-EI Datasheet",
+          "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Max weight <= 2.5 kg per official H3C S5130S-EI datasheet."
+    },
+    {
+      "slug": "h3c-s5130s-52p-pwr-ei-ac",
+      "manufacturer": "H3C",
+      "model": "S5130S-52P-PWR-EI-AC",
+      "part_number": null,
+      "family": "S5130S",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 400.0,
+        "status": "verified",
+        "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 6.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S5130S-EI Datasheet",
+          "source_url": "https://downloadcdn.h3c.com/en/202401/05/20240105_10307703_H3C%20S5130S-EI%20Series%20Enhanced%20Gigabit%20Access%20Switches%20Datasheet_1084301_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "PoE variant; max weight <= 6.0 kg."
+    },
+    {
+      "slug": "h3c-s5560x-30c-ei",
+      "manufacturer": "H3C",
+      "model": "S5560X-30C-EI",
+      "part_number": null,
+      "family": "S5560X",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 360.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 6.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S5560X-EI Datasheet",
+          "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Max weight <= 6.7 kg."
+    },
+    {
+      "slug": "h3c-s5560x-54c-ei",
+      "manufacturer": "H3C",
+      "model": "S5560X-54C-EI",
+      "part_number": null,
+      "family": "S5560X",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 360.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 7.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S5560X-EI Datasheet",
+          "source_url": "https://www.h3c.com/en/d_202011/1353168_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Max weight <= 7.0 kg."
+    },
+    {
+      "slug": "h3c-s6520x-54qc-ei",
+      "manufacturer": "H3C",
+      "model": "S6520X-54QC-EI",
+      "part_number": null,
+      "family": "S6520X",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 360.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/d_202205/1603582_294551_0.htm",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/d_202205/1603582_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S6520X Datasheet",
+          "source_url": "https://www.h3c.com/en/d_202205/1603582_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "Series weight ranges <= 7.0-7.6 kg across EI/HI models; exact single-SKU weight UNVERIFIED."
+    },
+    {
+      "slug": "h3c-s6850-56hf",
+      "manufacturer": "H3C",
+      "model": "S6850-56HF",
+      "part_number": null,
+      "family": "S6850",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 460.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Switches/Products/Data_Center/Access/S6800/H3C_S6850/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 10.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Switches/Products/Data_Center/Access/S6800/H3C_S6850/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S6850 Series Datasheet",
+          "source_url": "https://www.h3c.com/en/Products_and_Solutions/InterConnect/Switches/Products/Data_Center/Access/S6800/H3C_S6850/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Standard S6850-56HF depth 460 mm (LS-6850-56HF-H3 variant is 44 x 440 x 400 mm); max weight <= 10 kg."
+    },
+    {
+      "slug": "h3c-s6850-2c",
+      "manufacturer": "H3C",
+      "model": "S6850-2C",
+      "part_number": null,
+      "family": "S6850",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.2,
+        "width_mm": 440.0,
+        "depth_mm": 660.0,
+        "status": "verified",
+        "source_url": "https://downloadcdn.h3c.com/en/202309/04/20230904_9591393_H3C%20S6850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134286_748048_0.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://downloadcdn.h3c.com/en/202309/04/20230904_9591393_H3C%20S6850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134286_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S6850 Series Datasheet",
+          "source_url": "https://downloadcdn.h3c.com/en/202309/04/20230904_9591393_H3C%20S6850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134286_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Modular 1U data center switch; max weight <= 16 kg."
+    },
+    {
+      "slug": "h3c-s9850-32h",
+      "manufacturer": "H3C",
+      "model": "S9850-32H",
+      "part_number": null,
+      "family": "S9850",
+      "generation": null,
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 440.0,
+        "depth_mm": 460.0,
+        "status": "verified",
+        "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 15.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S9850 Series Datasheet",
+          "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Fully loaded weight <= 15 kg."
+    },
+    {
+      "slug": "h3c-s9850-4c",
+      "manufacturer": "H3C",
+      "model": "S9850-4C",
+      "part_number": null,
+      "family": "S9850",
+      "generation": null,
+      "category": "modular_switch",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.1,
+        "width_mm": 440.0,
+        "depth_mm": 660.0,
+        "status": "verified",
+        "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 27.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S9850 Series Datasheet",
+          "source_url": "https://downloadcdn.h3c.com/en/202301/01/20230101_8302672_H3C%20S9850%20Series%20Data%20Center%20Switches%20Data%20Sheet_1134223_748048_0.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Fully loaded weight <= 27 kg."
+    },
+    {
+      "slug": "h3c-s12508x-af",
+      "manufacturer": "H3C",
+      "model": "S12508X-AF",
+      "part_number": null,
+      "family": "S12500X-AF",
+      "generation": null,
+      "category": "modular_switch",
+      "u_height": 12.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 531.0,
+        "width_mm": 440.0,
+        "depth_mm": 857.0,
+        "status": "verified",
+        "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 47.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S12500X-AF Datasheet",
+          "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "12RU cloud core chassis; 47.0 kg empty chassis weight."
+    },
+    {
+      "slug": "h3c-s12516x-af",
+      "manufacturer": "H3C",
+      "model": "S12516X-AF",
+      "part_number": null,
+      "family": "S12500X-AF",
+      "generation": null,
+      "category": "modular_switch",
+      "u_height": 21.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 931.0,
+        "width_mm": 440.0,
+        "depth_mm": 857.0,
+        "status": "verified",
+        "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 86.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C S12500X-AF Datasheet",
+          "source_url": "http://www0.h3c.com/en/d_202511/2699728_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "21RU cloud core chassis; 86.1 kg empty chassis weight."
+    },
+    {
+      "slug": "h3c-uniserver-r4900-g5",
+      "manufacturer": "H3C",
+      "model": "UniServer R4900 G5",
+      "part_number": null,
+      "family": "UniServer R4900",
+      "generation": "G5",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.5,
+        "width_mm": 445.4,
+        "depth_mm": 748.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/d_202107/1425601_294551_0.htm",
+        "retrieved_at": "2026-12-22",
+        "depth_with_bezel_mm": 776.0
+      },
+      "weight": {
+        "value_kg": 42.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/d_202107/1425601_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C UniServer R4900 G5 Datasheet",
+          "source_url": "https://www.h3c.com/en/d_202107/1425601_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Max configured weight 42.1 kg; depth 748 mm without security bezel, 776 mm with bezel."
+    },
+    {
+      "slug": "h3c-uniserver-r4900-g6",
+      "manufacturer": "H3C",
+      "model": "UniServer R4900 G6",
+      "part_number": null,
+      "family": "UniServer R4900",
+      "generation": "G6",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 87.5,
+        "width_mm": 445.4,
+        "depth_mm": 780.0,
+        "status": "verified",
+        "source_url": "https://www.h3c.com/en/d_202310/1955085_294551_0.htm",
+        "retrieved_at": "2026-12-22",
+        "depth_with_bezel_mm": 808.0
+      },
+      "weight": {
+        "value_kg": 39.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.h3c.com/en/d_202310/1955085_294551_0.htm",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "H3C UniServer R4900 G6 Datasheet",
+          "source_url": "https://www.h3c.com/en/d_202310/1955085_294551_0.htm",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Max configured weight 39.5 kg; depth 780 mm without security bezel, 808 mm with bezel."
+    }
+  ]
+}

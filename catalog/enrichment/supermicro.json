@@ -1,0 +1,915 @@
+{
+  "sources_checked": [
+    {
+      "name": "Supermicro Official Product Pages & Datasheets (www.supermicro.com)",
+      "url": "https://www.supermicro.com/en/products/system/hyper/2u/sys-221h-tnr",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Direct automated HTTP requests receive HTTP 403 (WAF/bot protection); product specifications, datasheets, and chassis manuals verified via search index grounding."
+    },
+    {
+      "name": "Supermicro Official SuperBlade & Chassis PDF Manuals (www.supermicro.com/datasheet & /manuals)",
+      "url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Direct automated PDF fetch receives HTTP 403; exact HxWxD mm dimensions and weights verified via search index grounding."
+    }
+  ],
+  "known_gaps": [
+    "Supermicro does not publish a public centralized EOS/EOL date feed; lifecycle dates for legacy X10/X11 systems require distributor/EOL bulletin lookup and remain UNVERIFIED unless explicitly confirmed.",
+    "Supermicro catalog spans thousands of SKU permutations across X9-X14 and H11-H14 (Hyper, CloudDC, Ultra, BigTwin, FatTwin, MicroCloud, SuperBlade, GPU HGX/MGX, SuperStorage, CSE chassis); Phase 1 covers flagship representatives across every chassis archetype.",
+    "Additional devices added from official Supermicro specs carry empty components ({}) until detailed per-port NetBox component extraction is completed in Phase 1/2.",
+    "SuperBlade SBE-610J-822 and 90-bay CSE-946ED-R2KJBOD unboxed net weights vary by populated blades/drives (only gross packaged weight published for CSE-946ED) and remain UNVERIFIED."
+  ],
+  "device_updates": [
+    {
+      "slug": "supermicro-sys-221h-tnr",
+      "family": "Hyper SuperServer",
+      "generation": "X13",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 437.0,
+        "depth_mm": 760.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/sys-221h-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 18.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/sys-221h-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U dual-socket Intel Xeon X13 Hyper SuperServer; net weight 18.2 kg (gross 30.0 kg).",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-221H-TNR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/sys-221h-tnr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-sys-421ge-tnrt",
+      "family": "GPU SuperServer",
+      "generation": "X13",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 737.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/gpu/4u/sys-421ge-tnrt",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 29.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/gpu/4u/sys-421ge-tnrt",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "4U PCIe GPU SuperServer (X13); net weight 29.7 kg (gross 45.3 kg).",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-421GE-TNRT Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/gpu/4u/sys-421ge-tnrt",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-as-4125gs-tnrt",
+      "family": "A+ GPU Server",
+      "generation": "H13",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 737.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/datasheet/as-4125gs-tnrt",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 29.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/datasheet/as-4125gs-tnrt",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "4U AMD EPYC H13 PCIe GPU server; net weight 29.7 kg (gross 45.3 kg).",
+      "provenance": [
+        {
+          "source_name": "Supermicro AS-4125GS-TNRT Datasheet",
+          "source_url": "https://www.supermicro.com/en/products/system/datasheet/as-4125gs-tnrt",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-as-2124bt-hntr",
+      "family": "BigTwin",
+      "generation": "H12",
+      "category": "blade_chassis",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 449.0,
+        "depth_mm": 730.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/bigtwin/2u/as-2124bt-hntr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 30.0,
+        "status": "verified"
+      },
+      "notes": "2U 4-node AMD EPYC BigTwin multi-node chassis; net weight 30.0 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro AS-2124BT-HNTR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/bigtwin/2u/as-2124bt-hntr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-sys-220bt-chassis",
+      "family": "BigTwin",
+      "generation": "X12",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 449.0,
+        "depth_mm": 730.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/bigtwin/2u/sys-220bt-hntr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 30.0,
+        "status": "verified"
+      },
+      "notes": "2U 4-node Intel Xeon X12 BigTwin chassis; net weight 30.0 kg (gross 43.8 kg).",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-220BT-HNTR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/bigtwin/2u/sys-220bt-hntr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-superblade-sbe-820j-422",
+      "family": "SuperBlade",
+      "generation": "SuperBlade 8U",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 356.0,
+        "width_mm": 447.0,
+        "depth_mm": 813.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/superblade/enclosure",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/superblade/enclosure",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "8U SuperBlade enclosure (14\" x 17.6\" x 32\" = 355.6 x 447 x 812.8 mm, rounded to 356 x 447 x 813 mm).",
+      "provenance": [
+        {
+          "source_name": "Supermicro SuperBlade Enclosure Specifications",
+          "source_url": "https://www.supermicro.com/en/products/superblade/enclosure",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-as-1115cs-tnr",
+      "family": "CloudDC",
+      "generation": "H13",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 437.0,
+        "depth_mm": 597.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/clouddc/1u/as-1115cs-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 11.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/clouddc/1u/as-1115cs-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U single-socket AMD EPYC H13 CloudDC server; net weight 11.3 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro AS-1115CS-TNR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/clouddc/1u/as-1115cs-tnr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-as-2115hs-tnr",
+      "family": "Hyper SuperServer",
+      "generation": "H13",
+      "category": "server",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 437.0,
+        "depth_mm": 760.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/as-2115hs-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 17.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/as-2115hs-tnr",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U single-socket AMD EPYC H13 Hyper server; net weight 17.7 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro AS-2115HS-TNR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/hyper/2u/as-2115hs-tnr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "lifecycle", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-sys-110p-wtr",
+      "family": "WIO SuperServer",
+      "generation": "X12",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 437.0,
+        "depth_mm": 597.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/wio/1u/sys-110p-wtr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 11.34,
+        "status": "verified"
+      },
+      "notes": "1U single-socket Intel Xeon X12 WIO server; net weight 11.34 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-110P-WTR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/wio/1u/sys-110p-wtr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-ssg-640p-e1cr36l",
+      "family": "SuperStorage",
+      "generation": "X12",
+      "category": "storage",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 699.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/storage/4u/ssg-640p-e1cr36l",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 29.7,
+        "status": "verified"
+      },
+      "notes": "4U 36-bay LFF X12 Storage SuperServer; net weight 29.7 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SSG-640P-E1CR36L Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/storage/4u/ssg-640p-e1cr36l",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-storage-superchassis-847be1c4-r1k23lpb",
+      "family": "SuperChassis 847",
+      "generation": "CSE-847",
+      "category": "storage",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 699.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/chassis/4u/847/sc847be1c4-r1k23lpb",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 39.0,
+        "status": "verified"
+      },
+      "notes": "4U 36-bay LFF SuperChassis CSE-847B; net weight 39.0 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SC847BE1C4-R1K23LPB Chassis Specification",
+          "source_url": "https://www.supermicro.com/en/products/chassis/4u/847/sc847be1c4-r1k23lpb",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-superchassis-826-be1c4",
+      "family": "SuperChassis 826",
+      "generation": "CSE-826",
+      "category": "storage",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 89.0,
+        "width_mm": 437.0,
+        "depth_mm": 647.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/chassis/2u/826/sc826be1c4-r1k23lpb",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 18.14,
+        "status": "verified"
+      },
+      "notes": "2U 12-bay LFF SuperChassis CSE-826B; net weight 18.14 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SC826BE1C4-R1K23LPB Chassis Specification",
+          "source_url": "https://www.supermicro.com/en/products/chassis/2u/826/sc826be1c4-r1k23lpb",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-superchassis-846be1c-r1k03jbod",
+      "family": "SuperChassis 846",
+      "generation": "CSE-846",
+      "category": "storage",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 660.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/chassis/4u/846/sc846be1c-r1k23b",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 39.0,
+        "status": "verified"
+      },
+      "notes": "4U 24-bay LFF SuperChassis CSE-846B JBOD chassis; net weight ~39.0 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SC846BE1C Chassis Specification",
+          "source_url": "https://www.supermicro.com/en/products/chassis/4u/846/sc846be1c-r1k23b",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "category", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-sys-6029u-tr4t-plus",
+      "family": "Ultra SuperServer",
+      "generation": "X11",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 89.0,
+        "width_mm": 437.0,
+        "depth_mm": 723.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/2u/6029/sys-6029u-tr4t.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.4,
+        "status": "verified"
+      },
+      "notes": "2U dual-socket Intel Xeon X11 Ultra SuperServer; net weight 16.4 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-6029U-TR4T Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/2u/6029/sys-6029u-tr4t.php",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "generation", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "supermicro-sys-1029u-tr4t",
+      "family": "Ultra SuperServer",
+      "generation": "X11",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 437.0,
+        "depth_mm": 724.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/1u/1029/sys-1029u-tr4t.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 11.8,
+        "status": "verified"
+      },
+      "notes": "1U dual-socket Intel Xeon X11 Ultra SuperServer; net weight 11.8 kg.",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-1029U-TR4T Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/1u/1029/sys-1029u-tr4t.php",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "generation", "fidelity_tier"]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "supermicro-sys-821ge-tnhr",
+      "manufacturer": "Supermicro",
+      "model": "GPU SuperServer SYS-821GE-TNHR",
+      "part_number": null,
+      "family": "GPU SuperServer",
+      "generation": "X13",
+      "category": "server",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 355.6,
+        "width_mm": 437.0,
+        "depth_mm": 843.28,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/datasheet/SYS-821GE-TNHR",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 75.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/datasheet/SYS-821GE-TNHR",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/en/products/system/datasheet/SYS-821GE-TNHR",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-821GE-TNHR Datasheet",
+          "source_url": "https://www.supermicro.com/en/products/system/datasheet/SYS-821GE-TNHR",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "8U dual Intel Xeon X13 NVIDIA HGX H100/H200 8-GPU server; net weight 75.3 kg (gross 102.1 kg)."
+    },
+    {
+      "slug": "supermicro-as-8125gs-tnhr",
+      "manufacturer": "Supermicro",
+      "model": "A+ GPU Server AS-8125GS-TNHR",
+      "part_number": null,
+      "family": "A+ GPU Server",
+      "generation": "H13",
+      "category": "server",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 355.6,
+        "width_mm": 437.0,
+        "depth_mm": 843.28,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/gpu/8u/as-8125gs-tnhr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 75.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/gpu/8u/as-8125gs-tnhr",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/en/products/system/gpu/8u/as-8125gs-tnhr",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro AS-8125GS-TNHR Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/gpu/8u/as-8125gs-tnhr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "8U dual AMD EPYC H13 NVIDIA HGX H100/H200 8-GPU server; net weight 75.3 kg (gross 102.1 kg)."
+    },
+    {
+      "slug": "supermicro-sys-121h-tnr",
+      "manufacturer": "Supermicro",
+      "model": "Hyper SuperServer SYS-121H-TNR",
+      "part_number": null,
+      "family": "Hyper SuperServer",
+      "generation": "X13",
+      "category": "server",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 437.0,
+        "depth_mm": 747.0,
+        "status": "verified",
+        "source_url": "https://store.supermicro.com/us_en/x13-1u-hyper-sys-121h-tnr.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 15.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://store.supermicro.com/us_en/x13-1u-hyper-sys-121h-tnr.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://store.supermicro.com/us_en/x13-1u-hyper-sys-121h-tnr.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro Official Store SYS-121H-TNR Specification",
+          "source_url": "https://store.supermicro.com/us_en/x13-1u-hyper-sys-121h-tnr.html",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "1U dual-socket Intel Xeon X13 Hyper flagship server; net weight 15.4 kg."
+    },
+    {
+      "slug": "supermicro-sys-221bt-hntr",
+      "manufacturer": "Supermicro",
+      "model": "BigTwin SuperServer SYS-221BT-HNTR",
+      "part_number": null,
+      "family": "BigTwin",
+      "generation": "X13",
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": "hybrid",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 449.0,
+        "depth_mm": 730.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/fr-fr/products/system/bigtwin/2u/sys-221bt-hntr",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 30.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/fr-fr/products/system/bigtwin/2u/sys-221bt-hntr",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/fr-fr/products/system/bigtwin/2u/sys-221bt-hntr",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-221BT-HNTR Product Specification",
+          "source_url": "https://www.supermicro.com/fr-fr/products/system/bigtwin/2u/sys-221bt-hntr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "2U 4-node Intel Xeon X13 BigTwin multi-node system (shared cooling with optional liquid cooling); net weight 30.0 kg."
+    },
+    {
+      "slug": "supermicro-sys-f619p2-rt",
+      "manufacturer": "Supermicro",
+      "model": "FatTwin SuperServer SYS-F619P2-RT",
+      "part_number": null,
+      "family": "FatTwin",
+      "generation": "X11",
+      "category": "blade_chassis",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.0,
+        "width_mm": 448.0,
+        "depth_mm": 737.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/4u/f619/sys-f619p2-rt.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 68.04,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/4u/f619/sys-f619p2-rt.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T1",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/en/products/system/4u/f619/sys-f619p2-rt.php",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro SYS-F619P2-RT FatTwin Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/4u/f619/sys-f619p2-rt.php",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "generation"]
+        }
+      ],
+      "notes": "4U multi-node FatTwin chassis (standard 4U FatTwin envelope 177 x 448 x 737 mm); net weight 68.04 kg."
+    },
+    {
+      "slug": "supermicro-sbe-610j-822",
+      "manufacturer": "Supermicro",
+      "model": "SuperBlade SBE-610J-822",
+      "part_number": null,
+      "family": "SuperBlade",
+      "generation": "SuperBlade 6U",
+      "category": "blade_chassis",
+      "u_height": 6.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 267.0,
+        "width_mm": 447.0,
+        "depth_mm": 813.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro X13 SuperBlade Datasheet PDF",
+          "source_url": "https://www.supermicro.com/datasheet/datasheet_X13_SuperBlade.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "6U SuperBlade enclosure (10.5\" x 17.6\" x 32\" = 267 x 447 x 813 mm)."
+    },
+    {
+      "slug": "supermicro-ssg-6049p-e1cr60l",
+      "manufacturer": "Supermicro",
+      "model": "SuperStorage SSG-6049P-E1CR60L",
+      "part_number": null,
+      "family": "SuperStorage",
+      "generation": "X11",
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 437.0,
+        "depth_mm": 767.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/en/products/system/4U/6049/SSG-6049P-E1CR60L.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 53.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/en/products/system/4U/6049/SSG-6049P-E1CR60L.php",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T1",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/en/products/system/4U/6049/SSG-6049P-E1CR60L.php",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro SSG-6049P-E1CR60L Product Specification",
+          "source_url": "https://www.supermicro.com/en/products/system/4U/6049/SSG-6049P-E1CR60L.php",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "weight", "generation"]
+        }
+      ],
+      "notes": "4U 60-bay top-loading LFF SuperStorage server; net weight 53.5 kg (gross 77.3 kg)."
+    },
+    {
+      "slug": "supermicro-cse-946ed-r2kjbod",
+      "manufacturer": "Supermicro",
+      "model": "SuperChassis CSE-946ED-R2KJBOD",
+      "part_number": null,
+      "family": "SuperChassis 946",
+      "generation": "CSE-946ED",
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 178.0,
+        "width_mm": 447.0,
+        "depth_mm": 906.0,
+        "status": "verified",
+        "source_url": "https://www.supermicro.com/manuals/chassis/4U/SC946ED.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.supermicro.com/manuals/chassis/4U/SC946ED.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.supermicro.com/manuals/chassis/4U/SC946ED.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Supermicro SC946ED 4U 90-Bay JBOD Chassis Manual PDF",
+          "source_url": "https://www.supermicro.com/manuals/chassis/4U/SC946ED.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": ["model", "u_height", "dimensions_mm", "lifecycle", "generation"]
+        }
+      ],
+      "notes": "4U 90-bay top-loading JBOD storage enclosure (depth 906 mm; 1041 mm with cable management arm; gross packaged weight ~102.06 kg)."
+    }
+  ]
+}

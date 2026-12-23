@@ -1,0 +1,4327 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Leviton",
+  "vendor_slug": "leviton",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Leviton"
+    }
+  ],
+  "known_gaps": [
+    "Opt-X UHDX/SDX fiber enclosures and QuickPort panels require dimension verification."
+  ],
+  "devices": [
+    {
+      "slug": "leviton-24-port-keystone-patch-panel",
+      "manufacturer": "Leviton",
+      "model": "24 Port Keystone Patch Panel",
+      "part_number": "49255-H24",
+      "family": "24",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          },
+          {
+            "name": "3",
+            "position": "3"
+          },
+          {
+            "name": "4",
+            "position": "4"
+          },
+          {
+            "name": "5",
+            "position": "5"
+          },
+          {
+            "name": "6",
+            "position": "6"
+          },
+          {
+            "name": "7",
+            "position": "7"
+          },
+          {
+            "name": "8",
+            "position": "8"
+          },
+          {
+            "name": "9",
+            "position": "9"
+          },
+          {
+            "name": "10",
+            "position": "10"
+          },
+          {
+            "name": "11",
+            "position": "11"
+          },
+          {
+            "name": "12",
+            "position": "12"
+          },
+          {
+            "name": "13",
+            "position": "13"
+          },
+          {
+            "name": "14",
+            "position": "14"
+          },
+          {
+            "name": "15",
+            "position": "15"
+          },
+          {
+            "name": "16",
+            "position": "16"
+          },
+          {
+            "name": "17",
+            "position": "17"
+          },
+          {
+            "name": "18",
+            "position": "18"
+          },
+          {
+            "name": "19",
+            "position": "19"
+          },
+          {
+            "name": "20",
+            "position": "20"
+          },
+          {
+            "name": "21",
+            "position": "21"
+          },
+          {
+            "name": "22",
+            "position": "22"
+          },
+          {
+            "name": "23",
+            "position": "23"
+          },
+          {
+            "name": "24",
+            "position": "24"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/49255-H24.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/49255-H24.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "74fe5c080acb241b6b04fc851f9f15413029374d613ed957ff388c15c354dace",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-48-port-keystone-patch-panel",
+      "manufacturer": "Leviton",
+      "model": "48 Port Keystone Patch Panel",
+      "part_number": "49255-Q48",
+      "family": "48",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          },
+          {
+            "name": "3",
+            "position": "3"
+          },
+          {
+            "name": "4",
+            "position": "4"
+          },
+          {
+            "name": "5",
+            "position": "5"
+          },
+          {
+            "name": "6",
+            "position": "6"
+          },
+          {
+            "name": "7",
+            "position": "7"
+          },
+          {
+            "name": "8",
+            "position": "8"
+          },
+          {
+            "name": "9",
+            "position": "9"
+          },
+          {
+            "name": "10",
+            "position": "10"
+          },
+          {
+            "name": "11",
+            "position": "11"
+          },
+          {
+            "name": "12",
+            "position": "12"
+          },
+          {
+            "name": "13",
+            "position": "13"
+          },
+          {
+            "name": "14",
+            "position": "14"
+          },
+          {
+            "name": "15",
+            "position": "15"
+          },
+          {
+            "name": "16",
+            "position": "16"
+          },
+          {
+            "name": "17",
+            "position": "17"
+          },
+          {
+            "name": "18",
+            "position": "18"
+          },
+          {
+            "name": "19",
+            "position": "19"
+          },
+          {
+            "name": "20",
+            "position": "20"
+          },
+          {
+            "name": "21",
+            "position": "21"
+          },
+          {
+            "name": "22",
+            "position": "22"
+          },
+          {
+            "name": "23",
+            "position": "23"
+          },
+          {
+            "name": "24",
+            "position": "24"
+          },
+          {
+            "name": "25",
+            "position": "25"
+          },
+          {
+            "name": "26",
+            "position": "26"
+          },
+          {
+            "name": "27",
+            "position": "27"
+          },
+          {
+            "name": "28",
+            "position": "28"
+          },
+          {
+            "name": "29",
+            "position": "29"
+          },
+          {
+            "name": "30",
+            "position": "30"
+          },
+          {
+            "name": "31",
+            "position": "31"
+          },
+          {
+            "name": "32",
+            "position": "32"
+          },
+          {
+            "name": "33",
+            "position": "33"
+          },
+          {
+            "name": "34",
+            "position": "34"
+          },
+          {
+            "name": "35",
+            "position": "35"
+          },
+          {
+            "name": "36",
+            "position": "36"
+          },
+          {
+            "name": "37",
+            "position": "37"
+          },
+          {
+            "name": "38",
+            "position": "38"
+          },
+          {
+            "name": "39",
+            "position": "39"
+          },
+          {
+            "name": "40",
+            "position": "40"
+          },
+          {
+            "name": "41",
+            "position": "41"
+          },
+          {
+            "name": "42",
+            "position": "42"
+          },
+          {
+            "name": "43",
+            "position": "43"
+          },
+          {
+            "name": "44",
+            "position": "44"
+          },
+          {
+            "name": "45",
+            "position": "45"
+          },
+          {
+            "name": "46",
+            "position": "46"
+          },
+          {
+            "name": "47",
+            "position": "47"
+          },
+          {
+            "name": "48",
+            "position": "48"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 48
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/49255-Q48.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/49255-Q48.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e1b45c731333a921c533afed892ba77d9b38c61e63dd1e292db89bcb58a7bfcc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-5r1um-f03",
+      "manufacturer": "Leviton",
+      "model": "5R1UM-F03",
+      "part_number": null,
+      "family": "5R1UM-F03",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          },
+          {
+            "name": "C",
+            "position": "C"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R1UM-F03.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R1UM-F03.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e274481b6dea52f08a9665b443998e5ff19c8efbff7ccdd507238829d2a39933",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-5r2um-f06",
+      "manufacturer": "Leviton",
+      "model": "5R2UM-F06",
+      "part_number": null,
+      "family": "5R2UM-F06",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          },
+          {
+            "name": "C",
+            "position": "C"
+          },
+          {
+            "name": "D",
+            "position": "D"
+          },
+          {
+            "name": "E",
+            "position": "E"
+          },
+          {
+            "name": "F",
+            "position": "F"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 6
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R2UM-F06.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R2UM-F06.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ea47bedfcae2c426c5484c6d57db6a4cddff2504734c7da96859ba446bbba27a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-5r3um-f09",
+      "manufacturer": "Leviton",
+      "model": "5R3UM-F09",
+      "part_number": null,
+      "family": "5R3UM-F09",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 3.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          },
+          {
+            "name": "C",
+            "position": "C"
+          },
+          {
+            "name": "D",
+            "position": "D"
+          },
+          {
+            "name": "E",
+            "position": "E"
+          },
+          {
+            "name": "F",
+            "position": "F"
+          },
+          {
+            "name": "G",
+            "position": "G"
+          },
+          {
+            "name": "H",
+            "position": "H"
+          },
+          {
+            "name": "I",
+            "position": "I"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 9
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R3UM-F09.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R3UM-F09.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "68e0d8908b66168aee15bc49f7286ef39e1745679d9d896b930e1ef474ed1ae3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-5r3um-f12",
+      "manufacturer": "Leviton",
+      "model": "5R3UM-F12",
+      "part_number": null,
+      "family": "5R3UM-F12",
+      "generation": null,
+      "category": "odf_fiber_enclosure",
+      "u_height": 3.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          },
+          {
+            "name": "C",
+            "position": "C"
+          },
+          {
+            "name": "D",
+            "position": "D"
+          },
+          {
+            "name": "E",
+            "position": "E"
+          },
+          {
+            "name": "F",
+            "position": "F"
+          },
+          {
+            "name": "G",
+            "position": "G"
+          },
+          {
+            "name": "H",
+            "position": "H"
+          },
+          {
+            "name": "I",
+            "position": "I"
+          },
+          {
+            "name": "J",
+            "position": "J"
+          },
+          {
+            "name": "K",
+            "position": "K"
+          },
+          {
+            "name": "L",
+            "position": "L"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 12
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R3UM-F12.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/5R3UM-F12.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "64a05399f899a04fedde0d31b88cccf8046ecc1157fb669ed92613c062d121f0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-69270-u24",
+      "manufacturer": "Leviton",
+      "model": "69270-U24",
+      "part_number": "69270-U24",
+      "family": "69270-U24",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.898,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          },
+          {
+            "name": "3",
+            "position": "3"
+          },
+          {
+            "name": "4",
+            "position": "4"
+          },
+          {
+            "name": "5",
+            "position": "5"
+          },
+          {
+            "name": "6",
+            "position": "6"
+          },
+          {
+            "name": "7",
+            "position": "7"
+          },
+          {
+            "name": "8",
+            "position": "8"
+          },
+          {
+            "name": "9",
+            "position": "9"
+          },
+          {
+            "name": "10",
+            "position": "10"
+          },
+          {
+            "name": "11",
+            "position": "11"
+          },
+          {
+            "name": "12",
+            "position": "12"
+          },
+          {
+            "name": "13",
+            "position": "13"
+          },
+          {
+            "name": "14",
+            "position": "14"
+          },
+          {
+            "name": "15",
+            "position": "15"
+          },
+          {
+            "name": "16",
+            "position": "16"
+          },
+          {
+            "name": "17",
+            "position": "17"
+          },
+          {
+            "name": "18",
+            "position": "18"
+          },
+          {
+            "name": "19",
+            "position": "19"
+          },
+          {
+            "name": "20",
+            "position": "20"
+          },
+          {
+            "name": "21",
+            "position": "21"
+          },
+          {
+            "name": "22",
+            "position": "22"
+          },
+          {
+            "name": "23",
+            "position": "23"
+          },
+          {
+            "name": "24",
+            "position": "24"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69270-U24.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69270-U24.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a817b470ef5bfe260b3eae4f29e1be6b5c3098e6c75149fa904863ac22c19fe9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-69270-u48",
+      "manufacturer": "Leviton",
+      "model": "69270-U48",
+      "part_number": "69270-U48",
+      "family": "69270-U48",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.501,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "1",
+            "position": "1"
+          },
+          {
+            "name": "2",
+            "position": "2"
+          },
+          {
+            "name": "3",
+            "position": "3"
+          },
+          {
+            "name": "4",
+            "position": "4"
+          },
+          {
+            "name": "5",
+            "position": "5"
+          },
+          {
+            "name": "6",
+            "position": "6"
+          },
+          {
+            "name": "7",
+            "position": "7"
+          },
+          {
+            "name": "8",
+            "position": "8"
+          },
+          {
+            "name": "9",
+            "position": "9"
+          },
+          {
+            "name": "10",
+            "position": "10"
+          },
+          {
+            "name": "11",
+            "position": "11"
+          },
+          {
+            "name": "12",
+            "position": "12"
+          },
+          {
+            "name": "13",
+            "position": "13"
+          },
+          {
+            "name": "14",
+            "position": "14"
+          },
+          {
+            "name": "15",
+            "position": "15"
+          },
+          {
+            "name": "16",
+            "position": "16"
+          },
+          {
+            "name": "17",
+            "position": "17"
+          },
+          {
+            "name": "18",
+            "position": "18"
+          },
+          {
+            "name": "19",
+            "position": "19"
+          },
+          {
+            "name": "20",
+            "position": "20"
+          },
+          {
+            "name": "21",
+            "position": "21"
+          },
+          {
+            "name": "22",
+            "position": "22"
+          },
+          {
+            "name": "23",
+            "position": "23"
+          },
+          {
+            "name": "24",
+            "position": "24"
+          },
+          {
+            "name": "25",
+            "position": "25"
+          },
+          {
+            "name": "26",
+            "position": "26"
+          },
+          {
+            "name": "27",
+            "position": "27"
+          },
+          {
+            "name": "28",
+            "position": "28"
+          },
+          {
+            "name": "29",
+            "position": "29"
+          },
+          {
+            "name": "30",
+            "position": "30"
+          },
+          {
+            "name": "31",
+            "position": "31"
+          },
+          {
+            "name": "32",
+            "position": "32"
+          },
+          {
+            "name": "33",
+            "position": "33"
+          },
+          {
+            "name": "34",
+            "position": "34"
+          },
+          {
+            "name": "35",
+            "position": "35"
+          },
+          {
+            "name": "36",
+            "position": "36"
+          },
+          {
+            "name": "37",
+            "position": "37"
+          },
+          {
+            "name": "38",
+            "position": "38"
+          },
+          {
+            "name": "39",
+            "position": "39"
+          },
+          {
+            "name": "40",
+            "position": "40"
+          },
+          {
+            "name": "41",
+            "position": "41"
+          },
+          {
+            "name": "42",
+            "position": "42"
+          },
+          {
+            "name": "43",
+            "position": "43"
+          },
+          {
+            "name": "44",
+            "position": "44"
+          },
+          {
+            "name": "45",
+            "position": "45"
+          },
+          {
+            "name": "46",
+            "position": "46"
+          },
+          {
+            "name": "47",
+            "position": "47"
+          },
+          {
+            "name": "48",
+            "position": "48"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 48
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69270-U48.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69270-U48.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3abe308553845d583dc58d441405dc91d58ac86992f076401f7ea89bd30fe753",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-69586-u48",
+      "manufacturer": "Leviton",
+      "model": "69586-U48",
+      "part_number": "69586-U48",
+      "family": "69586-U48",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 2.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.948,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "front_ports": [
+          {
+            "name": "1",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "25",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "26",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "27",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "28",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "29",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "30",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "31",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "32",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "33",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "34",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "35",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "36",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "37",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "38",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "39",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "40",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "41",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "42",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "43",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "44",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "45",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "46",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "47",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "48",
+            "type": "8p8c",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "1",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "25",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "26",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "27",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "28",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "29",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "30",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "31",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "32",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "33",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "34",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "35",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "36",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "37",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "38",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "39",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "40",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "41",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "42",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "43",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "44",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "45",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "46",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "47",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "48",
+            "type": "110-punch",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "1",
+            "front_port_position": 1,
+            "rear_port": "1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "2",
+            "front_port_position": 1,
+            "rear_port": "2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "3",
+            "front_port_position": 1,
+            "rear_port": "3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "4",
+            "front_port_position": 1,
+            "rear_port": "4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "5",
+            "front_port_position": 1,
+            "rear_port": "5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "6",
+            "front_port_position": 1,
+            "rear_port": "6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "7",
+            "front_port_position": 1,
+            "rear_port": "7",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "8",
+            "front_port_position": 1,
+            "rear_port": "8",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "9",
+            "front_port_position": 1,
+            "rear_port": "9",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "10",
+            "front_port_position": 1,
+            "rear_port": "10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "11",
+            "front_port_position": 1,
+            "rear_port": "11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "12",
+            "front_port_position": 1,
+            "rear_port": "12",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "13",
+            "front_port_position": 1,
+            "rear_port": "13",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "14",
+            "front_port_position": 1,
+            "rear_port": "14",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "15",
+            "front_port_position": 1,
+            "rear_port": "15",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "16",
+            "front_port_position": 1,
+            "rear_port": "16",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "17",
+            "front_port_position": 1,
+            "rear_port": "17",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "18",
+            "front_port_position": 1,
+            "rear_port": "18",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "19",
+            "front_port_position": 1,
+            "rear_port": "19",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "20",
+            "front_port_position": 1,
+            "rear_port": "20",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "21",
+            "front_port_position": 1,
+            "rear_port": "21",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "22",
+            "front_port_position": 1,
+            "rear_port": "22",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "23",
+            "front_port_position": 1,
+            "rear_port": "23",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "24",
+            "front_port_position": 1,
+            "rear_port": "24",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "25",
+            "front_port_position": 1,
+            "rear_port": "25",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "26",
+            "front_port_position": 1,
+            "rear_port": "26",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "27",
+            "front_port_position": 1,
+            "rear_port": "27",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "28",
+            "front_port_position": 1,
+            "rear_port": "28",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "29",
+            "front_port_position": 1,
+            "rear_port": "29",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "30",
+            "front_port_position": 1,
+            "rear_port": "30",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "31",
+            "front_port_position": 1,
+            "rear_port": "31",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "32",
+            "front_port_position": 1,
+            "rear_port": "32",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "33",
+            "front_port_position": 1,
+            "rear_port": "33",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "34",
+            "front_port_position": 1,
+            "rear_port": "34",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "35",
+            "front_port_position": 1,
+            "rear_port": "35",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "36",
+            "front_port_position": 1,
+            "rear_port": "36",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "37",
+            "front_port_position": 1,
+            "rear_port": "37",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "38",
+            "front_port_position": 1,
+            "rear_port": "38",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "39",
+            "front_port_position": 1,
+            "rear_port": "39",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "40",
+            "front_port_position": 1,
+            "rear_port": "40",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "41",
+            "front_port_position": 1,
+            "rear_port": "41",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "42",
+            "front_port_position": 1,
+            "rear_port": "42",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "43",
+            "front_port_position": 1,
+            "rear_port": "43",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "44",
+            "front_port_position": 1,
+            "rear_port": "44",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "45",
+            "front_port_position": 1,
+            "rear_port": "45",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "46",
+            "front_port_position": 1,
+            "rear_port": "46",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "47",
+            "front_port_position": 1,
+            "rear_port": "47",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "48",
+            "front_port_position": 1,
+            "rear_port": "48",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 48,
+        "rear_ports": 48,
+        "port_mappings": 48
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69586-U48.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69586-U48.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ec338e67c0e2212c85368466debc9e495a8a50269753d5734a494ccd485e4cb6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-69586-u96",
+      "manufacturer": "Leviton",
+      "model": "69586-U96",
+      "part_number": "69586-U96",
+      "family": "69586-U96",
+      "generation": null,
+      "category": "patch_panel",
+      "u_height": 4.0,
+      "is_full_depth": false,
+      "is_powered": false,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.948,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "front_ports": [
+          {
+            "name": "1",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "25",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "26",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "27",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "28",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "29",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "30",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "31",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "32",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "33",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "34",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "35",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "36",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "37",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "38",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "39",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "40",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "41",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "42",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "43",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "44",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "45",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "46",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "47",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "48",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "49",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "50",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "51",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "52",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "53",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "54",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "55",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "56",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "57",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "58",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "59",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "60",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "61",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "62",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "63",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "64",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "65",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "66",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "67",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "68",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "69",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "70",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "71",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "72",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "73",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "74",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "75",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "76",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "77",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "78",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "79",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "80",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "81",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "82",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "83",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "84",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "85",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "86",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "87",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "88",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "89",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "90",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "91",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "92",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "93",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "94",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "95",
+            "type": "8p8c",
+            "positions": 1
+          },
+          {
+            "name": "96",
+            "type": "8p8c",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "1",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "2",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "3",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "4",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "5",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "6",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "7",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "8",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "9",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "10",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "11",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "12",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "13",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "14",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "15",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "16",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "17",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "18",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "19",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "20",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "21",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "22",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "23",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "24",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "25",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "26",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "27",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "28",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "29",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "30",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "31",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "32",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "33",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "34",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "35",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "36",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "37",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "38",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "39",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "40",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "41",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "42",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "43",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "44",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "45",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "46",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "47",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "48",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "49",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "50",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "51",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "52",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "53",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "54",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "55",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "56",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "57",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "58",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "59",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "60",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "61",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "62",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "63",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "64",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "65",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "66",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "67",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "68",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "69",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "70",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "71",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "72",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "73",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "74",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "75",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "76",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "77",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "78",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "79",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "80",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "81",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "82",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "83",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "84",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "85",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "86",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "87",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "88",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "89",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "90",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "91",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "92",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "93",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "94",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "95",
+            "type": "110-punch",
+            "positions": 1
+          },
+          {
+            "name": "96",
+            "type": "110-punch",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "1",
+            "front_port_position": 1,
+            "rear_port": "1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "2",
+            "front_port_position": 1,
+            "rear_port": "2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "3",
+            "front_port_position": 1,
+            "rear_port": "3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "4",
+            "front_port_position": 1,
+            "rear_port": "4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "5",
+            "front_port_position": 1,
+            "rear_port": "5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "6",
+            "front_port_position": 1,
+            "rear_port": "6",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "7",
+            "front_port_position": 1,
+            "rear_port": "7",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "8",
+            "front_port_position": 1,
+            "rear_port": "8",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "9",
+            "front_port_position": 1,
+            "rear_port": "9",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "10",
+            "front_port_position": 1,
+            "rear_port": "10",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "11",
+            "front_port_position": 1,
+            "rear_port": "11",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "12",
+            "front_port_position": 1,
+            "rear_port": "12",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "13",
+            "front_port_position": 1,
+            "rear_port": "13",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "14",
+            "front_port_position": 1,
+            "rear_port": "14",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "15",
+            "front_port_position": 1,
+            "rear_port": "15",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "16",
+            "front_port_position": 1,
+            "rear_port": "16",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "17",
+            "front_port_position": 1,
+            "rear_port": "17",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "18",
+            "front_port_position": 1,
+            "rear_port": "18",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "19",
+            "front_port_position": 1,
+            "rear_port": "19",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "20",
+            "front_port_position": 1,
+            "rear_port": "20",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "21",
+            "front_port_position": 1,
+            "rear_port": "21",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "22",
+            "front_port_position": 1,
+            "rear_port": "22",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "23",
+            "front_port_position": 1,
+            "rear_port": "23",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "24",
+            "front_port_position": 1,
+            "rear_port": "24",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "25",
+            "front_port_position": 1,
+            "rear_port": "25",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "26",
+            "front_port_position": 1,
+            "rear_port": "26",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "27",
+            "front_port_position": 1,
+            "rear_port": "27",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "28",
+            "front_port_position": 1,
+            "rear_port": "28",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "29",
+            "front_port_position": 1,
+            "rear_port": "29",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "30",
+            "front_port_position": 1,
+            "rear_port": "30",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "31",
+            "front_port_position": 1,
+            "rear_port": "31",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "32",
+            "front_port_position": 1,
+            "rear_port": "32",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "33",
+            "front_port_position": 1,
+            "rear_port": "33",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "34",
+            "front_port_position": 1,
+            "rear_port": "34",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "35",
+            "front_port_position": 1,
+            "rear_port": "35",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "36",
+            "front_port_position": 1,
+            "rear_port": "36",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "37",
+            "front_port_position": 1,
+            "rear_port": "37",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "38",
+            "front_port_position": 1,
+            "rear_port": "38",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "39",
+            "front_port_position": 1,
+            "rear_port": "39",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "40",
+            "front_port_position": 1,
+            "rear_port": "40",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "41",
+            "front_port_position": 1,
+            "rear_port": "41",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "42",
+            "front_port_position": 1,
+            "rear_port": "42",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "43",
+            "front_port_position": 1,
+            "rear_port": "43",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "44",
+            "front_port_position": 1,
+            "rear_port": "44",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "45",
+            "front_port_position": 1,
+            "rear_port": "45",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "46",
+            "front_port_position": 1,
+            "rear_port": "46",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "47",
+            "front_port_position": 1,
+            "rear_port": "47",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "48",
+            "front_port_position": 1,
+            "rear_port": "48",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "49",
+            "front_port_position": 1,
+            "rear_port": "49",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "50",
+            "front_port_position": 1,
+            "rear_port": "50",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "51",
+            "front_port_position": 1,
+            "rear_port": "51",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "52",
+            "front_port_position": 1,
+            "rear_port": "52",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "53",
+            "front_port_position": 1,
+            "rear_port": "53",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "54",
+            "front_port_position": 1,
+            "rear_port": "54",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "55",
+            "front_port_position": 1,
+            "rear_port": "55",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "56",
+            "front_port_position": 1,
+            "rear_port": "56",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "57",
+            "front_port_position": 1,
+            "rear_port": "57",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "58",
+            "front_port_position": 1,
+            "rear_port": "58",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "59",
+            "front_port_position": 1,
+            "rear_port": "59",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "60",
+            "front_port_position": 1,
+            "rear_port": "60",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "61",
+            "front_port_position": 1,
+            "rear_port": "61",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "62",
+            "front_port_position": 1,
+            "rear_port": "62",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "63",
+            "front_port_position": 1,
+            "rear_port": "63",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "64",
+            "front_port_position": 1,
+            "rear_port": "64",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "65",
+            "front_port_position": 1,
+            "rear_port": "65",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "66",
+            "front_port_position": 1,
+            "rear_port": "66",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "67",
+            "front_port_position": 1,
+            "rear_port": "67",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "68",
+            "front_port_position": 1,
+            "rear_port": "68",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "69",
+            "front_port_position": 1,
+            "rear_port": "69",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "70",
+            "front_port_position": 1,
+            "rear_port": "70",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "71",
+            "front_port_position": 1,
+            "rear_port": "71",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "72",
+            "front_port_position": 1,
+            "rear_port": "72",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "73",
+            "front_port_position": 1,
+            "rear_port": "73",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "74",
+            "front_port_position": 1,
+            "rear_port": "74",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "75",
+            "front_port_position": 1,
+            "rear_port": "75",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "76",
+            "front_port_position": 1,
+            "rear_port": "76",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "77",
+            "front_port_position": 1,
+            "rear_port": "77",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "78",
+            "front_port_position": 1,
+            "rear_port": "78",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "79",
+            "front_port_position": 1,
+            "rear_port": "79",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "80",
+            "front_port_position": 1,
+            "rear_port": "80",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "81",
+            "front_port_position": 1,
+            "rear_port": "81",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "82",
+            "front_port_position": 1,
+            "rear_port": "82",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "83",
+            "front_port_position": 1,
+            "rear_port": "83",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "84",
+            "front_port_position": 1,
+            "rear_port": "84",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "85",
+            "front_port_position": 1,
+            "rear_port": "85",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "86",
+            "front_port_position": 1,
+            "rear_port": "86",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "87",
+            "front_port_position": 1,
+            "rear_port": "87",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "88",
+            "front_port_position": 1,
+            "rear_port": "88",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "89",
+            "front_port_position": 1,
+            "rear_port": "89",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "90",
+            "front_port_position": 1,
+            "rear_port": "90",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "91",
+            "front_port_position": 1,
+            "rear_port": "91",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "92",
+            "front_port_position": 1,
+            "rear_port": "92",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "93",
+            "front_port_position": 1,
+            "rear_port": "93",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "94",
+            "front_port_position": 1,
+            "rear_port": "94",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "95",
+            "front_port_position": 1,
+            "rear_port": "95",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "96",
+            "front_port_position": 1,
+            "rear_port": "96",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 96,
+        "rear_ports": 96,
+        "port_mappings": 96
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69586-U96.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Leviton/69586-U96.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "33a7ecd3f8598e721548f17f11769f150d3e51acc1f3d6051f49cfc33f0ad46b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "leviton-5f100-2ll",
+      "manufacturer": "Leviton",
+      "model": "5F100-2LL",
+      "part_number": null,
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:1",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "lc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:1",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "lc",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:1",
+            "front_port_position": 1,
+            "rear_port": "{module}:1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:2",
+            "front_port_position": 1,
+            "rear_port": "{module}:2",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:3",
+            "front_port_position": 1,
+            "rear_port": "{module}:3",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:4",
+            "front_port_position": 1,
+            "rear_port": "{module}:4",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:5",
+            "front_port_position": 1,
+            "rear_port": "{module}:5",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:6",
+            "front_port_position": 1,
+            "rear_port": "{module}:6",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 6,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/5F100-2LL.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/5F100-2LL.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "37fd4288c00dcb366631c462adee8d680d650a4f47de4ccb4685d0cd5710156e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-61110-re6",
+      "manufacturer": "Leviton",
+      "model": "61110-RE6",
+      "part_number": "61110-RE6",
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}",
+            "type": "8p8c",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}",
+            "type": "110-punch",
+            "positions": 1
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}",
+            "front_port_position": 1,
+            "rear_port": "{module}",
+            "rear_port_position": 1
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 1,
+        "rear_ports": 1,
+        "port_mappings": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/61110-RE6.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/61110-RE6.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "55604dd46b807948107b43e34000a6fd840ee2b46ea21654bd63b0fa682719ce",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-fm-a012cac0bc",
+      "manufacturer": "Leviton",
+      "model": "FM-A012CAC0BC",
+      "part_number": null,
+      "module_class": "fabric_module",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:1",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "lc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:MTP1",
+            "type": "mpo",
+            "positions": 12
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:1",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:2",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}:3",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}:4",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}:5",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}:6",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/FM-A012CAC0BC.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/FM-A012CAC0BC.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0c801a8926da3afae8dc877187e7215fc32546116730445576bc451ce98cfe40",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-fm-a012cac0be",
+      "manufacturer": "Leviton",
+      "model": "FM-A012CAC0BE",
+      "part_number": null,
+      "module_class": "fabric_module",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:1",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "lc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:MTP1",
+            "type": "mpo",
+            "positions": 12
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:1",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:2",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}:3",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}:4",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}:5",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}:6",
+            "front_port_position": 1,
+            "rear_port": "{module}:MTP1",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/FM-A012CAC0BE.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/FM-A012CAC0BE.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ec9b8d3e70bd0a649ecac45898b635c528716347ac7e64468d2928a81d6d62c3",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leviton-splcs-12l",
+      "manufacturer": "Leviton",
+      "model": "SPLCS-12L",
+      "part_number": null,
+      "module_class": "fiber_cassette",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "front_ports": [
+          {
+            "name": "{module}:1",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:2",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:3",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:4",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:5",
+            "type": "lc",
+            "positions": 1
+          },
+          {
+            "name": "{module}:6",
+            "type": "lc",
+            "positions": 1
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "{module}:Splice",
+            "type": "splice",
+            "positions": 6
+          }
+        ],
+        "port_mappings": [
+          {
+            "front_port": "{module}:1",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 1
+          },
+          {
+            "front_port": "{module}:2",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 2
+          },
+          {
+            "front_port": "{module}:3",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 3
+          },
+          {
+            "front_port": "{module}:4",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 4
+          },
+          {
+            "front_port": "{module}:5",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 5
+          },
+          {
+            "front_port": "{module}:6",
+            "front_port_position": 1,
+            "rear_port": "{module}:Splice",
+            "rear_port_position": 6
+          }
+        ]
+      },
+      "component_counts": {
+        "front_ports": 6,
+        "rear_ports": 1,
+        "port_mappings": 6
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/SPLCS-12L.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Leviton/SPLCS-12L.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2522fef64b0d77f647db3fe6f6d88cb4a20d31695641c416a065408fde3f00ff",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

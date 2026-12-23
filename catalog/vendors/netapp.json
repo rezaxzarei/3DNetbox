@@ -1,0 +1,3645 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "NetApp",
+  "vendor_slug": "netapp",
+  "aliases": [
+    "NetApp AFF/FAS/E-Series/StorageGRID"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: NetApp"
+    },
+    {
+      "name": "NetApp AFF A250 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A400 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A800 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp AFF A900 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp FAS2700 Hardware Overview",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp FAS8300 Key Specifications",
+      "url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "NetApp Disk Shelves Specifications",
+      "url": "https://www.netapp.com/data-storage/disk-shelves-storage-media/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy FAS2000/3000/6000/8000, AFF A-Series/C-Series, DS224C/DS460C disk shelves partially missing.",
+    "Newer AFF A1K/A70/A90/C250/C400/C800, FAS500f/FAS9500, and DS460C/NS224 shelf mm dimensions remain to be added/verified."
+  ],
+  "devices": [
+    {
+      "slug": "netapp-aff-a150",
+      "manufacturer": "NetApp",
+      "model": "AFF A150",
+      "part_number": "AFFA150",
+      "family": "AFF",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 26.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/aff-a150.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/aff-a150.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a66959497fd88300c4b97bd4fb9b13c2431062726916af8c6c96dfc3569611e9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-a250-chassis",
+      "manufacturer": "NetApp",
+      "model": "AFF A250 Chassis",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": false,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 447.0,
+        "depth_mm": 543.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 24.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "device_bays": [
+          {
+            "name": "Controller A",
+            "label": "A"
+          },
+          {
+            "name": "Controller B",
+            "label": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A250-Chassis.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A250-Chassis.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8b22d2c5da7ea9dbac6e92ea9afafb001f37c04c0c56777d7ac807c195f52316",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "NetApp AFF A250 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a250/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ],
+      "notes": "2U 24-bay NVMe HA chassis (44.7 x 54.3 cm); 24.6 kg; corrected category to storage."
+    },
+    {
+      "slug": "netapp-aff-a250-controller",
+      "manufacturer": "NetApp",
+      "model": "AFF A250 Controller",
+      "part_number": null,
+      "family": "AFF",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0c",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e0d",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Wrench port, shared with the BMC"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "usb-micro-b"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "Slot 1",
+            "position": "1",
+            "description": "Mezzanine slot"
+          },
+          {
+            "name": "Slot 2",
+            "position": "2",
+            "description": "Mezzanine slot"
+          },
+          {
+            "name": "PSU",
+            "position": "PSU"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 1,
+        "module_bays": 3
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A250-Controller.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A250-Controller.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8ebf41d6fa43e97adb541531109ad2bf3a307ee6c8b72b9039c92f2f0da480cf",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-a400",
+      "manufacturer": "NetApp",
+      "model": "AFF A400",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 828.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 49.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A400 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a400/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U HA controller chassis; depth 828 mm (881 mm with cable management bracket), 49.9 kg."
+    },
+    {
+      "slug": "netapp-aff-a800",
+      "manufacturer": "NetApp",
+      "model": "AFF A800",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 876.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 60.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A800 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a800/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 48-bay NVMe HA chassis; depth 876 mm (930 mm with cable management bracket), 60.1 kg."
+    },
+    {
+      "slug": "netapp-aff-a90-chassis",
+      "manufacturer": "NetApp",
+      "model": "AFF A90 Chassis",
+      "part_number": null,
+      "family": "AFF",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": false,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 53.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "device_bays": [
+          {
+            "name": "controller-a",
+            "description": "Controller A"
+          },
+          {
+            "name": "controller-b",
+            "description": "Controller B"
+          }
+        ]
+      },
+      "component_counts": {
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A90-Chassis.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A90-Chassis.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "69e1589378595f33c3e849bcaff827b8ef4089b09e9dae2219348aea2f844876",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-a90-controller",
+      "manufacturer": "NetApp",
+      "model": "AFF A90 Controller",
+      "part_number": null,
+      "family": "AFF",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "label": "wrench",
+            "description": "Onboard management port"
+          },
+          {
+            "name": "bmc",
+            "type": "virtual",
+            "mgmt_only": true,
+            "description": "Service processor, NC-SI sideband sharing the e0M port"
+          },
+          {
+            "name": "e1a",
+            "type": "100gbase-x-qsfp28",
+            "description": "Slot 1 ConnectX-6 Dx"
+          },
+          {
+            "name": "e1b",
+            "type": "100gbase-x-qsfp28",
+            "description": "Slot 1 ConnectX-6 Dx"
+          },
+          {
+            "name": "e7a",
+            "type": "100gbase-x-qsfp28",
+            "description": "Slot 7 ConnectX-6 Dx"
+          },
+          {
+            "name": "e7b",
+            "type": "100gbase-x-qsfp28",
+            "description": "Slot 7 ConnectX-6 Dx"
+          },
+          {
+            "name": "e6a",
+            "type": "400gbase-x-qsfp112",
+            "description": "Slot 6 ConnectX-7"
+          },
+          {
+            "name": "e6b",
+            "type": "400gbase-x-qsfp112",
+            "description": "Slot 6 ConnectX-7"
+          },
+          {
+            "name": "e11a",
+            "type": "400gbase-x-qsfp112",
+            "description": "Slot 11 ConnectX-7"
+          },
+          {
+            "name": "e11b",
+            "type": "400gbase-x-qsfp112",
+            "description": "Slot 11 ConnectX-7"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "label": "PSU Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "label": "PSU Slot 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A90-Controller.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-A90-Controller.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "728a95cb9c5ab29b73d800e8f015635fe4469c5a890313f0a3f5ab957f0c9de6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-a900",
+      "manufacturer": "NetApp",
+      "model": "AFF A900",
+      "part_number": null,
+      "family": "AFF A-Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 8.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 355.6,
+        "width_mm": 450.0,
+        "depth_mm": 732.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 100.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp AFF A900 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/a900/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "8U HA controller chassis; depth 732 mm (935 mm with cable management bracket), 100.0 kg."
+    },
+    {
+      "slug": "netapp-aff-c30-001",
+      "manufacturer": "NetApp",
+      "model": "AFF-C30 Controller",
+      "part_number": "AFF-C30-001",
+      "family": "AFF-C30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "IOIOI",
+            "type": "rj-45"
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "IOIOI",
+            "type": "usb-c",
+            "positions": 1
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "IOExpansion 1",
+            "position": "1",
+            "description": "IOModuleHotSwappable 1"
+          },
+          {
+            "name": "IOExpansion 2",
+            "position": "2",
+            "description": "IOModuleHotSwappable 2"
+          },
+          {
+            "name": "IOExpansion 3",
+            "position": "3",
+            "description": "IOModuleHotSwappable 3"
+          },
+          {
+            "name": "IOExpansion 4",
+            "position": "4",
+            "description": "IOModuleHotSwappable 4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "rear_ports": 1,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C30-Controller.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C30-Controller.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "541632fa678b626cf93fd9eb47a2605518b026e601532ad945bd28c87c6050a0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-c30-chassis",
+      "manufacturer": "NetApp",
+      "model": "AFF C30 Chassis",
+      "part_number": "AFF-C30A-100-C",
+      "family": "AFF",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 25.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Controller A",
+            "label": "A"
+          },
+          {
+            "name": "Controller B",
+            "label": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C30-Chassis.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C30-Chassis.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8c90a1f2f89e5c8bcce65c2d15f0166766403055941715f7136981bbd592f712",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-c60-001",
+      "manufacturer": "NetApp",
+      "model": "AFF-C60 Controller",
+      "part_number": "AFF-C60-001",
+      "family": "AFF-C60",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "IOIOI",
+            "type": "rj-45"
+          }
+        ],
+        "rear_ports": [
+          {
+            "name": "IOIOI",
+            "type": "usb-c",
+            "positions": 1
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "Karte 1",
+            "position": "1",
+            "description": "Karte 1"
+          },
+          {
+            "name": "Karte 2",
+            "position": "2",
+            "description": "Karte 2"
+          },
+          {
+            "name": "Karte 3",
+            "position": "3",
+            "description": "Karte 3"
+          },
+          {
+            "name": "Karte 4",
+            "position": "4",
+            "description": "Karte 4"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "rear_ports": 1,
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C60-Controller.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C60-Controller.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "12805f2b02ec0bf50192481a5a1178c4fcafe987c369fcb8b607917b50e74ef5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-aff-c60-chassis",
+      "manufacturer": "NetApp",
+      "model": "AFF-C60 Chassis",
+      "part_number": "AFF-C60A-100-C",
+      "family": "AFF-C60",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 27.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A",
+            "description": "A"
+          },
+          {
+            "name": "B",
+            "description": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C60-Chassis.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/AFF-C60-Chassis.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4963f6d9159cde457099b9ed28226accbf7a2f8225a395fde47a4f31dddd8703",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-de460c",
+      "manufacturer": "NetApp",
+      "model": "DE460C",
+      "part_number": "DE460C",
+      "family": "DE46",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 112.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "IOM A",
+            "position": "IOM A"
+          },
+          {
+            "name": "IOM B",
+            "position": "IOM B"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DE460C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DE460C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0b5200876ee611f42f6e34020cc5255d3afb1754a558c518708cbb471084e9b4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-ds212c",
+      "manufacturer": "NetApp",
+      "model": "DS212C",
+      "part_number": "DS212C",
+      "family": "DS21",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 22.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU0",
+            "position": "PSU0"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Ctrl1"
+          },
+          {
+            "name": "Ctrl0"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS212C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS212C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f13020294b65ab9195612db11e0f8ef1774ffe12f95167b3c0d92e027388b50b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-ds224c",
+      "manufacturer": "NetApp",
+      "model": "DS224C",
+      "part_number": "DS224C",
+      "family": "DS Disk Shelf",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 24.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU0",
+            "position": "PSU0"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Ctrl1"
+          },
+          {
+            "name": "Ctrl0"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS224C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS224C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e43142e5b16c8dec4db5e84ea101f0ad6d9eb4b6182c7a69fec7d3f66f9c6360",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "NetApp Disk Shelves Specifications",
+          "source_url": "https://www.netapp.com/data-storage/disk-shelves-storage-media/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ],
+      "notes": "Official NetApp datasheet PDF blocked by WAF (HTTP 403); preserving upstream DTL 24.4 kg weight and marking dimensions UNVERIFIED until direct datasheet verification."
+    },
+    {
+      "slug": "netapp-ds4246",
+      "manufacturer": "NetApp",
+      "model": "DS4246",
+      "part_number": null,
+      "family": "DS42",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 50.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "IOM A",
+            "position": "IOM A"
+          },
+          {
+            "name": "IOM B",
+            "position": "IOM B"
+          },
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS4246.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/DS4246.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4a12a8a8414d6a59da41de42a6d70128dfa938213531fbceab970817d575f7ea",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-e2800-ctrl",
+      "manufacturer": "NetApp",
+      "model": "E2800-Ctrl",
+      "part_number": null,
+      "family": "E28",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "P1",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Management port 1"
+          },
+          {
+            "name": "P2",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Management port 2, reserved for technical support"
+          },
+          {
+            "name": "EXP1",
+            "type": "other",
+            "description": "Drive expansion port 1, 12Gb/s SAS"
+          },
+          {
+            "name": "EXP2",
+            "type": "other",
+            "description": "Drive expansion port 2, 12Gb/s SAS"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Serial",
+            "type": "rj-45",
+            "description": "RJ-45 serial port, reserved for technical support"
+          },
+          {
+            "name": "Micro USB serial",
+            "type": "usb-micro-b",
+            "description": "Micro USB serial port, reserved for technical support"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "HIC",
+            "position": "HIC",
+            "description": "Host interface card (optional)"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "console_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2800-Ctrl.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2800-Ctrl.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "245622f182f8dec871cae0fb7fc8ca28e900235adbd7ba7941b1352af8c06e4d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-e2812",
+      "manufacturer": "NetApp",
+      "model": "E2812",
+      "part_number": null,
+      "family": "E28",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 29.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "Controller A",
+            "label": "A"
+          },
+          {
+            "name": "Controller B",
+            "label": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2812.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2812.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "33cf566f37734bd6653ba24354f63684368885f4c6564014a1ba3a222fb347af",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-e2824",
+      "manufacturer": "NetApp",
+      "model": "E2824",
+      "part_number": "E2824",
+      "family": "E28",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 27.44,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "16gfc-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "16gfc-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "16gfc-sfpp"
+          },
+          {
+            "name": "e0d",
+            "type": "16gfc-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2824.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/E2824.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5ba9fa8b8554424f2790b151edb4a4eedf8ec3d719b139e5ec309084d55b933c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2650",
+      "manufacturer": "NetApp",
+      "model": "FAS2650",
+      "part_number": null,
+      "family": "FAS26",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 26.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "51832be4cb75d961180c2ca9da962fbbe7cdde5e2faf550cdda85e8700ce53ba",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2650-ctrl",
+      "manufacturer": "NetApp",
+      "model": "FAS2650-Ctrl",
+      "part_number": null,
+      "family": "FAS26",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "10gbase-x-sfpp",
+            "description": "UTA2"
+          },
+          {
+            "name": "e0d",
+            "type": "10gbase-x-sfpp",
+            "description": "UTA2"
+          },
+          {
+            "name": "e0e",
+            "type": "10gbase-x-sfpp",
+            "description": "UTA2"
+          },
+          {
+            "name": "e0f",
+            "type": "10gbase-x-sfpp",
+            "description": "UTA2"
+          },
+          {
+            "name": "e0M",
+            "type": "other",
+            "mgmt_only": true,
+            "description": "Wrench port"
+          },
+          {
+            "name": "0a",
+            "type": "other",
+            "description": "SAS, mini-SAS HD"
+          },
+          {
+            "name": "0b",
+            "type": "other",
+            "description": "SAS, mini-SAS HD"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "usb-micro-b"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2650-Ctrl.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2650-Ctrl.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "acf4c6c92e5a18c1e5805396675d6eff23d06914e7563da46e532e81c3cb4cdf",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2700-controller-10gbase-t",
+      "manufacturer": "NetApp",
+      "model": "FAS2700 Controller 10GBASE-T",
+      "part_number": "X3219A",
+      "family": "FAS27",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0d",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0e",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0f",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "e0m",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "iec-60320-c14"
+          },
+          {
+            "name": "PSU2",
+            "type": "iec-60320-c14"
+          },
+          {
+            "name": "PSU3",
+            "type": "iec-60320-c14"
+          },
+          {
+            "name": "PSU4",
+            "type": "iec-60320-c14"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 1,
+        "power_ports": 4
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3219A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3219A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "32d8428f78571c4271446f55f23a59c8b33377b85dc83f916501f99131d052d2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2700-controller-cna",
+      "manufacturer": "NetApp",
+      "model": "FAS2700 Controller CNA",
+      "part_number": "X3218A",
+      "family": "FAS27",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "e0a",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0d",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0e",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0f",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "0a",
+            "type": "other",
+            "description": "MiniSAS HD"
+          },
+          {
+            "name": "0b",
+            "type": "other",
+            "description": "MiniSAS HD"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          },
+          {
+            "name": "con1",
+            "type": "usb-micro-a"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3218A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3218A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4cb9678e85c49adeabc3a387cd8a97af2ab5cb2cbdc510b6fd1b04f8da06e503",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2720",
+      "manufacturer": "NetApp",
+      "model": "FAS2720",
+      "part_number": "FAS2720",
+      "family": "FAS27",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 27.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2720.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2720.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ea9972a28a5dcaf5207f9ba4f01f18b1a26345a40153f8fc2829754a74fdd664",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2750",
+      "manufacturer": "NetApp",
+      "model": "FAS2750",
+      "part_number": "FAS2750",
+      "family": "FAS2700",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 88.9,
+        "width_mm": 447.0,
+        "depth_mm": 483.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 27.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2750.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2750.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1e86eae0ea57f796259573e6a2b29609ade6a05cdde39f9585556c978143a09a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "NetApp FAS2700 Hardware Overview",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas2700/overview.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ],
+      "notes": "2U 24-bay chassis; depth 483 mm (612 mm with cable management bracket), 27.6 kg; corrected category to storage."
+    },
+    {
+      "slug": "netapp-fas2750-ctrl",
+      "manufacturer": "NetApp",
+      "model": "FAS2750-Ctrl",
+      "part_number": null,
+      "family": "FAS27",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0d",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0e",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0f",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "0a",
+            "type": "other",
+            "label": "sas0"
+          },
+          {
+            "name": "0b",
+            "type": "other",
+            "label": "sas1"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "S0",
+            "label": "CONSOLE0",
+            "type": "rj-45"
+          },
+          {
+            "name": "S1",
+            "label": "CONSOLE1",
+            "type": "usb-micro-b"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2750-Ctrl.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2750-Ctrl.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "419d62d63c2ed5257941e4cbd4fa2d5c01f8fae169254d1013f6709a93ed201f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2820",
+      "manufacturer": "NetApp",
+      "model": "FAS2820",
+      "part_number": null,
+      "family": "FAS28",
+      "generation": null,
+      "category": "blade_chassis",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 25.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ],
+        "device_bays": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "module_bays": 2,
+        "device_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2820.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2820.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "626cbbdb13a6113d583add27d9b47f871b378d0a9747a9fcc23351b28f8f305b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas2820-ctrl",
+      "manufacturer": "NetApp",
+      "model": "FAS2820-Ctrl",
+      "part_number": null,
+      "family": "FAS28",
+      "generation": null,
+      "category": "storage",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e0b",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e0M",
+            "type": "1000base-t",
+            "mgmt_only": true,
+            "description": "Wrench port, shared with the BMC"
+          },
+          {
+            "name": "0a",
+            "type": "other",
+            "description": "12Gb SAS, mini-SAS HD"
+          },
+          {
+            "name": "0b1",
+            "type": "other",
+            "description": "12Gb SAS, mini-SAS HD"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "Slot 1",
+            "position": "1",
+            "description": "Mezzanine slot"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2820-Ctrl.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS2820-Ctrl.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "36c26fe83b5d95fc4624a8f63faf72ccb9a6becb4e8ed0db33d0ca45d3ff00e0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas8200",
+      "manufacturer": "NetApp",
+      "model": "FAS8200",
+      "part_number": "FAS8200A",
+      "family": "FAS82",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 3.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "iec-60320-c14"
+          },
+          {
+            "name": "PSU2",
+            "type": "iec-60320-c14"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS8200.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/FAS8200.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9c6f8b67edf6fd11c5e44c2500c1736d318c854d3d018e83ff91db405799bc85",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas8200-controller",
+      "manufacturer": "NetApp",
+      "model": "FAS8200 Controller",
+      "part_number": "X3172A",
+      "family": "FAS82",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e0a",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0b",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0c",
+            "type": "1000base-t"
+          },
+          {
+            "name": "e0d",
+            "type": "1000base-t"
+          },
+          {
+            "name": "e0e",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0f",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0g",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0h",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "e0m",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3172A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/X3172A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e26843469af7336082645d1f8c6072912416c8ef7246349ca248c4589e50d59a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-fas8300",
+      "manufacturer": "NetApp",
+      "model": "FAS8300",
+      "part_number": null,
+      "family": "FAS8000",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 177.8,
+        "width_mm": 447.0,
+        "depth_mm": 828.0,
+        "status": "verified",
+        "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 49.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NetApp FAS8300 Key Specifications",
+          "source_url": "https://docs.netapp.com/us-en/ontap-systems/fas8300/fas8300-key-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U HA controller chassis; depth 828 mm (881 mm with cable management bracket), 49.2 kg."
+    },
+    {
+      "slug": "netapp-ns224-t-0-24-cf-c",
+      "manufacturer": "NetApp",
+      "model": "NS224-T-0-24-CF-C",
+      "part_number": "NS224-T-0-24-CF-C",
+      "family": "NS22",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 23.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "a-e0a",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "a-e0b",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "b-e0a",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "b-e0b",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/NS224-T-0-24-CF-C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/NS224-T-0-24-CF-C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7c1bc94ce83c05fe887077b9d0bba540f8051fe095dc5da9cf715ea922f4d304",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-sg5812",
+      "manufacturer": "NetApp",
+      "model": "StorageGRID SG5812",
+      "part_number": null,
+      "family": "StorageGRID",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 29.45,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "e1a",
+            "label": "Port 1 (10/25GbE Client)",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e1b",
+            "label": "Port 2 (10/25GbE Grid)",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e1c",
+            "label": "Port 3 (10/25GbE Client)",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e1d",
+            "label": "Port 4 (10/25GbE Grid)",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "mgmt-1",
+            "label": "Management 1 (1GbE)",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "mgmt-2",
+            "label": "Management 2 (1GbE)",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/storagegrid-sg5812.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/NetApp/storagegrid-sg5812.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a27927d388e4f35a592330ab66847ef27acf082ddf935e2ccfccddd3907275d5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "netapp-sg5812-power-supply",
+      "manufacturer": "NetApp",
+      "model": "SG5812 Power Supply",
+      "part_number": "SG5812-PSU",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "AC In",
+            "type": "iec-60320-c14",
+            "maximum_draw": 600
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/SG5812-PSU.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/SG5812-PSU.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "52199a34130dee174b5cceaff5f52a5d68fae1a56ecc08cc74c7aff26a3a82cf",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x-5731a-00",
+      "manufacturer": "NetApp",
+      "model": "X-5731A-00",
+      "part_number": "114-00176",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 2325
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X-5731A-00.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X-5731A-00.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d617ae3e25ec3854448361fea5027887b3cd8974538276edbb5e5df35ae2d417",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x5720a",
+      "manufacturer": "NetApp",
+      "model": "X5720A",
+      "part_number": "111-02850",
+      "module_class": "storage_controller",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}: 1",
+            "type": "other",
+            "description": "MiniSAS HD"
+          },
+          {
+            "name": "{module}: 2",
+            "type": "other",
+            "description": "MiniSAS HD"
+          },
+          {
+            "name": "{module}: 3",
+            "type": "other",
+            "description": "MiniSAS HD"
+          },
+          {
+            "name": "{module}: 4",
+            "type": "other",
+            "description": "MiniSAS HD"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X5720A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X5720A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b057ff799466cab941dbe27f9933fa10b34a9ef1490c464875131ca18c1bcd7d",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x5726a",
+      "manufacturer": "NetApp",
+      "model": "X5726A",
+      "part_number": "114-00148",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 913
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X5726A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X5726A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3b2de009252d27c9ae2cc2876490667f627d8274b729df91e407e574af2fc163",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x60130a-c",
+      "manufacturer": "NetApp",
+      "model": "X60130A-C",
+      "part_number": "X60130A-C",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "e{module}a",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "e{module}b",
+            "type": "100gbase-x-qsfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60130A-C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60130A-C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e50adf1e6877c965edc2ac790dbd3422d0d0cf2d4086f445459ae485ab48d544",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x60131a-c",
+      "manufacturer": "NetApp",
+      "model": "X60131A-C",
+      "part_number": "X60131A-C",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "e{module}a",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e{module}b",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60131A-C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60131A-C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "219cce94ed4929bfe46c2c8f3e24c73809505d9074dd9792809e280e72315f08",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x60132a-c",
+      "manufacturer": "NetApp",
+      "model": "X60132A-C",
+      "part_number": "X60132A-C",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "e{module}a",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e{module}b",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e{module}c",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "e{module}d",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60132A-C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X60132A-C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "43202f9f4d7dba001e3de912621cc47f85a64a1c7c12009e8f18149b7b56aa64",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "netapp-x97602a-c",
+      "manufacturer": "NetApp",
+      "model": "X97602A-C",
+      "part_number": "X97602A-C",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU-{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1600
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X97602A-C.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/NetApp/X97602A-C.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "df0364ed1a1570afbd304e8c5856762531eff8eca2bb78ce4bcd6b2b15637936",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

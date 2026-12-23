@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 320" width="204" height="320">
+  <title>APC AR100HD (13U) (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="204" height="320" rx="4" fill="#181b20" stroke="#475569" stroke-width="2"/>
+  <text x="102.0" y="18" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10">APC AR100HD (13U)</text>
+  <rect x="16" y="26" width="12" height="264.0" fill="#334155"/>
+  <rect x="176" y="26" width="12" height="264.0" fill="#334155"/>
+  <rect x="28" y="26" width="148" height="264.0" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <line x1="28" y1="269.7" x2="176" y2="269.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="249.4" x2="176" y2="249.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="229.1" x2="176" y2="229.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="208.8" x2="176" y2="208.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="188.5" x2="176" y2="188.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="168.2" x2="176" y2="168.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="147.8" x2="176" y2="147.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="127.5" x2="176" y2="127.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="107.2" x2="176" y2="107.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="86.9" x2="176" y2="86.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="66.6" x2="176" y2="66.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="46.3" x2="176" y2="46.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="26.0" x2="176" y2="26.0" stroke="#1e293b" stroke-width="0.8"/>
+</svg>

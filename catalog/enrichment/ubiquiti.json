@@ -1,0 +1,176 @@
+{
+  "sources_checked": [
+    {
+      "name": "Ubiquiti TechSpecs UDM-Pro",
+      "url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro?subcategory=all-cloud-gateways",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Ubiquiti TechSpecs UDM-Pro-Max",
+      "url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro-max?subcategory=all-cloud-gateways",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Ubiquiti TechSpecs USW-Pro-Aggregation",
+      "url": "https://techspecs.ui.com/unifi/switching/usw-pro-aggregation?subcategory=all-switching",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Ubiquiti TechSpecs USW-Pro-Max-48-PoE",
+      "url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-48-poe?subcategory=switching-professional-max-xg",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Ubiquiti TechSpecs USW-Enterprise-48-PoE",
+      "url": "https://techspecs.ui.com/unifi/switching/usw-enterprise-48-poe?subcategory=all-switching",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "ubiquiti-unifi-dream-machine-pro",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 442.4,
+        "depth_mm": 285.6,
+        "status": "verified",
+        "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro?subcategory=all-cloud-gateways",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 3.9,
+        "status": "verified"
+      },
+      "notes": "1U (442.4 x 43.7 x 285.6 mm); 3.90 kg without brackets (3.99 kg with brackets).",
+      "provenance": [
+        {
+          "source_name": "Ubiquiti TechSpecs UDM-Pro",
+          "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro?subcategory=all-cloud-gateways",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ubiquiti-unifi-dream-machine-pro-max",
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 442.4,
+        "depth_mm": 285.6,
+        "status": "verified",
+        "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro-max?subcategory=all-cloud-gateways",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "notes": "1U (442.4 x 43.7 x 285.6 mm); weight UNVERIFIED from retrieved summary.",
+      "provenance": [
+        {
+          "source_name": "Ubiquiti TechSpecs UDM-Pro-Max",
+          "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro-max?subcategory=all-cloud-gateways",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ubiquiti-unifi-switch-pro-aggregation",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 442.0,
+        "depth_mm": 325.0,
+        "status": "verified",
+        "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-aggregation?subcategory=all-switching",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 4.6,
+        "status": "verified"
+      },
+      "notes": "1U (442 x 325 x 44 mm); 4.6 kg without brackets (4.7 kg with brackets).",
+      "provenance": [
+        {
+          "source_name": "Ubiquiti TechSpecs USW-Pro-Aggregation",
+          "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-aggregation?subcategory=all-switching",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ubiquiti-unifi-switch-pro-max-48-poe",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 442.4,
+        "depth_mm": 400.0,
+        "status": "verified",
+        "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-48-poe?subcategory=switching-professional-max-xg",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "notes": "1U (442.4 x 400 x 44 mm); weight UNVERIFIED from retrieved summary.",
+      "provenance": [
+        {
+          "source_name": "Ubiquiti TechSpecs USW-Pro-Max-48-PoE",
+          "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-48-poe?subcategory=switching-professional-max-xg",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ubiquiti-unifi-switch-enterprise-48-poe",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 442.0,
+        "depth_mm": 400.0,
+        "status": "verified",
+        "source_url": "https://techspecs.ui.com/unifi/switching/usw-enterprise-48-poe?subcategory=all-switching",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 6.2,
+        "status": "verified"
+      },
+      "notes": "1U (442 x 400 x 44 mm); 6.2 kg without brackets (6.3 kg with brackets).",
+      "provenance": [
+        {
+          "source_name": "Ubiquiti TechSpecs USW-Enterprise-48-PoE",
+          "source_url": "https://techspecs.ui.com/unifi/switching/usw-enterprise-48-poe?subcategory=all-switching",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    }
+  ]
+}

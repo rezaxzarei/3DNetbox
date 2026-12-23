@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 884" width="964" height="884">
+  <title>HPE Synergy 12000 Frame (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="964" height="884" rx="4" fill="#242a33" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="964" height="6" fill="#0ea5e9"/>
+  <rect x="2" y="6" width="30" height="874" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="932" y="6" width="30" height="874" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="17.0" cy="221.0" r="3.2" fill="#0f172a"/>
+  <circle cx="947.0" cy="221.0" r="3.2" fill="#0f172a"/>
+  <circle cx="17.0" cy="663.0" r="3.2" fill="#0f172a"/>
+  <circle cx="947.0" cy="663.0" r="3.2" fill="#0f172a"/>
+  <text x="44" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">HPE Synergy 12000 Frame</text>
+  <text x="920" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">10U | REAR | T3</text>
+  <rect x="44.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="114.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 1</text>
+  <rect x="191.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="261.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 2</text>
+  <rect x="338.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="408.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 3</text>
+  <rect x="485.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="555.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 4</text>
+  <rect x="632.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="702.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 5</text>
+  <rect x="779.0" y="34.0" width="141.0" height="838.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="849.5" y="457.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Power Supply 6</text>
+</svg>

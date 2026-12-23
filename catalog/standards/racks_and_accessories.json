@@ -1,0 +1,1196 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "racks_and_accessories",
+  "retrieved_at": "2026-12-22",
+  "sources_checked": [
+    {
+      "name": "IEC 60297-3-100 Mechanical structures for electronic equipment (19-inch series)",
+      "url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "notes": "Canonical 19-inch (482.6 mm) subrack, rack unit (1U = 44.45 mm), 465.1 mm horizontal pitch, and >=450.85 mm clear opening specification."
+    },
+    {
+      "name": "ANSI / EIA/ECA-310-E Cabinets, Racks, Panels, and Associated Equipment",
+      "url": "https://webstore.ansi.org/",
+      "retrieved_at": "2026-12-22",
+      "notes": "North American 19-inch and 23-inch rack mounting rail geometry and repeating 3-hole 1U pattern (15.875 / 15.875 / 12.7 mm)."
+    },
+    {
+      "name": "ETSI EN 300 119-3 Environmental Engineering; Equipment Practice (Cabinets & Racks)",
+      "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+      "retrieved_at": "2026-12-22",
+      "notes": "European telecommunications 600 mm W x 300/600 mm D rack footprint, 535 mm subrack mounting pitch, and 25 mm System Unit (SU)."
+    },
+    {
+      "name": "Open Compute Project (OCP) Open Rack Base Specification v3 (ORv3)",
+      "url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "notes": "ORv3 600 mm outer width, 21-inch (538 mm nominal) IT equipment envelope, 1OU = 48 mm vertical pitch, 48V/50V DC rear busbar."
+    },
+    {
+      "name": "Open Compute Project (OCP) Open Rack v2 Power & Rack Architecture",
+      "url": "https://www.opencompute.org/wp-content/uploads/2026/07/4bad3f22db494225ad6b09f9b7f7e206cfd475a2.pdf",
+      "retrieved_at": "2026-12-22",
+      "notes": "ORv2 600 mm outer width, 21-inch internal equipment bay, 1OU = 48 mm, 12V DC dual-zone busbar."
+    },
+    {
+      "name": "IEC 60529 Degrees of protection provided by enclosures (IP Code)",
+      "url": "https://webstore.iec.ch/en/publication/2447",
+      "retrieved_at": "2026-12-22",
+      "notes": "IP55 dust protection and water-jet ingress protection for outdoor telecom cabinets."
+    },
+    {
+      "name": "NEMA 250 Enclosures for Electrical Equipment (1000 Volts Maximum)",
+      "url": "https://www.nema.org/docs/default-source/standards-document-library/nema-250-2018-contents-and-scope.pdf?sfvrsn=96e44a99_1",
+      "retrieved_at": "2026-12-22",
+      "notes": "NEMA Type 3R, 4, 4X, and 12 outdoor/industrial enclosure protection classes."
+    },
+    {
+      "name": "ANSI/TIA-942 Telecommunications Infrastructure Standard for Data Centers",
+      "url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "notes": "Datacenter rack clearances, cabinet widths (600/750/800 mm), depths (1000/1070/1200 mm), and airflow management practices."
+    }
+  ],
+  "entries": [
+    {
+      "id": "rack-2post-open-frame-19in",
+      "category": "rack",
+      "subcategory": "2-post-frame",
+      "name": "2-Post Open Frame Rack (19-inch EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=2-post-frame,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          24,
+          42,
+          45,
+          52
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "clear_opening_min_mm": 450.85,
+        "typical_outer_width_mm": 516.0,
+        "channel_depth_options_mm": [
+          76.2,
+          152.4
+        ],
+        "typical_base_depth_mm": 381.0,
+        "typical_height_45u_mm": 2134.0,
+        "material": "extruded_aluminum_or_steel",
+        "mounting_hole_types": [
+          "threaded_12_24",
+          "threaded_10_32",
+          "threaded_m6"
+        ]
+      },
+      "visual": {
+        "frame_finish": "black_powder_coat_or_mill_aluminum",
+        "enclosed": false,
+        "doors": false,
+        "side_panels": false
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm",
+            "clear_opening_min_mm"
+          ]
+        },
+        {
+          "source_name": "Panduit R2P 2-Post Rack Specification",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/website/about-us/awards/documents/110151836.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "typical_outer_width_mm",
+            "channel_depth_options_mm",
+            "typical_height_45u_mm"
+          ]
+        }
+      ],
+      "notes": "Standard telecom relay / MDF / IDF 2-post open frame rack for switches, patch panels, and shallow equipment."
+    },
+    {
+      "id": "rack-2post-open-frame-23in",
+      "category": "rack",
+      "subcategory": "2-post-frame",
+      "name": "2-Post Open Frame Telecom Rack (23-inch EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=2-post-frame,width=23",
+      "standard_ref": "EIA/ECA-310-E (23-inch Telecom Series)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 23,
+        "u_height_options": [
+          42,
+          45,
+          52
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 584.2,
+        "horizontal_hole_pitch_mm": 566.7,
+        "clear_opening_min_mm": 552.45,
+        "channel_depth_options_mm": [
+          76.2,
+          152.4
+        ],
+        "typical_height_45u_mm": 2134.0,
+        "material": "extruded_aluminum_or_steel",
+        "mounting_hole_types": [
+          "threaded_12_24",
+          "threaded_m6"
+        ]
+      },
+      "visual": {
+        "frame_finish": "black_or_telecom_gray",
+        "enclosed": false,
+        "doors": false,
+        "side_panels": false
+      },
+      "source_url": "https://webstore.ansi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI / EIA/ECA-310-E (23-inch Rack Series)",
+          "source_url": "https://webstore.ansi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm",
+            "clear_opening_min_mm",
+            "unit_pitch_mm"
+          ]
+        }
+      ],
+      "notes": "Carrier central-office 23-inch relay rack with 566.7 mm horizontal hole pitch and 552.45 mm clear opening."
+    },
+    {
+      "id": "rack-4post-open-frame-19in",
+      "category": "rack",
+      "subcategory": "4-post-frame",
+      "name": "4-Post Open Frame Rack (19-inch EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-frame,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          42,
+          45,
+          48,
+          52
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "clear_opening_min_mm": 450.85,
+        "typical_outer_width_mm": 591.0,
+        "adjustable_depth_options_mm": [
+          584.0,
+          762.0,
+          914.0,
+          1054.0
+        ],
+        "typical_height_45u_mm": 2134.0,
+        "material": "steel",
+        "mounting_hole_types": [
+          "square_cage_nut",
+          "threaded_12_24",
+          "threaded_m6"
+        ]
+      },
+      "visual": {
+        "frame_finish": "black_powder_coat",
+        "enclosed": false,
+        "doors": false,
+        "side_panels": false
+      },
+      "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm",
+            "clear_opening_min_mm"
+          ]
+        },
+        {
+          "source_name": "Panduit R4P 4-Post Rack Specification",
+          "source_url": "https://www.panduit.com/content/dam/panduit/en/products/media/5/05/505/4505/110024505.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "typical_outer_width_mm",
+            "adjustable_depth_options_mm",
+            "typical_height_45u_mm"
+          ]
+        }
+      ],
+      "notes": "Open 4-post steel frame supporting deep servers and switches with unobstructed ambient airflow."
+    },
+    {
+      "id": "rack-4post-enclosed-server-600w",
+      "category": "rack",
+      "subcategory": "4-post-cabinet",
+      "name": "4-Post Enclosed Server Cabinet (600 mm Wide, 19-inch)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100 / ANSI/TIA-942",
+      "fidelity_tier": "T3",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          42,
+          45,
+          48
+        ],
+        "unit_pitch_mm": 44.45,
+        "outer_width_mm": 600.0,
+        "outer_depth_options_mm": [
+          1000.0,
+          1070.0,
+          1200.0
+        ],
+        "typical_height_42u_mm": 1991.0,
+        "typical_height_48u_mm": 2258.0,
+        "mounting_depth_min_mm": 190.5,
+        "mounting_depth_max_options_mm": [
+          914.9,
+          1048.0
+        ],
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "mounting_hole_types": [
+          "square_cage_nut"
+        ],
+        "front_door": "perforated_single",
+        "rear_door": "perforated_split",
+        "zero_u_pdu_channels": 2
+      },
+      "visual": {
+        "frame_finish": "black_or_white_powder_coat",
+        "enclosed": true,
+        "doors": true,
+        "side_panels": true,
+        "casters_and_leveling_feet": true
+      },
+      "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / ANSI/TIA-942",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "APC NetShelter SX 600 mm Reference Specifications (AR3100 / AR3300 / AR3107)",
+          "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "outer_depth_options_mm",
+            "typical_height_42u_mm",
+            "mounting_depth_min_mm",
+            "mounting_depth_max_options_mm"
+          ]
+        }
+      ],
+      "notes": "Standard 600 mm wide datacenter server enclosure aligning to 600x600 mm raised-floor tile grid."
+    },
+    {
+      "id": "rack-4post-enclosed-server-750w-800w",
+      "category": "rack",
+      "subcategory": "4-post-cabinet",
+      "name": "4-Post Wide Enclosed Server Cabinet (750 / 800 mm Wide, 19-inch)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100 / ANSI/TIA-942",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          42,
+          45,
+          48
+        ],
+        "unit_pitch_mm": 44.45,
+        "outer_width_options_mm": [
+          750.0,
+          800.0
+        ],
+        "outer_depth_options_mm": [
+          1000.0,
+          1070.0,
+          1200.0
+        ],
+        "typical_height_42u_mm": 1991.0,
+        "mounting_depth_min_mm": 261.9,
+        "mounting_depth_max_options_mm": [
+          914.9,
+          1048.0
+        ],
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "mounting_hole_types": [
+          "square_cage_nut"
+        ],
+        "front_door": "perforated_single",
+        "rear_door": "perforated_split",
+        "side_cable_management_space_per_side_mm": [
+          133.7,
+          158.7
+        ]
+      },
+      "visual": {
+        "frame_finish": "black_or_white_powder_coat",
+        "enclosed": true,
+        "doors": true,
+        "side_panels": true,
+        "vertical_cable_channels": true
+      },
+      "source_url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "APC NetShelter SX 750 mm Reference Specifications (AR3150 / AR3350)",
+          "source_url": "https://www.se.com/us/en/product/AR3350/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-750w-x-1200d-mm-taa/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_options_mm",
+            "outer_depth_options_mm",
+            "typical_height_42u_mm",
+            "mounting_depth_min_mm",
+            "mounting_depth_max_options_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-942 Datacenter Cabinet Widths",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_options_mm"
+          ]
+        }
+      ],
+      "notes": "Extra-wide server enclosure offering generous side vertical cable channels and space for dual 0U PDUs or liquid manifolds."
+    },
+    {
+      "id": "rack-4post-network-cabinet",
+      "category": "rack",
+      "subcategory": "4-post-cabinet",
+      "name": "4-Post Enclosed Network Cabinet (800 mm Wide, High-Density Cabling)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100 / ANSI/TIA-942",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          42,
+          45,
+          48
+        ],
+        "unit_pitch_mm": 44.45,
+        "outer_width_mm": 800.0,
+        "outer_depth_options_mm": [
+          1000.0,
+          1070.0,
+          1200.0
+        ],
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "recessed_front_rails": true,
+        "integrated_vertical_finger_ducts": true,
+        "side_to_side_airflow_baffle_compatible": true,
+        "high_capacity_top_brush_cable_entries": true
+      },
+      "visual": {
+        "frame_finish": "black_powder_coat",
+        "enclosed": true,
+        "doors": true,
+        "side_panels": true,
+        "front_vertical_cable_managers": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 & IEC 60297-3-100",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "outer_depth_options_mm",
+            "unit_pitch_mm",
+            "panel_width_mm"
+          ]
+        }
+      ],
+      "notes": "Network-optimized 800 mm enclosure with recessed rails, integrated front finger ducts, and side-to-side airflow baffles for core modular switches."
+    },
+    {
+      "id": "rack-wall-mount-cabinet",
+      "category": "rack",
+      "subcategory": "wall-cabinet",
+      "name": "Wall-Mount Enclosed Cabinet (19-inch EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=wall-cabinet,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          6,
+          9,
+          12,
+          15,
+          18
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "typical_outer_width_mm": 600.0,
+        "typical_outer_depth_options_mm": [
+          450.0,
+          600.0
+        ],
+        "swing_out_rear_section_optional": true,
+        "mounting_type": "wall_anchored"
+      },
+      "visual": {
+        "frame_finish": "black_or_gray_powder_coat",
+        "enclosed": true,
+        "front_door": "tempered_glass_or_perforated",
+        "top_fan_cutouts": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm"
+          ]
+        }
+      ],
+      "notes": "Enclosed wall-mounted cabinet for edge closets, access switches, and patch panels."
+    },
+    {
+      "id": "rack-wall-mount-frame",
+      "category": "rack",
+      "subcategory": "wall-frame",
+      "name": "Wall-Mount Open Frame / Swing-Out Bracket (19-inch EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=wall-frame,width=19",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T1",
+      "specs": {
+        "rack_width_inches": 19,
+        "u_height_options": [
+          2,
+          4,
+          6,
+          8,
+          12
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 482.6,
+        "horizontal_hole_pitch_mm": 465.1,
+        "hinged_swing_out": true,
+        "mounting_type": "wall_anchored"
+      },
+      "visual": {
+        "frame_finish": "black_powder_coat",
+        "enclosed": false,
+        "doors": false,
+        "side_panels": false
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm"
+          ]
+        }
+      ],
+      "notes": "Open hinged wall bracket for shallow patch panels and compact access switches in small telecommunications rooms."
+    },
+    {
+      "id": "rack-etsi-300mm-telecom",
+      "category": "rack",
+      "subcategory": "etsi-telecom-rack",
+      "name": "ETSI 300 mm Deep Telecom Rack (21-inch / 535 mm Mounting Pitch)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=21",
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 21,
+        "outer_width_mm": 600.0,
+        "outer_depth_mm": 300.0,
+        "standard_height_mm": 2200.0,
+        "system_unit_su_mm": 25.0,
+        "subrack_flange_width_w1_mm": 535.0,
+        "access_mode": "front_access_only",
+        "wall_or_back_to_back_placement": true
+      },
+      "visual": {
+        "frame_finish": "light_gray_ral7035",
+        "enclosed": true,
+        "front_door_optional": true
+      },
+      "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3 v2.2.2",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "ETSI free-download standard (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "outer_depth_mm",
+            "standard_height_mm",
+            "system_unit_su_mm",
+            "subrack_flange_width_w1_mm",
+            "access_mode"
+          ]
+        }
+      ],
+      "notes": "Shallow 300 mm deep ETSI telecom rack designed for front-access-only optical transport, ODF, and carrier access shelves."
+    },
+    {
+      "id": "rack-etsi-600mm-telecom",
+      "category": "rack",
+      "subcategory": "etsi-telecom-rack",
+      "name": "ETSI 600 mm Deep Telecom Rack (21-inch / 535 mm Mounting Pitch)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=21",
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 21,
+        "outer_width_mm": 600.0,
+        "outer_depth_mm": 600.0,
+        "standard_height_mm": 2200.0,
+        "system_unit_su_mm": 25.0,
+        "subrack_flange_width_w1_mm": 535.0,
+        "access_mode": "front_and_rear_or_front_only"
+      },
+      "visual": {
+        "frame_finish": "light_gray_ral7035",
+        "enclosed": true,
+        "front_door_optional": true
+      },
+      "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3 v2.2.2",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30011903/02.02.02_40/en_30011903v020202o.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "ETSI free-download standard (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "outer_depth_mm",
+            "standard_height_mm",
+            "system_unit_su_mm",
+            "subrack_flange_width_w1_mm"
+          ]
+        }
+      ],
+      "notes": "Standard 600 mm x 600 mm ETSI carrier rack housing deeper DWDM, core routers, and DC power shelves."
+    },
+    {
+      "id": "rack-23in-telecom-enclosed",
+      "category": "rack",
+      "subcategory": "telecom-cabinet",
+      "name": "23-inch Telecom Cabinet (EIA-310)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=23",
+      "standard_ref": "EIA/ECA-310-E (23-inch Telecom Series)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 23,
+        "u_height_options": [
+          42,
+          45
+        ],
+        "unit_pitch_mm": 44.45,
+        "panel_width_mm": 584.2,
+        "horizontal_hole_pitch_mm": 566.7,
+        "clear_opening_min_mm": 552.45,
+        "outer_width_typical_mm": 750.0,
+        "outer_depth_typical_mm": 800.0
+      },
+      "visual": {
+        "frame_finish": "telecom_gray_or_black",
+        "enclosed": true,
+        "doors": true
+      },
+      "source_url": "https://webstore.ansi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI / EIA/ECA-310-E (23-inch Series)",
+          "source_url": "https://webstore.ansi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "panel_width_mm",
+            "horizontal_hole_pitch_mm",
+            "clear_opening_min_mm",
+            "unit_pitch_mm"
+          ]
+        }
+      ],
+      "notes": "Enclosed 23-inch central-office telecom cabinet with 566.7 mm horizontal hole pitch."
+    },
+    {
+      "id": "rack-ocp-open-rack-v2",
+      "category": "rack",
+      "subcategory": "ocp-open-rack",
+      "name": "OCP Open Rack v2 (ORv2, 21-inch, 1OU = 48 mm)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-frame,width=21",
+      "standard_ref": "OCP Open Rack Specification v2.0 (ORv2)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 21,
+        "outer_width_mm": 600.0,
+        "internal_equipment_bay_width_mm": 533.4,
+        "open_u_pitch_mm": 48.0,
+        "busbar_voltage_vdc": 12.0,
+        "power_zones": 2,
+        "power_shelf_height_ou": 3,
+        "blind_mate_rear_busbar": true
+      },
+      "visual": {
+        "frame_finish": "bare_galvanized_or_black_steel",
+        "enclosed": false,
+        "vertical_rear_busbar": true
+      },
+      "source_url": "https://www.opencompute.org/wp-content/uploads/2026/07/4bad3f22db494225ad6b09f9b7f7e206cfd475a2.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP Open Rack v2 Specification",
+          "source_url": "https://www.opencompute.org/wp-content/uploads/2026/07/4bad3f22db494225ad6b09f9b7f7e206cfd475a2.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP Contributor License Agreement / open specification (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "internal_equipment_bay_width_mm",
+            "open_u_pitch_mm",
+            "busbar_voltage_vdc",
+            "power_shelf_height_ou"
+          ]
+        }
+      ],
+      "notes": "Hyperscale OCP Open Rack v2 frame with 48 mm OpenU pitch and 12V DC dual-zone rear busbars."
+    },
+    {
+      "id": "rack-ocp-open-rack-v3",
+      "category": "rack",
+      "subcategory": "ocp-open-rack",
+      "name": "OCP Open Rack v3 (ORv3, 21-inch / 538 mm, 1OU = 48 mm)",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-frame,width=21",
+      "standard_ref": "OCP Open Rack Base Specification v3 (ORv3)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 21,
+        "outer_width_mm": 600.0,
+        "outer_depth_nominal_mm": 1068.0,
+        "internal_it_bay_width_mm": 538.0,
+        "it_chassis_width_nominal_mm": 537.0,
+        "open_u_pitch_mm": 48.0,
+        "busbar_voltage_vdc": 48.0,
+        "busbar_voltage_nominal_range_vdc": [
+          48.0,
+          54.0
+        ],
+        "blind_mate_rear_busbar": true,
+        "liquid_cooling_manifold_ready": true
+      },
+      "visual": {
+        "frame_finish": "galvanized_or_black_steel",
+        "enclosed": false,
+        "vertical_rear_busbar": true,
+        "rear_liquid_manifold_brackets": true
+      },
+      "source_url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP Open Rack Base Specification v3 (ORv3)",
+          "source_url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP Contributor License Agreement / open specification (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outer_width_mm",
+            "outer_depth_nominal_mm",
+            "internal_it_bay_width_mm",
+            "open_u_pitch_mm",
+            "busbar_voltage_vdc"
+          ]
+        }
+      ],
+      "notes": "Modern hyperscale AI/cloud OCP ORv3 rack with 48 mm OpenU pitch, 538 mm 21-inch IT bay, 48V/50V DC rear busbar, and blind-mate liquid cooling manifold support."
+    },
+    {
+      "id": "rack-outdoor-ip55-nema-telecom",
+      "category": "rack",
+      "subcategory": "outdoor-telecom-cabinet",
+      "name": "Outdoor IP55 / NEMA 250 Telecom Cabinet",
+      "netbox_type_mapping": "dcim.RackType:form_factor=4-post-cabinet,width=19",
+      "standard_ref": "IEC 60529 (IP55) / NEMA 250 (Type 3R, 4, 4X) / EIA-310-E",
+      "fidelity_tier": "T2",
+      "specs": {
+        "ingress_protection": "IP55",
+        "nema_ratings": [
+          "3R",
+          "4",
+          "4X"
+        ],
+        "internal_rack_width_options_inches": [
+          19,
+          21,
+          23
+        ],
+        "u_height_options": [
+          12,
+          24,
+          32,
+          42
+        ],
+        "outer_dimensions_mm": "UNVERIFIED",
+        "construction": "double_wall_aluminum_or_304_316_stainless_steel",
+        "thermal_management": [
+          "air_to_air_heat_exchanger",
+          "dc_air_conditioner",
+          "filtered_fan_unit"
+        ],
+        "solar_shield_roof": true,
+        "plinth_mounted": true
+      },
+      "visual": {
+        "frame_finish": "light_gray_ral7035_anti_graffiti",
+        "enclosed": true,
+        "gasketed_solid_door": true,
+        "sun_shield_canopy": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/2447",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60529 IP Code Standard",
+          "source_url": "https://webstore.iec.ch/en/publication/2447",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual rating definitions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "ingress_protection"
+          ]
+        },
+        {
+          "source_name": "NEMA 250 Enclosures for Electrical Equipment",
+          "source_url": "https://www.nema.org/docs/default-source/standards-document-library/nema-250-2018-contents-and-scope.pdf?sfvrsn=96e44a99_1",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual rating definitions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "nema_ratings"
+          ]
+        }
+      ],
+      "notes": "Outside-plant (OSP) weather-sealed telecom enclosure; exact outer H/W/D varies by vendor and battery compartment configuration."
+    },
+    {
+      "id": "acc-mounting-rails-square-round-threaded",
+      "category": "rack_accessory",
+      "subcategory": "mounting_rails",
+      "name": "EIA-310 Vertical Rack Mounting Rails (Square / Round / Threaded)",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "unit_pitch_mm": 44.45,
+        "vertical_hole_pattern_mm": [
+          15.875,
+          15.875,
+          12.7
+        ],
+        "hole_variants": {
+          "square_cage_nut": {
+            "opening_mm": 9.5,
+            "fastener": "M6_or_10_32_cage_nut"
+          },
+          "unthreaded_round": {
+            "diameter_mm": 7.1,
+            "fastener": "clip_nut_or_through_bolt"
+          },
+          "threaded_round": {
+            "threads": [
+              "#10-32",
+              "#12-24",
+              "M6"
+            ]
+          }
+        },
+        "u_numbering_silkscreen": true
+      },
+      "visual": {
+        "finish": "zinc_plated_or_black_powder_coat",
+        "silkscreen_u_labels": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual hole pattern geometry only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "unit_pitch_mm",
+            "vertical_hole_pattern_mm"
+          ]
+        }
+      ],
+      "notes": "Parametric vertical mounting rail profiles supporting repeating 3-hole 1U pattern in square, round, and tapped variants."
+    },
+    {
+      "id": "acc-rack-door-perforated-glass-solid",
+      "category": "rack_accessory",
+      "subcategory": "rack_doors",
+      "name": "Rack Enclosure Doors (Perforated Mesh, Tempered Glass, Solid Steel)",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA/ECA-310-E / ANSI/TIA-942",
+      "fidelity_tier": "T2",
+      "specs": {
+        "width_options_mm": [
+          600.0,
+          750.0,
+          800.0
+        ],
+        "door_styles": [
+          "perforated_hex_mesh",
+          "tempered_glass_framed",
+          "solid_steel"
+        ],
+        "configurations": [
+          "single_front_reversible",
+          "split_double_rear"
+        ],
+        "perforated_open_area_min_pct": 65,
+        "latch_types": [
+          "swing_handle_keyed",
+          "electronic_rfid_handle"
+        ]
+      },
+      "visual": {
+        "frame_finish": "black_or_white_powder_coat",
+        "mesh_alpha_transparency": true,
+        "glass_transmission": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 Datacenter Rack Airflow & Doors",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_options_mm",
+            "door_styles",
+            "perforated_open_area_min_pct"
+          ]
+        }
+      ],
+      "notes": "Parametric door assemblies; split rear doors reduce aisle swing clearance requirements."
+    },
+    {
+      "id": "acc-rack-side-panels",
+      "category": "rack_accessory",
+      "subcategory": "side_panels",
+      "name": "Removable Lockable Rack Side Panels",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA/ECA-310-E / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "depth_options_mm": [
+          1000.0,
+          1070.0,
+          1200.0
+        ],
+        "configurations": [
+          "half_height_split_pair",
+          "full_height_single"
+        ],
+        "material": "solid_powder_coated_steel",
+        "keyed_latches": true,
+        "baying_removal_supported": true
+      },
+      "visual": {
+        "finish": "black_or_white_powder_coat",
+        "opaque": true
+      },
+      "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "APC NetShelter SX Enclosure Architecture Reference",
+          "source_url": "https://eshop.se.com/sg/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm-ar3100.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "depth_options_mm",
+            "configurations"
+          ]
+        }
+      ],
+      "notes": "Omitted between bayed adjacent racks; installed at row ends to prevent hot/cold air bypass."
+    },
+    {
+      "id": "acc-blanking-panel-1u-2u-4u",
+      "category": "rack_accessory",
+      "subcategory": "blanking_panel",
+      "name": "Rack Airflow Blanking Panels (1U, 2U, 4U)",
+      "netbox_type_mapping": "dcim.DeviceType:is_powered=false",
+      "standard_ref": "EIA/ECA-310-E / ASHRAE TC 9.9",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "width_mm": 482.6,
+        "height_options_mm": {
+          "1U": 44.45,
+          "2U": 88.9,
+          "4U": 177.8
+        },
+        "mounting_types": [
+          "toolless_snap_in_abs",
+          "screw_mount_steel"
+        ],
+        "airflow_purpose": "prevent_hot_air_recirculation"
+      },
+      "visual": {
+        "finish": "matte_black_abs_or_steel",
+        "flat_front_plate": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / ASHRAE TC 9.9",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_mm",
+            "height_options_mm"
+          ]
+        }
+      ],
+      "notes": "Occupies unused U slots to seal the front rack plane and eliminate hot-aisle exhaust bypass."
+    },
+    {
+      "id": "acc-rack-shelf-fixed-sliding",
+      "category": "rack_accessory",
+      "subcategory": "rack_shelf",
+      "name": "Rack Equipment Shelves (Fixed Cantilever, 4-Post Fixed & Sliding)",
+      "netbox_type_mapping": "dcim.DeviceType:is_powered=false",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "width_mm": 482.6,
+        "u_height_options": [
+          1,
+          2
+        ],
+        "height_options_mm": {
+          "1U": 44.45,
+          "2U": 88.9
+        },
+        "shelf_types": [
+          "2post_cantilever_fixed",
+          "4post_heavy_duty_fixed",
+          "4post_ball_bearing_sliding"
+        ],
+        "vented_tray": true,
+        "depth_mm": "UNVERIFIED"
+      },
+      "visual": {
+        "finish": "black_powder_coat_steel",
+        "slotted_ventilation": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_mm",
+            "height_options_mm"
+          ]
+        }
+      ],
+      "notes": "Supports non-rackmountable equipment (desktop firewalls, modems, mini-PCs); depth varies by cabinet rail spacing."
+    },
+    {
+      "id": "acc-cable-manager-horizontal-1u-2u",
+      "category": "rack_accessory",
+      "subcategory": "cable_manager_horizontal",
+      "name": "Horizontal Cable Managers (1U & 2U Slotted Finger Duct, D-Ring & Brush)",
+      "netbox_type_mapping": "dcim.DeviceType:is_powered=false",
+      "standard_ref": "EIA/ECA-310-E / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_width_inches": 19,
+        "width_mm": 482.6,
+        "u_height_options": [
+          1,
+          2
+        ],
+        "height_options_mm": {
+          "1U": 44.45,
+          "2U": 88.9
+        },
+        "typical_depth_mm": 94.2,
+        "styles": [
+          "slotted_finger_duct_with_cover",
+          "d_ring_bar",
+          "brush_strip_pass_through"
+        ],
+        "bend_radius_compliant": true
+      },
+      "visual": {
+        "finish": "black_abs_or_steel",
+        "hinged_front_cover": true,
+        "cable_pass_through_slots": true
+      },
+      "source_url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "EIA-310-E / Panduit Horizontal Cable Management Reference (WMPF1E)",
+          "source_url": "https://www.panduit.com/PanProductResource/en/SRBM19BLY/SelectionGuides.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_mm",
+            "height_options_mm",
+            "typical_depth_mm"
+          ]
+        }
+      ],
+      "notes": "Routes patch cords horizontally between patch panels and switches while maintaining copper/fiber minimum bend radius."
+    },
+    {
+      "id": "acc-cable-manager-vertical-0u",
+      "category": "rack_accessory",
+      "subcategory": "cable_manager_vertical",
+      "name": "0U Vertical Cable Managers (Finger Duct, D-Ring & Rear Lacing Bar)",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA/ECA-310-E / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height_consumed": 0,
+        "rack_height_compatibility_u": [
+          42,
+          45,
+          48
+        ],
+        "styles": [
+          "0u_rear_lacing_channel",
+          "wide_rack_side_finger_duct",
+          "2post_external_vertical_duct"
+        ],
+        "typical_channel_widths_mm": [
+          76.0,
+          102.0,
+          152.0
+        ],
+        "dual_hinged_door_optional": true
+      },
+      "visual": {
+        "finish": "black_steel_and_abs_fingers",
+        "u_aligned_finger_pitch_mm": 44.45
+      },
+      "source_url": "https://tiaonline.org/our-work/standards/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-569 Pathways & Spaces / EIA-310-E",
+          "source_url": "https://tiaonline.org/our-work/standards/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "u_height_consumed",
+            "u_aligned_finger_pitch_mm"
+          ]
+        }
+      ],
+      "notes": "Zero-U vertical cable channels running full rack height beside mounting rails or in rear accessory slots."
+    }
+  ]
+}

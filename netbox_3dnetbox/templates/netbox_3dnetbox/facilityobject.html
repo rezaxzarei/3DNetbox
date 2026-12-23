@@ -1,0 +1,19 @@
+{% extends 'generic/object.html' %}
+
+{% block content %}
+<div class="row mb-3">
+  <div class="col col-md-6">
+    <div class="card">
+      <h2 class="card-header">3D Facility Object</h2>
+      <table class="table table-hover attr-table">
+        <tr><th scope="row">Room</th><td><a href="{{ object.room.get_absolute_url }}">{{ object.room }}</a></td></tr>
+        <tr><th scope="row">Name</th><td>{{ object.name }}</td></tr>
+        <tr><th scope="row">Kind</th><td>{{ object.get_kind_display }}</td></tr>
+        <tr><th scope="row">Coordinates (X, Y, Z mm)</th><td>({{ object.x_mm }}, {{ object.y_mm }}, {{ object.z_mm }})</td></tr>
+        <tr><th scope="row">Size (W x H x D mm)</th><td>{{ object.width_mm }} x {{ object.height_mm }} x {{ object.depth_mm }}</td></tr>
+        <tr><th scope="row">Rotation</th><td>{{ object.rotation_deg }}&deg;</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

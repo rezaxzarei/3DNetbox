@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://3dnetbox.local/schema/v1/asset_manifest.schema.json",
+  "title": "3DNetbox Asset & Reference Manifest (v1)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "permitted_release_licenses",
+    "summary",
+    "assets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "generated_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+    "permitted_release_licenses": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "total_records",
+        "shipped_assets",
+        "quarantined_upstream_refs",
+        "non_redistributable_vendor_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "total_records": { "type": "integer", "minimum": 0 },
+        "shipped_assets": { "type": "integer", "minimum": 0 },
+        "quarantined_upstream_refs": { "type": "integer", "minimum": 0 },
+        "non_redistributable_vendor_refs": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "catalog_ref",
+          "asset_kind",
+          "side",
+          "file_path",
+          "source",
+          "source_url",
+          "license",
+          "author",
+          "checksum_sha256",
+          "redistributable",
+          "ship_in_release",
+          "retrieved_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "asset_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]*$" },
+          "catalog_ref": { "type": "string", "minLength": 1 },
+          "asset_kind": {
+            "type": "string",
+            "enum": [
+              "procedural_faceplate_svg",
+              "procedural_texture_atlas",
+              "parametric_glb",
+              "reusable_part_glb",
+              "reusable_part_spec",
+              "upstream_elevation_ref",
+              "vendor_reference_doc"
+            ]
+          },
+          "side": {
+            "type": "string",
+            "enum": ["front", "rear", "both", "isometric", "n/a"]
+          },
+          "file_path": {
+            "type": ["string", "null"],
+            "pattern": "^catalog/assets/[a-zA-Z0-9._/-]+$"
+          },
+          "source": { "type": "string", "minLength": 1 },
+          "source_url": {
+            "type": "string",
+            "pattern": "^(https?://|urn:3dnetbox:)"
+          },
+          "license": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "checksum_sha256": {
+            "oneOf": [
+              { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+              { "type": "null" }
+            ]
+          },
+          "redistributable": {
+            "type": "string",
+            "enum": ["yes", "no", "unknown"]
+          },
+          "ship_in_release": { "type": "boolean" },
+          "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 1075" width="64" height="1075">
+  <title>APC AP8959 (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="64" height="1075" rx="4" fill="#202226" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="64" height="6" fill="#eab308"/>
+  <rect x="12" y="32.0" width="38" height="18.0" rx="2" fill="#0f172a" stroke="#facc15" stroke-width="1.2"/>
+  <text x="32.0" y="20" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">AP8959</text>
+</svg>

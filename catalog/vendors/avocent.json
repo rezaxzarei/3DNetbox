@@ -1,0 +1,6707 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Avocent",
+  "vendor_slug": "avocent",
+  "aliases": [
+    "Vertiv Avocent"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Avocent"
+    }
+  ],
+  "known_gaps": [
+    "KVM drawers and ACS console servers require mm dimension verification."
+  ],
+  "devices": [
+    {
+      "slug": "avocent-acs16",
+      "manufacturer": "Avocent",
+      "model": "ACS16",
+      "part_number": null,
+      "family": "ACS16",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS16.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS16.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2c246c606c200795443d01cf61104c4967e113c4caaa79504436339887efba3d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs48",
+      "manufacturer": "Avocent",
+      "model": "ACS48",
+      "part_number": null,
+      "family": "ACS48",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.67,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS33",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS34",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS35",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS36",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS37",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS38",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS39",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS40",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS41",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS42",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS43",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS44",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS45",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS46",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS47",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS48",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 48,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS48.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS48.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2bf8b7f86482048cd2cdac5447ddaa62749c1d7355d6f3a7d03b645f739be842",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5004-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5004 Single-AC",
+      "part_number": "ACS5004-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 4,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5004-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5004-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bae57a83fc3f9ce796760365456c698c3be96a91a4faf12468c924e8a6ac00de",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5008-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5008 Single-AC",
+      "part_number": "ACS5008-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 8,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5008-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5008-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "38afe9a57ac9467db18d5f0af499398d742412988cd014ecddc05cc4a319ae5b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5016-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5016 Single-AC",
+      "part_number": "ACS5016-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5016-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5016-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b94f97a47f17d5ba0bc57f332401e6dce4b481cd2bf7af633df095d37950bbf8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5032-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5032 Single-AC",
+      "part_number": "ACS5032-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 32,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5032-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5032-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f640306ea40d72c0953ec1e20c21ab371552abea0b34a8cbc2e540585943fb75",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5032dac-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5032 Dual-AC",
+      "part_number": "ACS5032DAC-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 32,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5032DAC-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5032DAC-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7bdea84daf4b563cb84a3d73b2a9d3200e6f09ac42072e089a8c9ec6854a4379",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5048-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5048 Single-AC",
+      "part_number": "ACS5048-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS33",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS34",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS35",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS36",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS37",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS38",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS39",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS40",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS41",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS42",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS43",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS44",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS45",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS46",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS47",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS48",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 48,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5048-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5048-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e66011318494f9049f58fdea925cba5ed1d3af0f03491c52b645123ae20bce40",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs5048dac-001",
+      "manufacturer": "Avocent",
+      "model": "ACS 5048 Dual-AC",
+      "part_number": "ACS5048DAC-001",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS33",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS34",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS35",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS36",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS37",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS38",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS39",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS40",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS41",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS42",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS43",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS44",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS45",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS46",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS47",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS48",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "allocated_draw": 18,
+            "maximum_draw": 36
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 48,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5048DAC-001.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS5048DAC-001.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e5b9d3b83fd00fe33d391a7d4217ba723ff4df11679fa885161f520f41a1ba17",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs6016",
+      "manufacturer": "Avocent",
+      "model": "ACS 6016",
+      "part_number": "ACS6016",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 23,
+            "maximum_draw": 35
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "allocated_draw": 23,
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS6016.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS6016.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d472dbaef75a866c005d8039ead1bb58b7fac1c24aa949860bf38e07d8f1f8fd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs6048",
+      "manufacturer": "Avocent",
+      "model": "ACS6048",
+      "part_number": "ACS6048DAC-G2",
+      "family": "ACS60",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.17,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-tx"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          },
+          {
+            "name": "aux",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS33",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS34",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS35",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS36",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS37",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS38",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS39",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS40",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS41",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS42",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS43",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS44",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS45",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS46",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS47",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS48",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 23,
+            "maximum_draw": 35
+          },
+          {
+            "name": "ps2",
+            "type": "iec-60320-c14",
+            "allocated_draw": 23,
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 2,
+        "console_server_ports": 48,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS6048.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS6048.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "904c0baf1ae209dcd57bf240e1fdb8a33a1a3406e2b13ef5bfed2663f6138f77",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs8008sac-400",
+      "manufacturer": "Avocent",
+      "model": "ACS 8008 Single-AC",
+      "part_number": "ACS8008SAC-400",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.266,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 11,
+            "maximum_draw": 33
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 8,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8008SAC-400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8008SAC-400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "1f7b0fc95e080dce92e8d7af72389e0d004dbf5ce904df7cce0cc761afad352f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs8016sac-400",
+      "manufacturer": "Avocent",
+      "model": "ACS 8016 Single-AC",
+      "part_number": "ACS8016SAC-400",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.266,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 11,
+            "maximum_draw": 33
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8016SAC-400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8016SAC-400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "143a58c1842adb82997c66760e185e45c057289008844c5ca5950ef480bce42c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs8032sac-400",
+      "manufacturer": "Avocent",
+      "model": "ACS 8032 Single-AC",
+      "part_number": "ACS8032SAC-400",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.266,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 11,
+            "maximum_draw": 33
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 32,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8032SAC-400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8032SAC-400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b1a4f90e3881dc1ce28ab06464ecf873b7194b83c8d0a0a1544c17966c2050bc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-acs8048sac-400",
+      "manufacturer": "Avocent",
+      "model": "ACS 8048 Single-AC",
+      "part_number": "ACS8048SAC-400",
+      "family": "ACS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.266,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS1",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS2",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS3",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS4",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS5",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS6",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS7",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS8",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS9",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS17",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS18",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS19",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS20",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS21",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS22",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS23",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS24",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS25",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS26",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS27",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS28",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS29",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS30",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS31",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS32",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS33",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS34",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS35",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS36",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS37",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS38",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS39",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS40",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS41",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS42",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS43",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS44",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS45",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS46",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS47",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS48",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "allocated_draw": 11,
+            "maximum_draw": 33
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1,
+        "console_server_ports": 48,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8048SAC-400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/ACS8048SAC-400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5b713b33b34385d20cd8c4e71c3bf9bce0838b79af2a85230232488bf7f9d911",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-cyclades-ts-1000",
+      "manufacturer": "Avocent",
+      "model": "Cyclades TS 1000",
+      "part_number": null,
+      "family": "Cyclades",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet",
+            "type": "100base-tx"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "ttyS01",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS02",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS03",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS04",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS05",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS06",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS07",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS08",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS09",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS10",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS11",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS12",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS13",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS14",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS15",
+            "type": "rj-45"
+          },
+          {
+            "name": "ttyS16",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "iec-60320-c14"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 1,
+        "console_server_ports": 16,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/Cyclades-TS-1000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/Cyclades-TS-1000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5e750bf1bde396ec603ab4eaed438e5a0d8054232cb11d2cb96503fb291ed1c6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-dsr2035",
+      "manufacturer": "Avocent",
+      "model": "DSR2035",
+      "part_number": null,
+      "family": "DSR20",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 2",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "MODEM",
+            "type": "rj-45"
+          },
+          {
+            "name": "SETUP",
+            "type": "rj-45"
+          },
+          {
+            "name": "SPC 1",
+            "type": "rj-45"
+          },
+          {
+            "name": "SPC 2",
+            "type": "rj-45"
+          },
+          {
+            "name": "Keyboard",
+            "type": "other"
+          },
+          {
+            "name": "Mouse",
+            "type": "other"
+          },
+          {
+            "name": "Rear USB1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Rear USB2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Rear USB3",
+            "type": "usb-a"
+          },
+          {
+            "name": "Rear USB4",
+            "type": "usb-a"
+          },
+          {
+            "name": "Front USB",
+            "type": "usb-a"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "1",
+            "type": "rj-45"
+          },
+          {
+            "name": "2",
+            "type": "rj-45"
+          },
+          {
+            "name": "3",
+            "type": "rj-45"
+          },
+          {
+            "name": "4",
+            "type": "rj-45"
+          },
+          {
+            "name": "5",
+            "type": "rj-45"
+          },
+          {
+            "name": "6",
+            "type": "rj-45"
+          },
+          {
+            "name": "7",
+            "type": "rj-45"
+          },
+          {
+            "name": "8",
+            "type": "rj-45"
+          },
+          {
+            "name": "9",
+            "type": "rj-45"
+          },
+          {
+            "name": "10",
+            "type": "rj-45"
+          },
+          {
+            "name": "11",
+            "type": "rj-45"
+          },
+          {
+            "name": "12",
+            "type": "rj-45"
+          },
+          {
+            "name": "13",
+            "type": "rj-45"
+          },
+          {
+            "name": "14",
+            "type": "rj-45"
+          },
+          {
+            "name": "15",
+            "type": "rj-45"
+          },
+          {
+            "name": "16",
+            "type": "rj-45"
+          },
+          {
+            "name": "17",
+            "type": "rj-45"
+          },
+          {
+            "name": "18",
+            "type": "rj-45"
+          },
+          {
+            "name": "19",
+            "type": "rj-45"
+          },
+          {
+            "name": "20",
+            "type": "rj-45"
+          },
+          {
+            "name": "21",
+            "type": "rj-45"
+          },
+          {
+            "name": "22",
+            "type": "rj-45"
+          },
+          {
+            "name": "23",
+            "type": "rj-45"
+          },
+          {
+            "name": "24",
+            "type": "rj-45"
+          },
+          {
+            "name": "25",
+            "type": "rj-45"
+          },
+          {
+            "name": "26",
+            "type": "rj-45"
+          },
+          {
+            "name": "27",
+            "type": "rj-45"
+          },
+          {
+            "name": "28",
+            "type": "rj-45"
+          },
+          {
+            "name": "29",
+            "type": "rj-45"
+          },
+          {
+            "name": "30",
+            "type": "rj-45"
+          },
+          {
+            "name": "31",
+            "type": "rj-45"
+          },
+          {
+            "name": "32",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "ps1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 40
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 11,
+        "console_server_ports": 32,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSR2035.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSR2035.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bb814cd4d8b3fa6a8a60eedbe68211efede9f65f7273d5d20ed6bdbbd7fd9fc7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-dsriq-ps2",
+      "manufacturer": "Avocent",
+      "model": "DSRIQ-PS2",
+      "part_number": null,
+      "family": "DSRIQ-PS2",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "DSR",
+            "type": "rj-45",
+            "_is_power_source": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "Keyboard",
+            "type": "other"
+          },
+          {
+            "name": "Mouse",
+            "type": "other"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-PS2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-PS2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f0ecf94dad45635c3edc7c9aceb489cdf73d1c2ab6665167b45dbe6e533868b9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-dsriq-srl",
+      "manufacturer": "Avocent",
+      "model": "DSRIQ-SRL",
+      "part_number": null,
+      "family": "DSRIQ-SRL",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "DSR",
+            "type": "rj-45"
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "DEVICE",
+            "type": "de-9"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power",
+            "type": "dc-terminal"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-SRL.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-SRL.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "49fa3845eb1a48eb9c30aefdaa858f0f33150498e9696d8463bf4f23aa663c07",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-dsriq-usb",
+      "manufacturer": "Avocent",
+      "model": "DSRIQ-USB",
+      "part_number": null,
+      "family": "DSRIQ-USB",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "DSR",
+            "type": "rj-45",
+            "_is_power_source": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "USB",
+            "type": "usb-a"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-USB.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-USB.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a90f73f552556cb966741056bacc1c4edffc3cccd10ee4b7e92794a9ec5e5777",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-dsriq-vsn",
+      "manufacturer": "Avocent",
+      "model": "DSRIQ-VSN",
+      "part_number": null,
+      "family": "DSRIQ-VSN",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "DSR",
+            "type": "rj-45",
+            "_is_power_source": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "SUN",
+            "type": "other"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-VSN.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/DSRIQ-VSN.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8cd6f612b208cdbd2de30253629815333dcef6d253519cf3a788fe02e6cf6628",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-mpuiq-srl",
+      "manufacturer": "Avocent",
+      "model": "MPUIQ-SRL",
+      "part_number": "520-592-502",
+      "family": "MPUIQ-SRL",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "KVM",
+            "type": "rj-45",
+            "_is_power_source": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "con0",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb0",
+            "type": "usb-a"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/MPUIQ-SRL.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/MPUIQ-SRL.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3ba213b6f2730f454b9bd02d8f6eb92f2ea963f34fc338252ab30fbab6d7cdd4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-mpuiq-vmchs",
+      "manufacturer": "Avocent",
+      "model": "MPUIQ-VMCHS",
+      "part_number": "520-854-501",
+      "family": "MPUIQ-VMCHS",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "KVM",
+            "type": "rj-45",
+            "_is_power_source": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "usb0",
+            "type": "usb-a"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 1,
+        "console_server_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/MPUIQ-VMCHS.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/MPUIQ-VMCHS.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0b7322622b233fb78b779e32bc7ac654910d9bcd67e3bb0e30cd0da06a7742e1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10-15a",
+      "manufacturer": "Avocent",
+      "model": "PM10-15A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-15p",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-15A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-15A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9e1450258a04db73660e1d7694fc61eaded5edf970bc40588c58563f20518d62",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10-20a",
+      "manufacturer": "Avocent",
+      "model": "PM10-20A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-20p",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "629ddb60fd006e72f68cba0b9b2bfb0afc208d89e03c0c9432f4a8ce94da90f8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10-l20a",
+      "manufacturer": "Avocent",
+      "model": "PM10-L20A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l5-20p",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-L20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-L20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "795929c0561b1ea9ca06bee3a4bc30a9ff07a1f50970c56504f97c26ed9a4622",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10-l30a",
+      "manufacturer": "Avocent",
+      "model": "PM10-L30A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l5-30p",
+            "maximum_draw": 3600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-L30A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10-L30A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b82b762e8a18f4acbad0cf51df9b9c2129d86c9300b5d124b529a8aaf77abce1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10i-10a",
+      "manufacturer": "Avocent",
+      "model": "PM10i-10A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1200
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-10A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-10A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0705868d41862ee904dd124eeb15635019f43556309d827415fa38baa8f01d18",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10i-15a",
+      "manufacturer": "Avocent",
+      "model": "PM10i-15A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-15A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-15A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bea7833daa0443527b889156858d33976ad0160b07e5ae8cb6d1ff342b0380c7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10i-16a",
+      "manufacturer": "Avocent",
+      "model": "PM10i-16A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 1920
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-16A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-16A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bb37cbe6f8189827f010793ad0e658a44aac051c3f8bc0798e19459e2a8451e0",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10i-20a",
+      "manufacturer": "Avocent",
+      "model": "PM10i-20A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "afa3316af9e730221a7b76ecb9dc7d0049944c594e1e7ab2651d129985bab7fb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm10i-l30a",
+      "manufacturer": "Avocent",
+      "model": "PM10i-L30A",
+      "part_number": null,
+      "family": "PM10",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l6-30p",
+            "maximum_draw": 3600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-L30A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM10i-L30A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3e55abd17e7d36038407faf770f849fd19dc53fb7b5a7df77773af05dd76cab8",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20-20a",
+      "manufacturer": "Avocent",
+      "model": "PM20-20A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-5-20p",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "74f97a0464c1fd52e6522ce543175309bc819b1844efd9cf6761be29fde0e3e5",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20-l20a",
+      "manufacturer": "Avocent",
+      "model": "PM20-L20A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l5-20p",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-L20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-L20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4e8ebc52b43fd050555ddbf908155130e570a917059b562babcee7cfc4a9e9bc",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20-l30a",
+      "manufacturer": "Avocent",
+      "model": "PM20-L30A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l5-30p",
+            "maximum_draw": 3600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "nema-5-15r",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-L30A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20-L30A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "49adc4724069e8453ba5e125e9f74f7ede9659b6ea321207bc7d58d245648e80",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20i-16a",
+      "manufacturer": "Avocent",
+      "model": "PM20i-16A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 1920
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-16A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-16A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "36913e0a9861a0c79e6d530b77e34901432a606b1c529037e2961cc87da0d7ea",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20i-20a",
+      "manufacturer": "Avocent",
+      "model": "PM20i-20A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 2400
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-20A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-20A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d7557abbd071e618f3fc20148d9336df1a319a5dc61b6d63757d2aecbccf78d6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm20i-l30a",
+      "manufacturer": "Avocent",
+      "model": "PM20i-L30A",
+      "part_number": null,
+      "family": "PM20",
+      "generation": null,
+      "category": "pdu",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "console_ports": [
+          {
+            "name": "In",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "nema-l6-30p",
+            "maximum_draw": 3600
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "console_ports": 2,
+        "power_ports": 1,
+        "power_outlets": 20
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-L30A.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM20i-L30A.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "35931d1154bfc9d23613a2eb211a2be713601bbf76eeab768a5d39e2b999d1ac",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm3000",
+      "manufacturer": "Avocent",
+      "model": "PM3000",
+      "part_number": null,
+      "family": "PM30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Link",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 5280
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c19",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c19",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-11",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-12",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-13",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-14",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-15",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-16",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-17",
+            "type": "iec-60320-c19",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-18",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-19",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-20",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-21",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-22",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-23",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-24",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "power_ports": 1,
+        "power_outlets": 24
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM3000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM3000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9a02b94e4b878fee3fee9b011e8e6d00ab922891dafb071a69dd22d22ebf009e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "avocent-pm3009h",
+      "manufacturer": "Avocent",
+      "model": "PM3009H",
+      "part_number": null,
+      "family": "PM30",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Link",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "In/Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "Out/Aux",
+            "type": "rj-45"
+          },
+          {
+            "name": "Sensor 1",
+            "type": "rj-45"
+          },
+          {
+            "name": "Sensor 2",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "Power Port 1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 1800
+          }
+        ],
+        "power_outlets": [
+          {
+            "name": "PM-1",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-2",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-3",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-4",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-5",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-6",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-7",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-8",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-9",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          },
+          {
+            "name": "PM-10",
+            "type": "iec-60320-c13",
+            "power_port": "Power Port 1"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 4,
+        "power_ports": 1,
+        "power_outlets": 10
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM3009H.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Avocent/PM3009H.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f155df74702c5307fa7482e4de11d6e4ddf628f14aaa1d8818b0f5daa9637165",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

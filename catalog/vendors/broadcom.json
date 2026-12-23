@@ -1,0 +1,1532 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Broadcom",
+  "vendor_slug": "broadcom",
+  "aliases": [
+    "Broadcom Corporation",
+    "QLogic",
+    "Emulex"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Broadcom Corporation, Qlogic"
+    }
+  ],
+  "known_gaps": [
+    "HBA/NIC module-types only in devicetype-library."
+  ],
+  "devices": [],
+  "modules": [
+    {
+      "slug": "broadcom-corporation-bcm57414-2p",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM57414-2P",
+      "part_number": "BCM957414N4140C",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "pcie{module}.nic1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "pcie{module}.nic2",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57414-2P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57414-2P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2f508dba857736a1e175c16c3cc46f54f50eb675caacb56ebfe5aed9a0e530b9",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm57810s-2x10gbase-t",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM57810S 2x10GBASE-T",
+      "part_number": null,
+      "module_class": "line_card",
+      "profile": "Expansion card",
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "pcie.nic1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "pcie.nic2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57810S-2x10GBase-T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57810S-2x10GBase-T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cdb452ef3243f69a7bbb25012a2ba4ee8caed4685fea938828d061cddee5bf36",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm57810s-2xsfp",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM57810S 2xSFP+",
+      "part_number": null,
+      "module_class": "transceiver",
+      "profile": "Expansion card",
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "pcie.nic1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "pcie.nic2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57810S-2xSFPp.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM57810S-2xSFPp.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9ede59e71bd7c224897ab3e81834f6aa2003afc53aa6103af5ba2886a57d0e16",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957412-a-4120-ac",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957412-A-4120-AC",
+      "part_number": "BCM957412-A-4120-AC",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-A-4120-AC.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-A-4120-AC.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c70f9bd7250d3919b434aa78ce8edf1e781f52d6b0d73515222903db23435c42",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957412-n-4120-c",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957412-N-4120-C",
+      "part_number": "BCM957412-N-4120-C",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-N-4120-C.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-N-4120-C.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bbc6b336e3365f6cf50076da77a2bd93ddbf50f325d13ee5e92eb7d581ea5f77",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957412-n210tgi0s",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957412-N210TGI0S",
+      "part_number": "BCM957412-N210TGI0S",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-N210TGI0S.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957412-N210TGI0S.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "610e0e2415b5ae5dfe37d5f6a499897a93e3301a8d462e5846692ca29066faa3",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957414-a-4142-cc",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957414-A-4142-CC",
+      "part_number": "BCM957414-A-4142-CC",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957414-A-4142-CC.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957414-A-4142-CC.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d8caadf408c7c912c6a68014ed16cea6fddfe7aceadae5b2775f0c45b1580d20",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957414-n-4140-c",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957414-N-4140-C",
+      "part_number": "BCM957414-N-4140-C",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957414-N-4140-C.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957414-N-4140-C.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "79eac37c23c378a09e5b7d015368ab91fd6f616936cc9daeabb157392afdd506",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957416-a-4160-c",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957416-A-4160-C",
+      "part_number": "BCM957416-A-4160-C",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957416-A-4160-C.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957416-A-4160-C.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0bbbf581efd8ef08a880e358db91762b0d0dfce450f90353902463a3b24dfdad",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957416-n-4160-c",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957416-N-4160-C",
+      "part_number": "BCM957416-N-4160-C",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957416-N-4160-C.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957416-N-4160-C.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4f6d2bda5ec161f99a53d35a9dfae815de53bd91008812da968f5d60cf2e68b6",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957504-n425g",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957504-N425G",
+      "part_number": "BCM957504-N425G",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957504-N425G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957504-N425G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "43cc7b138e6fe794aed63d31ddb6fb8e47d5ab37b5b1c4e243db473cf1bc7efc",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957504-p425g",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957504-P425G",
+      "part_number": "BCM957504-P425G",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet/{module}/4",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957504-P425G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957504-P425G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "afc36585ee9f32fe9672525da95b7f9d4768c43bc66c79092a38b2151a1ea5ea",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-bcm957508-p2100g",
+      "manufacturer": "Broadcom Corporation",
+      "model": "BCM957508-P2100G",
+      "part_number": "BCM957508-P2100G",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.167,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet/{module}/1",
+            "type": "200gbase-x-qsfp56"
+          },
+          {
+            "name": "Ethernet/{module}/2",
+            "type": "200gbase-x-qsfp56"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957508-P2100G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/BCM957508-P2100G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "c075484f63384e61c0678f48f705405fe688c09bd106f24e51bc18e04152622b",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-n2xx-abpci01-m3",
+      "manufacturer": "Broadcom Corporation",
+      "model": "N2XX-ABPCI01-M3",
+      "part_number": "N2XX-ABPCI01-M3",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-ABPCI01-M3.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-ABPCI01-M3.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "147feac8278820f9a5ad1064ed361e7a934b454032ea63fccfc4ce3dbb3ee261",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-n2xx-abpci03-m3",
+      "manufacturer": "Broadcom Corporation",
+      "model": "N2XX-ABPCI03-M3",
+      "part_number": "N2XX-ABPCI03-M3",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Ethernet{module}/4",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-ABPCI03-M3.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-ABPCI03-M3.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "dbe3327ebe6214dcd46f4b300919e4aeeac44ed11c032cf94d9d9d195b69471c",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-n2xx-aipci01",
+      "manufacturer": "Broadcom Corporation",
+      "model": "N2XX-AIPCI01",
+      "part_number": "N2XX-AIPCI01",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-AIPCI01.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/N2XX-AIPCI01.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8cb09bf3fc609cda36d03e4e73d51f4bdb6553566357ee4d5beba875c794d618",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-netxtreme-bcm5719-4p",
+      "manufacturer": "Broadcom Corporation",
+      "model": "NetXtreme BCM5719-4P",
+      "part_number": "BCM95719A1904AC",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "pcie{module}.nic1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic4",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/NetXtreme-BCM5719-4P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/NetXtreme-BCM5719-4P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "605ea2a772d2e561977e338ffc58ba688a83790d0c6856a992afc33074c05926",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-netxtreme-bcm5719-4p-dlpct",
+      "manufacturer": "Broadcom Corporation",
+      "model": "NetXtreme BCM5719-4P-DLPCT",
+      "part_number": "BCM95719A1904DLPCT",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "pcie{module}.nic1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "pcie{module}.nic4",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/NetXtreme-BCM5719-4P-DLPCT.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/NetXtreme-BCM5719-4P-DLPCT.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "abb8b73770b5e8e9e96780d3428eef57f68847c953c8bd248e3461455e8059d0",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcom-corporation-ucsc-pcie-b3sfp",
+      "manufacturer": "Broadcom Corporation",
+      "model": "UCSC-PCIE-B3SFP",
+      "part_number": "UCSC-PCIE-B3SFP",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/UCSC-PCIE-B3SFP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Broadcom Corporation/UCSC-PCIE-B3SFP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3e60fc3f1bba986c103ed4135e7336e85d29c3f5bfb9c98ffeadf3cbe4e54075",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qlogic-ql41262hfcu-de",
+      "manufacturer": "QLogic",
+      "model": "QL41262HFCU-DE",
+      "part_number": "QL41262HFCU-DE",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/QL41262HFCU-DE.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/QL41262HFCU-DE.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "62debdab6733af5801a9f2ed07b461dc4183047b39b5fcdf3b6739c0e8647a87",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qlogic-qlogic-hba-dual-port-card-16g-fc",
+      "manufacturer": "Qlogic",
+      "model": "Qlogic HBA dual-port card 16G FC",
+      "part_number": "01CV760",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "FC{module}/1",
+            "type": "16gfc-sfpp"
+          },
+          {
+            "name": "FC{module}/2",
+            "type": "16gfc-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/01CV760.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/01CV760.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "92c744815e4310c78b32f2d21c1aed12e950bed33b966a05f720e78fb07704d4",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qlogic-ucsc-pcie-qd25gf",
+      "manufacturer": "Qlogic",
+      "model": "UCSC-PCIE-QD25GF",
+      "part_number": "UCSC-PCIE-QD25GF",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "25gbase-x-sfp28"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QD25GF.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QD25GF.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2547bd4a6afb76d1212ee490811a0ef00f881cad5218e45073bdb3392e7c906a",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qlogic-ucsc-pcie-qnicbt",
+      "manufacturer": "Qlogic",
+      "model": "UCSC-PCIE-QNICBT",
+      "part_number": "UCSC-PCIE-QNICBT",
+      "module_class": "nic_uplink",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "10gbase-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QNICBT.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QNICBT.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "10c743b8479f14e25e94346ce848769bf1e2bc78d6fc16f3683d2977238b4a04",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "qlogic-ucsc-pcie-qnicsfp",
+      "manufacturer": "Qlogic",
+      "model": "UCSC-PCIE-QNICSFP",
+      "part_number": "UCSC-PCIE-QNICSFP",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "Ethernet{module}/1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Ethernet{module}/2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QNICSFP.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Qlogic/UCSC-PCIE-QNICSFP.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "83df8c807efab1a5cdbe8d13a921cc121fa32486ecf6c112e274451710db14ad",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

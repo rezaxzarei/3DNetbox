@@ -1,0 +1,329 @@
+{
+  "sources_checked": [
+    {
+      "name": "A10 Networks Thunder Series Hardware Installation Portal",
+      "url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "A10 Networks End-of-Sales Notice Hub",
+      "url": "https://www.a10networks.com/support/end-of-sales/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Current-generation Thunder 1060S/3060S/5460S/5860S/7655S/14045 and legacy AX Series models remain to be added from current A10 datasheets."
+  ],
+  "device_updates": [
+    {
+      "slug": "a10-thunder-4440-adc",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb dual PSU; legacy EoS platform.",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "a10-thunder-1040s",
+      "manufacturer": "A10",
+      "model": "Thunder 1040S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 443.2,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 17.45 in), 20.1 lb (9.12 kg) with dual RPS (18.0 lb single PSU)."
+    },
+    {
+      "slug": "a10-thunder-3040s",
+      "manufacturer": "A10",
+      "model": "Thunder 3040S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 443.2,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 17.45 in), 20.1 lb (9.12 kg) with dual RPS."
+    },
+    {
+      "slug": "a10-thunder-5440s",
+      "manufacturer": "A10",
+      "model": "Thunder 5440S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb (14.74 kg)."
+    },
+    {
+      "slug": "a10-thunder-5840s",
+      "manufacturer": "A10",
+      "model": "Thunder 5840S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb (14.74 kg)."
+    },
+    {
+      "slug": "a10-thunder-7440s",
+      "manufacturer": "A10",
+      "model": "Thunder 7440S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 36.0 lb (16.33 kg)."
+    }
+  ]
+}

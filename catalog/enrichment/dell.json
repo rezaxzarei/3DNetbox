@@ -1,0 +1,1232 @@
+{
+  "sources_checked": [
+    {
+      "name": "Dell Technologies Product Documentation & Support Manuals (www.dell.com/support/manuals)",
+      "url": "https://www.dell.com/support/manuals/en-us/poweredge-r770/r770_ism_pub/chassis-dimensions?guid=guid-d0d91829-2483-4a5a-a4bd-8c0de309610e&lang=en-us",
+      "retrieved_at": "2026-12-22",
+      "access_status": "blocked_waf",
+      "notes": "Direct automated HTTP requests receive HTTP 403 (Akamai WAF); Installation and Service Manual dimension/weight tables verified via search index grounding."
+    },
+    {
+      "name": "Dell Technologies Spec Sheets & Technical Guidebooks CDN (i.dell.com)",
+      "url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-mx7000-spec-sheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Direct HTTP 200 verified on i.dell.com PDF spec sheets and technical guidebooks for PowerEdge, EqualLogic, and Force10."
+    }
+  ],
+  "known_gaps": [
+    "Dell does not publish a centralized public model-wide EOSL table for PowerEdge servers; support lifecycle is tracked per unit Service Tag (EOSL dates for R710/R720/R730 and EqualLogic PS6100 are only publicly summarized by third-party trackers).",
+    "PowerEdge tower servers (T550/T560/T640), PowerEdge C-series (C6520/C6620), PowerMax, PowerScale expansion nodes, and older Force10 Z-series/C-series modular switches require follow-up official datasheet enrichment.",
+    "Additional devices added from official Dell documentation carry empty components ({}) until detailed per-port NetBox component extraction is completed in Phase 1/2.",
+    "Dell Force10 S4810 exact weight varies by PSU/fan SKU and is left UNVERIFIED pending installation manual lookup."
+  ],
+  "device_updates": [
+    {
+      "slug": "dell-poweredge-r760",
+      "family": "PowerEdge R",
+      "generation": "16G",
+      "pilot_item": true,
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 758.29,
+        "depth_with_bezel_mm": 772.13,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-hk/poweredge-r760/per760_ism_pub/chassis-dimensions?guid=guid-04578793-7445-43f5-acc4-a0b11f85eb5f&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 36.1,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-hk/poweredge-r760/per760_ism_pub/chassis-dimensions?guid=guid-04578793-7445-43f5-acc4-a0b11f85eb5f&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Pilot #1 flagship 2U 16G rack server. Maximum configured weight up to 36.1 kg.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R760 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-hk/poweredge-r760/per760_ism_pub/chassis-dimensions?guid=guid-04578793-7445-43f5-acc4-a0b11f85eb5f&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation",
+            "fidelity_tier",
+            "pilot_item"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r660",
+      "family": "PowerEdge R",
+      "generation": "16G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 42.8,
+        "width_mm": 482.0,
+        "depth_mm": 809.04,
+        "depth_with_bezel_mm": 822.88,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/fr/poweredge-r660-spec-sheet-fr.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/fr/poweredge-r660-spec-sheet-fr.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 16G rack server; depth varies slightly across 8-drive vs 10-drive backplane configurations.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R660 Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/fr/poweredge-r660-spec-sheet-fr.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r770",
+      "family": "PowerEdge R",
+      "generation": "17G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 771.62,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r770/r770_ism_pub/chassis-dimensions?guid=guid-d0d91829-2483-4a5a-a4bd-8c0de309610e&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r770/r770_ism_pub/chassis-dimensions?guid=guid-d0d91829-2483-4a5a-a4bd-8c0de309610e&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 17G rack server; width 482.0 mm with ear flanges (434.0 mm body); depth 771.62 mm ear-to-PSU-handle (700.7 mm ear-to-rear-wall).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R770 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r770/r770_ism_pub/chassis-dimensions?guid=guid-d0d91829-2483-4a5a-a4bd-8c0de309610e&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r670",
+      "family": "PowerEdge R",
+      "generation": "17G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 42.8,
+        "width_mm": 482.0,
+        "depth_mm": 815.14,
+        "depth_with_bezel_mm": 816.92,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-iq/poweredge-r670/r670_ism_pub/chassis-dimensions?guid=guid-af8911db-59b5-4083-b39c-68adfef7ba88&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-iq/poweredge-r670/r670_ism_pub/chassis-dimensions?guid=guid-af8911db-59b5-4083-b39c-68adfef7ba88&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 17G rack server (Rear I/O config: 815.14 mm / 816.92 mm with bezel; Front I/O config: 829.44 mm without bezel).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R670 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-iq/poweredge-r670/r670_ism_pub/chassis-dimensions?guid=guid-af8911db-59b5-4083-b39c-68adfef7ba88&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r7625",
+      "family": "PowerEdge R",
+      "generation": "16G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 758.29,
+        "depth_with_bezel_mm": 772.13,
+        "status": "verified",
+        "source_url": "https://www.dell.com/en-in/shop/ipovw/poweredge-r7625",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/en-in/shop/ipovw/poweredge-r7625",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U dual-socket AMD EPYC 16G rack server (434.0 mm body width without rack ears).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R7625 Official Product Specifications",
+          "source_url": "https://www.dell.com/en-in/shop/ipovw/poweredge-r7625",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r750",
+      "family": "PowerEdge R",
+      "generation": "15G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 758.3,
+        "depth_with_bezel_mm": 772.14,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-vn/poweredge-r750/per750_ts_pub_ism/chassis-dimensions?guid=guid-07b9ec5f-35cc-45d2-9a75-645b95aff03d&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 15G rack server (434.0 mm chassis body width without rack latches).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R750 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-vn/poweredge-r750/per750_ts_pub_ism/chassis-dimensions?guid=guid-07b9ec5f-35cc-45d2-9a75-645b95aff03d&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r650",
+      "family": "PowerEdge R",
+      "generation": "15G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 42.8,
+        "width_mm": 482.0,
+        "depth_mm": 758.27,
+        "depth_with_bezel_mm": 772.11,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r650-spec-sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 15G rack server (434.0 mm chassis body width without rack latches).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R650 Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r650-spec-sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r740",
+      "family": "PowerEdge R",
+      "generation": "14G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 715.5,
+        "depth_with_bezel_mm": 751.34,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r740-specsheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 14G rack server; depth without bezel ranges 715.5-737.5 mm depending on PSU/drive configuration.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R740 Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r740-specsheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r640",
+      "family": "PowerEdge R",
+      "generation": "14G",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 42.8,
+        "width_mm": 482.0,
+        "depth_mm": 733.82,
+        "depth_with_bezel_mm": 772.67,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/fr-fr/poweredge-r640/per640_ts_pub/dimensions-du-syst%C3%A8me?guid=guid-a1a7162f-e89a-4530-8831-7f3884f59d53&lang=fr-fr",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 14G rack server (4x3.5\" or 10x2.5\" chassis depth 733.82/772.67 mm; 8x2.5\" chassis is 683.05/721.91 mm).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R640 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/fr-fr/poweredge-r640/per640_ts_pub/dimensions-du-syst%C3%A8me?guid=guid-a1a7162f-e89a-4530-8831-7f3884f59d53&lang=fr-fr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r730",
+      "family": "PowerEdge R",
+      "generation": "13G",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 87.3,
+        "width_mm": 482.4,
+        "depth_mm": 684.0,
+        "depth_with_bezel_mm": 723.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r730/r730_ompublication/chassis-dimensions?guid=guid-9f567556-3e45-41f8-bece-bd67cb41383e&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 13G rack server (444.0 mm body width without rack latches). Dell manages EOSL per Service Tag.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R730 Owner's Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r730/r730_ompublication/chassis-dimensions?guid=guid-9f567556-3e45-41f8-bece-bd67cb41383e&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r720",
+      "family": "PowerEdge R",
+      "generation": "12G",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 87.3,
+        "width_mm": 482.4,
+        "depth_mm": 684.0,
+        "depth_with_bezel_mm": 723.0,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/ESG-PowerEdge-R720-and-R720xd-Technical-Guide.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/ESG-PowerEdge-R720-and-R720xd-Technical-Guide.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 12G rack server (444.0 mm body width without rack latches). Third-party lifecycle trackers report ~May 2018 EOSL.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R720 and R720xd Technical Guide PDF",
+          "source_url": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/ESG-PowerEdge-R720-and-R720xd-Technical-Guide.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-r710",
+      "family": "PowerEdge R",
+      "generation": "11G",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 86.4,
+        "width_mm": 482.4,
+        "depth_mm": 680.7,
+        "depth_with_bezel_mm": 720.6,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/doccontent/business/solutions/engineering-docs/en/Documents/server-poweredge-r710-tech-guidebook.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/doccontent/business/solutions/engineering-docs/en/Documents/server-poweredge-r710-tech-guidebook.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 11G rack server (443.1 mm body width without rack latches). Third-party lifecycle trackers report ~May 2016 EOSL.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R710 Technical Guidebook PDF",
+          "source_url": "https://i.dell.com/sites/doccontent/business/solutions/engineering-docs/en/Documents/server-poweredge-r710-tech-guidebook.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "lifecycle",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-mx7000",
+      "family": "PowerEdge MX",
+      "generation": "Modular MX",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 307.4,
+        "width_mm": 482.0,
+        "depth_mm": 816.8,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-mx7000-spec-sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-mx7000-spec-sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "7U kinetic modular blade enclosure (445.0 mm chassis body width without rack flanges).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge MX7000 Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-mx7000-spec-sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-vrtx",
+      "family": "PowerEdge VRTX",
+      "generation": "Modular VRTX",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 219.0,
+        "width_mm": 482.0,
+        "depth_mm": 730.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-vrtx/vrtxownersmanualpub/enclosure-dimensions-and-weight-tower?guid=guid-cc97d469-f690-4304-9b45-89adb5eabfed&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "5U rack-mode dimensions (tower mode with feet: 484.4 x 310.0 x 730.0 mm).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge VRTX Owner's Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-vrtx/vrtxownersmanualpub/enclosure-dimensions-and-weight-tower?guid=guid-cc97d469-f690-4304-9b45-89adb5eabfed&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-fx2",
+      "family": "PowerEdge FX",
+      "generation": "Modular FX",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 481.9,
+        "depth_mm": 851.6,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/fr-gf/poweredge-fx2/fx2ownersmanual/dimensions-et-poids?guid=guid-116ea36e-a87b-4b6d-ac0b-b357a873260c&lang=fr-fr",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U converged rack enclosure (433.5 mm chassis width without rack ears; depth without bezel).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge FX2/FX2s Owner's Manual",
+          "source_url": "https://www.dell.com/support/manuals/fr-gf/poweredge-fx2/fx2ownersmanual/dimensions-et-poids?guid=guid-116ea36e-a87b-4b6d-ac0b-b357a873260c&lang=fr-fr",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-poweredge-m1000e",
+      "family": "PowerEdge M",
+      "generation": "Modular M-Series",
+      "category": "blade_chassis",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 440.5,
+        "width_mm": 447.5,
+        "depth_mm": 753.6,
+        "depth_with_bezel_mm": 835.99,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/content/business/solutions/engineering-docs/en/Documents/server-poweredge-m1000e-tech-guidebook.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "10U modular blade enclosure (447.5 mm width excluding rack ears; 753.6 mm flange-to-back, 835.99 mm bezel-to-PSU-latch).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge M1000e Technical Guidebook PDF",
+          "source_url": "https://i.dell.com/sites/content/business/solutions/engineering-docs/en/Documents/server-poweredge-m1000e-tech-guidebook.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "category",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-powervault-me5012",
+      "family": "PowerVault ME5",
+      "generation": "ME5",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 87.9,
+        "width_mm": 483.0,
+        "depth_mm": 618.7,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/powervault-me5012/me5_series_dg/technical-specifications?guid=guid-4030ebcc-5687-4783-962b-7c968b40266f&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 32.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-us/powervault-me5012/me5_series_dg/technical-specifications?guid=guid-4030ebcc-5687-4783-962b-7c968b40266f&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U 12-bay LFF SAN/DAS array; maximum configured weight 32.0 kg (empty chassis 4.8 kg).",
+      "provenance": [
+        {
+          "source_name": "Dell PowerVault ME5 Series Storage System Deployment Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-us/powervault-me5012/me5_series_dg/technical-specifications?guid=guid-4030ebcc-5687-4783-962b-7c968b40266f&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-equallogic-ps6100",
+      "family": "EqualLogic PS6100",
+      "generation": "PS6100",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 44.45,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/ar/dz/ESG-Dell-EqualLogic-PS6100X-and-PS6110X-Spec-Sheet1.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "4U EqualLogic PS6100; dimensions marked UNVERIFIED pending exact 4U PS6100 (non-PS6100X) official datasheet.",
+      "provenance": [
+        {
+          "source_name": "Dell EqualLogic PS6100 Series Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Shared-Content_data-Sheets_Documents/ar/dz/ESG-Dell-EqualLogic-PS6100X-and-PS6110X-Spec-Sheet1.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-sc7020",
+      "family": "Compellent SC",
+      "generation": "SC Series",
+      "fidelity_tier": "T1",
+      "dimensions_mm": {
+        "height_mm": 133.4,
+        "width_mm": 445.0,
+        "depth_mm": 782.7,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/storage-sc7020/sc7020-om/technical-specifications?guid=guid-97e1f891-df6d-4292-8636-94fc11fe0bb1&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 45.0,
+        "status": "verified"
+      },
+      "notes": "3U Dell Storage Compellent SC7020 array (max weight 45 kg; empty ~35 kg).",
+      "provenance": [
+        {
+          "source_name": "Dell Storage SC7020 Owner's Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/storage-sc7020/sc7020-om/technical-specifications?guid=guid-97e1f891-df6d-4292-8636-94fc11fe0bb1&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "family",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-unity-xt-380",
+      "family": "Unity XT",
+      "generation": "Unity XT",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 86.4,
+        "width_mm": 444.5,
+        "depth_mm": 685.8,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-lk/unity-380/unity_p_unity_platforms_hardware_information_specs/dimensions-and-weights?guid=guid-a14ee2b7-13d5-4e86-9b95-f25c3909100b&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-lk/unity-380/unity_p_unity_platforms_hardware_information_specs/dimensions-and-weights?guid=guid-a14ee2b7-13d5-4e86-9b95-f25c3909100b&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "2U Unity XT 380 Disk Processor Enclosure (DPE); max configured weight ~24.6-29.8 kg.",
+      "provenance": [
+        {
+          "source_name": "Dell EMC Unity XT Hardware Information Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-lk/unity-380/unity_p_unity_platforms_hardware_information_specs/dimensions-and-weights?guid=guid-a14ee2b7-13d5-4e86-9b95-f25c3909100b&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-powerswitch-s5248f-on",
+      "family": "PowerSwitch S5200F-ON",
+      "generation": "S5200-ON",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.6,
+        "width_mm": 434.0,
+        "depth_mm": 460.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-ug/networking-s5248f-on/s5200f-on_setup_pub/chassis-physical-design?guid=guid-f62c9503-379d-4471-8c99-8376b5701b78&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-ug/networking-s5248f-on/s5200f-on_setup_pub/chassis-physical-design?guid=guid-f62c9503-379d-4471-8c99-8376b5701b78&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 48x25GbE + 4x100GbE + 2x200GbE open networking switch; weight 9.7 kg with factory PSUs and fans.",
+      "provenance": [
+        {
+          "source_name": "Dell PowerSwitch S5200F-ON Installation Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-ug/networking-s5248f-on/s5200f-on_setup_pub/chassis-physical-design?guid=guid-f62c9503-379d-4471-8c99-8376b5701b78&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dell-powerswitch-s4148f-on",
+      "family": "PowerSwitch S4100F-ON",
+      "generation": "S4100-ON",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 43.5,
+        "width_mm": 434.0,
+        "depth_mm": 460.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/networking-s4128f-on,networking-s4148f-on/s4100f-on-install-pub/chassis-physical-design?guid=guid-a61983c2-143e-48e7-adb0-017d4d89aa40&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.14,
+        "status": "verified"
+      },
+      "notes": "1U 48x10GbE SFP+ open networking switch; weight 9.14 kg with 2 AC PSUs.",
+      "provenance": [
+        {
+          "source_name": "Dell EMC PowerSwitch S4100-ON Installation Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-us/networking-s4128f-on,networking-s4148f-on/s4100f-on-install-pub/chassis-physical-design?guid=guid-a61983c2-143e-48e7-adb0-017d4d89aa40&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "generation",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_devices": [
+    {
+      "slug": "dell-poweredge-xe9680",
+      "manufacturer": "Dell",
+      "model": "PowerEdge XE9680",
+      "part_number": null,
+      "family": "PowerEdge XE",
+      "generation": "16G",
+      "category": "server",
+      "u_height": 6.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 263.2,
+        "width_mm": 482.0,
+        "depth_mm": 995.0,
+        "depth_with_bezel_mm": 1008.77,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/csdocuments/Merchandizing_Docs/ja/jp/poweredge-xe9680-spec-sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 107.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/csdocuments/Merchandizing_Docs/ja/jp/poweredge-xe9680-spec-sheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://i.dell.com/sites/csdocuments/Merchandizing_Docs/ja/jp/poweredge-xe9680-spec-sheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge XE9680 Spec Sheet PDF",
+          "source_url": "https://i.dell.com/sites/csdocuments/Merchandizing_Docs/ja/jp/poweredge-xe9680-spec-sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation"
+          ]
+        }
+      ],
+      "notes": "6U 8x GPU flagship AI server; base spec weight 107.0 kg (fully populated configurations up to 114.05 kg)."
+    },
+    {
+      "slug": "dell-poweredge-r860",
+      "manufacturer": "Dell",
+      "model": "PowerEdge R860",
+      "part_number": null,
+      "family": "PowerEdge R",
+      "generation": "16G",
+      "category": "server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 86.8,
+        "width_mm": 482.0,
+        "depth_mm": 869.2,
+        "depth_with_bezel_mm": 883.2,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r860/r860_ism_pub/chassis-weight?guid=guid-1e684128-39df-44e0-94a7-10b280150e79&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 42.97,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r860/r860_ism_pub/chassis-weight?guid=guid-1e684128-39df-44e0-94a7-10b280150e79&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r860/r860_ism_pub/chassis-weight?guid=guid-1e684128-39df-44e0-94a7-10b280150e79&lang=en-us",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R860 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r860/r860_ism_pub/chassis-weight?guid=guid-1e684128-39df-44e0-94a7-10b280150e79&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle",
+            "generation"
+          ]
+        }
+      ],
+      "notes": "2U 4-socket 16G rack server; max configured weight 42.97 kg (min 13.09 kg)."
+    },
+    {
+      "slug": "dell-poweredge-r960",
+      "manufacturer": "Dell",
+      "model": "PowerEdge R960",
+      "part_number": null,
+      "family": "PowerEdge R",
+      "generation": "16G",
+      "category": "server",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 174.3,
+        "width_mm": 482.0,
+        "depth_mm": 869.2,
+        "depth_with_bezel_mm": 883.2,
+        "status": "verified",
+        "source_url": "https://www.dell.com/en-au/shop/ipovw/poweredge-r960",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 60.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/en-au/shop/ipovw/poweredge-r960",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.dell.com/en-au/shop/ipovw/poweredge-r960",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge R960 Product Specifications",
+          "source_url": "https://www.dell.com/en-au/shop/ipovw/poweredge-r960",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "lifecycle",
+            "generation"
+          ]
+        },
+        {
+          "source_name": "Dell PowerEdge R960 Installation and Service Manual",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-r960/per960_ism_pub/system-weight?guid=guid-b69fb0c7-2db2-406e-a235-b585061c2f0b&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 4-socket 16G rack server; max configured weight 60.2 kg."
+    },
+    {
+      "slug": "dell-poweredge-mx760c",
+      "manufacturer": "Dell",
+      "model": "PowerEdge MX760c",
+      "part_number": null,
+      "family": "PowerEdge MX",
+      "generation": "16G",
+      "category": "blade_server",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": "child",
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 51.0,
+        "width_mm": 257.0,
+        "depth_mm": 622.35,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-km/poweredge-mx760c/pemx760c_ism_pub/sled-dimensions?guid=guid-2a22dd81-85fc-4555-b220-3f200a0e3068&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 8.59,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-km/poweredge-mx760c/pemx760c_ism_pub/sled-dimensions?guid=guid-2a22dd81-85fc-4555-b220-3f200a0e3068&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.dell.com/support/manuals/en-km/poweredge-mx760c/pemx760c_ism_pub/sled-dimensions?guid=guid-2a22dd81-85fc-4555-b220-3f200a0e3068&lang=en-us",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerEdge MX760c Installation and Service Manual (Dimensions)",
+          "source_url": "https://www.dell.com/support/manuals/en-km/poweredge-mx760c/pemx760c_ism_pub/sled-dimensions?guid=guid-2a22dd81-85fc-4555-b220-3f200a0e3068&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "dimensions_mm",
+            "lifecycle",
+            "generation"
+          ]
+        },
+        {
+          "source_name": "Dell PowerEdge MX760c Installation and Service Manual (Weight)",
+          "source_url": "https://www.dell.com/support/manuals/en-us/poweredge-mx760c/pemx760c_ism_pub/sled-weight?guid=guid-7645da4e-e6d3-4a69-98e7-efddc5fb8aa0&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Single-width 16G compute sled for PowerEdge MX7000; depth 622.35 mm for 2.5\" drive sled (631.77 mm for 8x E3.S sled); max weight 8.59 kg."
+    },
+    {
+      "slug": "dell-powerstore-500t",
+      "manufacturer": "Dell",
+      "model": "PowerStore 500T",
+      "part_number": null,
+      "family": "PowerStore",
+      "generation": "PowerStore T",
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 86.4,
+        "width_mm": 444.5,
+        "depth_mm": 795.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-ie/powerstore-500t/pwrstr-500t-hwg/dimensions-and-weight-for-the-powerstore-500t?guid=guid-26b12e70-94cd-430d-8418-1998aa4edd40&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 37.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-ie/powerstore-500t/pwrstr-500t-hwg/dimensions-and-weight-for-the-powerstore-500t?guid=guid-26b12e70-94cd-430d-8418-1998aa4edd40&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.dell.com/support/manuals/en-ie/powerstore-500t/pwrstr-500t-hwg/dimensions-and-weight-for-the-powerstore-500t?guid=guid-26b12e70-94cd-430d-8418-1998aa4edd40&lang=en-us",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerStore 500T Hardware Information Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-ie/powerstore-500t/pwrstr-500t-hwg/dimensions-and-weight-for-the-powerstore-500t?guid=guid-26b12e70-94cd-430d-8418-1998aa4edd40&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "2U NVMe unified all-flash base enclosure; fully loaded weight 37.4 kg (excluding rails)."
+    },
+    {
+      "slug": "dell-powerswitch-z9432f-on",
+      "manufacturer": "Dell",
+      "model": "PowerSwitch Z9432F-ON",
+      "part_number": null,
+      "family": "PowerSwitch Z9400-ON",
+      "generation": "Z9400-ON",
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 438.5,
+        "depth_mm": 550.0,
+        "status": "verified",
+        "source_url": "https://www.dell.com/support/manuals/en-us/networking-z9432f-on/z9432f-on_install_pub/chassis-physical-design?guid=guid-265ee232-410b-45ff-946c-2613ad1b7141&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 11.78,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://www.dell.com/support/manuals/en-us/networking-z9432f-on/z9432f-on_install_pub/chassis-physical-design?guid=guid-265ee232-410b-45ff-946c-2613ad1b7141&lang=en-us",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://www.dell.com/support/manuals/en-us/networking-z9432f-on/z9432f-on_install_pub/chassis-physical-design?guid=guid-265ee232-410b-45ff-946c-2613ad1b7141&lang=en-us",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell PowerSwitch Z9432F-ON Installation Guide",
+          "source_url": "https://www.dell.com/support/manuals/en-us/networking-z9432f-on/z9432f-on_install_pub/chassis-physical-design?guid=guid-265ee232-410b-45ff-946c-2613ad1b7141&lang=en-us",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U 32x400GbE QSFP56-DD spine/leaf switch; weight 11.78 kg with 2 PSUs and 7 fan trays."
+    },
+    {
+      "slug": "dell-force10-s4810",
+      "manufacturer": "Dell",
+      "model": "Force10 S4810",
+      "part_number": null,
+      "family": "Force10 S-Series",
+      "generation": "Force10",
+      "category": "switch",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 440.0,
+        "depth_mm": 425.0,
+        "status": "verified",
+        "source_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/dell_force10_s4810p_us.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "eol",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/dell_force10_s4810p_us.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T1",
+      "components": {},
+      "component_counts": {},
+      "pilot_item": false,
+      "source_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/dell_force10_s4810p_us.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Dell Force10 S4810P Regulatory Compliance & Environmental Datasheet PDF",
+          "source_url": "https://i.dell.com/sites/doccontent/shared-content/solutions/en/Documents/dell_force10_s4810p_us.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "lifecycle",
+            "generation"
+          ]
+        }
+      ],
+      "notes": "1U legacy Force10 48x10GbE SFP+ + 4x40GbE QSFP+ switch."
+    }
+  ]
+}

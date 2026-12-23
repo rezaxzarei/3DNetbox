@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://3dnetbox.local/schemas/scene_v1.json",
+  "title": "3DNetbox Scene v1 Contract",
+  "type": "object",
+  "required": ["schema_version", "scope"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "scope": { "enum": ["rack", "room", "site", "location", "device", "cable"] }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "scope": { "const": "rack" },
+        "rack": {
+          "type": "object",
+          "required": ["id", "name", "dimensions_mm", "summary"],
+          "properties": {
+            "id": { "type": "integer" },
+            "name": { "type": "string" },
+            "dimensions_mm": {
+              "type": "object",
+              "required": ["u_height", "width_mm", "height_mm", "depth_mm"]
+            },
+            "summary": {
+              "type": "object",
+              "required": ["visible_device_count", "used_u", "u_utilization_pct", "visible_cable_count"]
+            }
+          }
+        },
+        "devices": { "type": "array" },
+        "cables": { "type": "array" }
+      },
+      "required": ["rack", "devices", "cables"]
+    },
+    {
+      "properties": {
+        "scope": { "const": "room" },
+        "room": {
+          "type": "object",
+          "required": ["id", "name", "width_mm", "depth_mm", "ceiling_height_mm"]
+        },
+        "racks": { "type": "array" },
+        "devices": { "type": "array" },
+        "cables": { "type": "array" },
+        "facility_objects": { "type": "array" }
+      },
+      "required": ["room", "racks"]
+    },
+    {
+      "properties": {
+        "scope": { "const": "site" },
+        "site": { "type": "object", "required": ["id", "name", "visible_rack_count"] },
+        "rooms": { "type": "array" }
+      },
+      "required": ["site", "rooms"]
+    },
+    {
+      "properties": {
+        "scope": { "const": "location" },
+        "location": { "type": "object", "required": ["id", "name", "visible_rack_count"] },
+        "rooms": { "type": "array" }
+      },
+      "required": ["location", "rooms"]
+    },
+    {
+      "properties": {
+        "scope": { "const": "device" },
+        "device": { "type": "object", "required": ["id", "name", "match"] }
+      },
+      "required": ["device"]
+    },
+    {
+      "properties": {
+        "scope": { "const": "cable" },
+        "hop_count": { "type": "integer", "minimum": 0 },
+        "redacted_hop_count": { "type": "integer", "minimum": 0 },
+        "hops": { "type": "array" }
+      },
+      "required": ["hop_count", "redacted_hop_count", "hops"]
+    }
+  ]
+}

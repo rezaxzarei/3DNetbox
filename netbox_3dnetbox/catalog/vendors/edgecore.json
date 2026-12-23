@@ -1,0 +1,5636 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Edgecore",
+  "vendor_slug": "edgecore",
+  "aliases": [
+    "Edgecore Networks",
+    "Accton"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Edgecore"
+    }
+  ],
+  "known_gaps": [
+    "Additional OCP/SONiC whitebox switches require datasheet expansion."
+  ],
+  "devices": [
+    {
+      "slug": "edgecore-5812-54x-o-ac-b",
+      "manufacturer": "Edgecore",
+      "model": "5812-54X-O-AC-B",
+      "part_number": "5812-54X-O-AC-B",
+      "family": "5812-54X-O-AC-B",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "swp1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp33",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp34",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp35",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp36",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp37",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp38",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp39",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp40",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp41",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp42",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp43",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp44",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp45",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp46",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp47",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp48",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "swp49",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "swp50",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "swp51",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "swp52",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "swp53",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "swp54",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 750
+          },
+          {
+            "name": "PS2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 750
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5812-54X-O-AC-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5812-54X-O-AC-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5bc3244d8976bd7dba440dbcd5230d629e738cf0915d823608f300ba35d433f9",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-5912-54x-o-ac-f",
+      "manufacturer": "Edgecore",
+      "model": "5912-54X-O-AC-F",
+      "part_number": "5912-54X-O-AC-F",
+      "family": "5912-54X-O-AC-F",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "xe1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe33",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe34",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe35",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe36",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe37",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe38",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe39",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe40",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe41",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe42",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe43",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe44",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe45",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe46",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe47",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe48",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 337
+          },
+          {
+            "name": "PS2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 337
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5912-54X-O-AC-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5912-54X-O-AC-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "280cb008e1335025b821fa3ebe099a709e7ac11f9d3a2099c27577ab613e82c7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-5912-54xm-o-ac-f",
+      "manufacturer": "Edgecore",
+      "model": "5912-54XM-O-AC-F",
+      "part_number": "5912-54XM-O-AC-F",
+      "family": "5912-54XM-O-AC-F",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "xe1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe33",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe34",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe35",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe36",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe37",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe38",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe39",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe40",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe41",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe42",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe43",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe44",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe45",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe46",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe47",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe48",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 750
+          },
+          {
+            "name": "PS2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 750
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 1,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5912-54XM-O-AC-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/5912-54XM-O-AC-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "730a97b10d73a8b12989429b2f5bab4e17ebb94a36e5346382c0b5e98f49f4ae",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-7726-32x-o",
+      "manufacturer": "Edgecore",
+      "model": "7726-32X-O",
+      "part_number": "FP3ZZ7632xxxx",
+      "family": "7726-32X-O",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "eth1",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "eth2",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "Ethernet0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet4",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet8",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet12",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet16",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet20",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet24",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet28",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet32",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet36",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet40",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet44",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet48",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet56",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet60",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet64",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet68",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet72",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet76",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet80",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet84",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet88",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet92",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet96",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet100",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet104",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet108",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet112",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet116",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet120",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "Ethernet124",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 35,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/7726-32X-O.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/7726-32X-O.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "61b0285d388d474027932f85704c12fc4e0a48b7c6e5d42606acce0064fc79ab",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as4625-54t-o-ac-b",
+      "manufacturer": "Edgecore",
+      "model": "AS4625-54T-O-AC-B",
+      "part_number": "F0PEC4654xxxx",
+      "family": "AS46",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "rear-to-front",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "ge1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge24",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge25",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge26",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge27",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge28",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge29",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge30",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge31",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge32",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge33",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge34",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge35",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge36",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge37",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge38",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge39",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge40",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge41",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge42",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge43",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge44",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge45",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge46",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge47",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge48",
+            "type": "1000base-t"
+          },
+          {
+            "name": "xe49",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe50",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe51",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe52",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe53",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe54",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS4625-54T-O-AC-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS4625-54T-O-AC-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "06afdaff97f9d8479f32241452dc0724a7b46e6c35b17fabb04225ef79db0d29",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as4625-54t-o-ac-f",
+      "manufacturer": "Edgecore",
+      "model": "AS4625-54T-O-AC-F",
+      "part_number": "F0PEC4654xxxx",
+      "family": "AS46",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "ge1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge24",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge25",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge26",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge27",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge28",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge29",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge30",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge31",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge32",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge33",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge34",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge35",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge36",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge37",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge38",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge39",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge40",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge41",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge42",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge43",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge44",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge45",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge46",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge47",
+            "type": "1000base-t"
+          },
+          {
+            "name": "ge48",
+            "type": "1000base-t"
+          },
+          {
+            "name": "xe49",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe50",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe51",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe52",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe53",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "xe54",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS4625-54T-O-AC-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS4625-54T-O-AC-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3fe950cd4ca044bfef628bc63e367dfc5feaea96e2d4947a80119546489c1848",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as5712-54x",
+      "manufacturer": "Edgecore",
+      "model": "AS5712-54X",
+      "part_number": null,
+      "family": "AS57",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "33",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "34",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "35",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "36",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "37",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "38",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "39",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "40",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "41",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "42",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "43",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "44",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "45",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "46",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "47",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "48",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "49",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "50",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "51",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "52",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "53",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "54",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB",
+            "type": "usb-a",
+            "description": "USB port for storage devices"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "2"
+          },
+          {
+            "name": "FAN 1",
+            "position": "1"
+          },
+          {
+            "name": "FAN 2",
+            "position": "2"
+          },
+          {
+            "name": "FAN 3",
+            "position": "3"
+          },
+          {
+            "name": "FAN 4",
+            "position": "4"
+          },
+          {
+            "name": "FAN 5",
+            "position": "5"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 2,
+        "module_bays": 7
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS5712-54X.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS5712-54X.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8d43de51c798d1473287638227bbb9dcdabb1682241a828ac3883b425eefe0da",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as5916-54xl",
+      "manufacturer": "Edgecore",
+      "model": "AS5916-54XL",
+      "part_number": "AS5916-54XL",
+      "family": "AS59",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "28",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "29",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "30",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "31",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "32",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "33",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "34",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "35",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "36",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "37",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "38",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "39",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "40",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "41",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "42",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "43",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "44",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "45",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "46",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "47",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "48",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB",
+            "type": "usb-a",
+            "description": "USB port for storage devices"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU 1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU 2",
+            "position": "PSU2"
+          },
+          {
+            "name": "FAN 1",
+            "position": "FAN1"
+          },
+          {
+            "name": "FAN 2",
+            "position": "FAN2"
+          },
+          {
+            "name": "FAN 3",
+            "position": "FAN3"
+          },
+          {
+            "name": "FAN 4",
+            "position": "FAN4"
+          },
+          {
+            "name": "FAN 5",
+            "position": "FAN5"
+          },
+          {
+            "name": "FAN 6",
+            "position": "FAN6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 55,
+        "console_ports": 2,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS5916-54XL.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS5916-54XL.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc99a9a1246567938a2eb8130ace3d439707b9d169db6081ccfb0d1efa7cbcea",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as7326-56x-o-48v-b",
+      "manufacturer": "Edgecore",
+      "model": "AS7326-56X-O-48V-B",
+      "part_number": "FP4ZZ7656013A",
+      "family": "AS73",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "rear-to-front",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 10.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe57",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe58",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe4",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe5",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe6",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe7",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe8",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe9",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe10",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe11",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe12",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe13",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe14",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe15",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe16",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe17",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe18",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe19",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe20",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe21",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe22",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe23",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe32",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe33",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe34",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe35",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe36",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe37",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe38",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe39",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe40",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe41",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe42",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe43",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe44",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe45",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe46",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe47",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe48",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce55",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce56",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PS1",
+            "position": "1"
+          },
+          {
+            "name": "PS2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan Module Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 3",
+            "position": "3"
+          },
+          {
+            "name": "Fan Module Slot 4",
+            "position": "4"
+          },
+          {
+            "name": "Fan Module Slot 5",
+            "position": "5"
+          },
+          {
+            "name": "Fan Module Slot 6",
+            "position": "6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 59,
+        "console_ports": 1,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-48V-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-48V-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0d7e15e458e1f2bbd73240611885a6c465afdb16b0b1b90fe088303632bbbe23",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as7326-56x-o-48v-f",
+      "manufacturer": "Edgecore",
+      "model": "AS7326-56X-O-48V-F",
+      "part_number": "FP4ZZ7656011A",
+      "family": "AS73",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 10.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe57",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe58",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe4",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe5",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe6",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe7",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe8",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe9",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe10",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe11",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe12",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe13",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe14",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe15",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe16",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe17",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe18",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe19",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe20",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe21",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe22",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe23",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe32",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe33",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe34",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe35",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe36",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe37",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe38",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe39",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe40",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe41",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe42",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe43",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe44",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe45",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe46",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe47",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe48",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce55",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce56",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PS1",
+            "position": "1"
+          },
+          {
+            "name": "PS2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan Module Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 3",
+            "position": "3"
+          },
+          {
+            "name": "Fan Module Slot 4",
+            "position": "4"
+          },
+          {
+            "name": "Fan Module Slot 5",
+            "position": "5"
+          },
+          {
+            "name": "Fan Module Slot 6",
+            "position": "6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 59,
+        "console_ports": 1,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-48V-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-48V-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b3b927e5e4cf40d4ac05a57daeced5d183eab5cc0f96f4479cfaaffafaf5a95d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as7326-56x-o-ac-b",
+      "manufacturer": "Edgecore",
+      "model": "AS7326-56X-O-AC-B",
+      "part_number": "FP4ZZ7656xxxx",
+      "family": "AS73",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "rear-to-front",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 10.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe57",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe58",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe4",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe5",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe6",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe7",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe8",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe9",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe10",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe11",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe12",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe13",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe14",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe15",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe16",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe17",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe18",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe19",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe20",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe21",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe22",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe23",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe32",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe33",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe34",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe35",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe36",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe37",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe38",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe39",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe40",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe41",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe42",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe43",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe44",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe45",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe46",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe47",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe48",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce55",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce56",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PS1",
+            "position": "1"
+          },
+          {
+            "name": "PS2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan Module Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 3",
+            "position": "3"
+          },
+          {
+            "name": "Fan Module Slot 4",
+            "position": "4"
+          },
+          {
+            "name": "Fan Module Slot 5",
+            "position": "5"
+          },
+          {
+            "name": "Fan Module Slot 6",
+            "position": "6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 59,
+        "console_ports": 1,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-AC-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-AC-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b04ac4b5901702fd268dc1de6dde1ff8daf3c4c673efe96add46507f254e99d3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-as7326-56x-o-ac-f",
+      "manufacturer": "Edgecore",
+      "model": "AS7326-56X-O-AC-F",
+      "part_number": "FP4ZZ7656xxxx",
+      "family": "AS73",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 10.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth0",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe57",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe58",
+            "type": "10gbase-x-sfpp",
+            "mgmt_only": true
+          },
+          {
+            "name": "xe1",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe2",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe3",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe4",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe5",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe6",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe7",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe8",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe9",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe10",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe11",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe12",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe13",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe14",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe15",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe16",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe17",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe18",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe19",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe20",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe21",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe22",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe23",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe24",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe25",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe26",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe27",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe28",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe29",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe30",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe31",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe32",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe33",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe34",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe35",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe36",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe37",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe38",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe39",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe40",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe41",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe42",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe43",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe44",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe45",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe46",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe47",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "xe48",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "ce49",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce50",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce51",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce52",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce53",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce54",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce55",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "ce56",
+            "type": "100gbase-x-qsfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PS1",
+            "position": "1"
+          },
+          {
+            "name": "PS2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 1",
+            "position": "1"
+          },
+          {
+            "name": "Fan Module Slot 2",
+            "position": "2"
+          },
+          {
+            "name": "Fan Module Slot 3",
+            "position": "3"
+          },
+          {
+            "name": "Fan Module Slot 4",
+            "position": "4"
+          },
+          {
+            "name": "Fan Module Slot 5",
+            "position": "5"
+          },
+          {
+            "name": "Fan Module Slot 6",
+            "position": "6"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 59,
+        "console_ports": 1,
+        "module_bays": 8
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-AC-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/AS7326-56X-O-AC-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b33073b555453d9d192d339dab536dc5508e29a039ef8c5d1941b382db157430",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ecs2000-10p",
+      "manufacturer": "Edgecore",
+      "model": "ECS2000-10P",
+      "part_number": null,
+      "family": "ECS20",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "2",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "3",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "4",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "5",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "6",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "7",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "8",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "10",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 100
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS2000-10P.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS2000-10P.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "95cc6008749ee0c2ccbe315744f33ece343be0eb626e5c139dbd5105175305cd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ecs4100-12t",
+      "manufacturer": "Edgecore",
+      "model": "ECS4100-12T",
+      "part_number": "ECS4100-12T",
+      "family": "ECS41",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "eth1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "eth9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "eth10",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "eth11",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "eth12",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 25
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 12,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4100-12T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4100-12T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "28b8a8d8c0123287ff6221a94272acba62af45d7373edd209753ab7960d171e3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ecs4210-28t",
+      "manufacturer": "Edgecore",
+      "model": "ECS4210-28T",
+      "part_number": "ECS4210-28T",
+      "family": "ECS42",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth 1/1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/24",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/25",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/26",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/27",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/28",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 17
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 28,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4210-28T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4210-28T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0d96b49e4a4958bbc73661d56e0cf2e37a74e48b057c4f73150654ad03ecc417",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ecs4510-28f",
+      "manufacturer": "Edgecore",
+      "model": "ECS4510-28F",
+      "part_number": "ECS4510-28F",
+      "family": "ECS45",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth 1/1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/3",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/4",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/5",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/6",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/7",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/8",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/10",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/11",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/12",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/13",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/14",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/15",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/16",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/17",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/18",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/19",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/20",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/21",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/22",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Eth 1/23",
+            "type": "1000base-t",
+            "description": "RJ-45/SFP Combo"
+          },
+          {
+            "name": "Eth 1/24",
+            "type": "1000base-t",
+            "description": "RJ-45/SFP Combo"
+          },
+          {
+            "name": "Eth 1/25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/28",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB",
+            "type": "usb-a"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 50
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 28,
+        "console_ports": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4510-28F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4510-28F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fc1661349c2e49be7d6cfbb391feacc5ee47a7f46239cb746b520241396c0fd3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ecs4510-28t",
+      "manufacturer": "Edgecore",
+      "model": "ECS4510-28T",
+      "part_number": "ECS4510-28T",
+      "family": "ECS45",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 3.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth 1/1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/11",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/12",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/13",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/14",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/15",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/16",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/17",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/18",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/19",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/20",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/21",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/22",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/23",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/24",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/25",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/26",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/27",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Eth 1/28",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 28,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4510-28T.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ECS4510-28T.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "11bfb00418e92c781d0dcf0f761ffe05005644f5fa85fdce78d48a51b8c1436a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-es3510ma",
+      "manufacturer": "Edgecore",
+      "model": "ES3510MA",
+      "part_number": null,
+      "family": "ES35",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.72,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "ethernet 1/1",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/2",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/3",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/4",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/5",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/6",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/7",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/8",
+            "type": "100base-tx"
+          },
+          {
+            "name": "ethernet 1/9",
+            "type": "1000base-t",
+            "description": "Combo port (RJ-45/SFP)"
+          },
+          {
+            "name": "ethernet 1/10",
+            "type": "1000base-t",
+            "description": "Combo port (RJ-45/SFP)"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 32,
+            "description": "100 to 240 VAC, 50 to 60 Hz"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ES3510MA.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ES3510MA.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "375bf0e10fc4d2f21836380f388b903f749a81b9f74e50a3a81e5656156edbc2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-es3528mv2",
+      "manufacturer": "Edgecore",
+      "model": "ES3528MV2",
+      "part_number": "ES3528MV2",
+      "family": "ES35",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Eth 1/1",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/2",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/3",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/4",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/5",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/6",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/7",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/8",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/9",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/10",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/11",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/12",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/13",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/14",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/15",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/16",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/17",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/18",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/19",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/20",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/21",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/22",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/23",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/24",
+            "type": "100base-tx"
+          },
+          {
+            "name": "Eth 1/25",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/26",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/27",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Eth 1/28",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "de-9"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 15
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 28,
+        "console_ports": 1,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ES3528MV2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Edgecore/ES3528MV2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6108bc534f1e94d2c621ba20018524ced0f380b189708c442031831541c9eb1d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "edgecore-fan-1u-1x1i-b",
+      "manufacturer": "Edgecore",
+      "model": "FAN-1U-1x1I-B",
+      "part_number": "F0TZZ7656001A",
+      "module_class": "fan_tray",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/FAN-1U-1x1I-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/FAN-1U-1x1I-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "02b9aada924ff65e5cfa14ff012719a23d38cb883cca5f1e6bad5e1d61335402",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-fan-1u-1x1i-f",
+      "manufacturer": "Edgecore",
+      "model": "FAN-1U-1x1I-F",
+      "part_number": "F0TZZ7656000A",
+      "module_class": "fan_tray",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/FAN-1U-1x1I-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/FAN-1U-1x1I-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e0445f8b96a712daddbeb8937b0173554cb279c69533abc0a005cd8cc006aa52",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-psu-12v-400-1",
+      "manufacturer": "Edgecore",
+      "model": "PSU-12V-400-1",
+      "part_number": "PSU-12V-400-1",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "dc-terminal",
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-12V-400-1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-12V-400-1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bc2359a14b98f0a1e7db5734d22820795c1b0099cfa31d7f835f65af71d6b686",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-psu-48v-400-b",
+      "manufacturer": "Edgecore",
+      "model": "PSU-48V-400-B",
+      "part_number": "PSU-48V-400-B",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": "rear-to-front",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "dc-terminal",
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-48V-400-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-48V-400-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "802a661fa62bfdce32bfe03b4af290b722183efb1317de32f8eeb93f85b26ef9",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-psu-48v-400-f",
+      "manufacturer": "Edgecore",
+      "model": "PSU-48V-400-F",
+      "part_number": "PSU-48V-400-F",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "dc-terminal",
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-48V-400-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-48V-400-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4cd184d918ea4502ee44912500461747231e540548669056d643e4e35b0a1e49",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-psu-ac-400-b",
+      "manufacturer": "Edgecore",
+      "model": "PSU-AC-400-B",
+      "part_number": "PSU-AC-400-B",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": "rear-to-front",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-AC-400-B.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-AC-400-B.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a82a658cfd721e4911cc93f316ed154e7376beac9e0661d41e4571a5ec101500",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-psu-ac-400-f",
+      "manufacturer": "Edgecore",
+      "model": "PSU-AC-400-F",
+      "part_number": "PSU-AC-400-F",
+      "module_class": "psu",
+      "profile": "Power supply",
+      "module_bay_types": [],
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-AC-400-F.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/PSU-AC-400-F.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "307b8f1214f4721617dfcacf180da9ff3bf51f326ec2500d40d32ad283d3d0a7",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-upd1501sa-1179g",
+      "manufacturer": "Edgecore",
+      "model": "UPD1501SA-1179G",
+      "part_number": "F0TEC4654014A-C",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 150
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/UPD1501SA-1179G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/UPD1501SA-1179G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ebf574834e65f4e54506f3d822692a150397688ded5a62751930e2e7f759090c",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-upd1501sa-1279g",
+      "manufacturer": "Edgecore",
+      "model": "UPD1501SA-1279G",
+      "part_number": "F0TEC4654013A-C",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 150
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/UPD1501SA-1279G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/UPD1501SA-1279G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "30efc7b0622d13e217506bcef7a4f3ec9a1898c645bc80c5d801af6728f5c82f",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ym-2651y-b01r",
+      "manufacturer": "Edgecore",
+      "model": "YM-2651Y B01R",
+      "part_number": "F0TZZ5654019A",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 650
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/YM-2651Y-B01R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/YM-2651Y-B01R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ce3320a33d91cefe5154399125633649420fc97a096a70eca759fed75cfd86ec",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "edgecore-ym-2651y-c01r",
+      "manufacturer": "Edgecore",
+      "model": "YM-2651Y C01R",
+      "part_number": "F0TZZ5654020A",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU {module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 650
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/YM-2651Y-C01R.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Edgecore/YM-2651Y-C01R.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e304e59bbc7a4fdaa83439757d391e658d3f221800652e9a132e748d26150005",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

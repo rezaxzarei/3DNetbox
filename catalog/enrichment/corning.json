@@ -1,0 +1,208 @@
+{
+  "sources_checked": [
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-01U 1U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-01U dimensions (44 x 432 x 561 mm) and weight (5.4 kg)."
+    },
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-02U 2U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-02U dimensions (88 x 432 x 561 mm) and weight (8.6 kg)."
+    },
+    {
+      "name": "Corning Optical Communications eCatalog — EDGE-04U 4U Housing",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified EDGE-04U dimensions (177 x 432 x 561 mm) and weight (14.5 kg)."
+    },
+    {
+      "name": "Corning EDGE Solutions Family Specification (LAN-2267-AEN)",
+      "url": "https://www.corning.com/catalog/coc/documents/solution-specifications/LAN-2267-AEN.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Corning eCatalog — EDGE Module ECM-UM12-05-93Q (OM4 12F LC Duplex to MTP)",
+      "url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified 12 x 92 x 125 mm, OM4 50um multimode, 6x shuttered LC Duplex aqua front to pinned MTP rear."
+    },
+    {
+      "name": "Corning eCatalog — EDGE Module ECM-UM12-04-89G (OS2 12F LC Duplex to MTP)",
+      "url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Verified 12 x 90 x 125 mm, OS2 bend-improved single-mode, 6x shuttered LC Duplex blue front to pinned MTP rear."
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "corning-edge-01u",
+      "pilot_item": true,
+      "fidelity_tier": "T3",
+      "family": "EDGE",
+      "category": "odf_fiber_enclosure",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 5.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Pilot #6. Corning EDGE HD 1U high-density fiber housing (44 x 432 x 561 mm body excluding 19-in mounting ears; 5.4 kg net). Holds up to 8 EDGE modules/panels (96 fibers) on sliding trays.",
+      "provenance": [
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-01U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-01U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "pilot_item", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "corning-edge-02u",
+      "fidelity_tier": "T2",
+      "family": "EDGE",
+      "category": "odf_fiber_enclosure",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 8.6,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Corning EDGE HD 2U high-density fiber housing (88 x 432 x 561 mm body excluding mounting ears; 8.6 kg net). Holds up to 24 EDGE modules/panels (288 fibers).",
+      "provenance": [
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-02U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-02U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "corning-edge-04u",
+      "fidelity_tier": "T2",
+      "family": "EDGE",
+      "category": "odf_fiber_enclosure",
+      "dimensions_mm": {
+        "height_mm": 177.0,
+        "width_mm": 432.0,
+        "depth_mm": 561.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Corning EDGE HD 4U high-density fiber housing (177 x 432 x 561 mm body excluding mounting ears; 14.5 kg net). Holds up to 48 EDGE modules/panels (576 fibers).",
+      "provenance": [
+        {
+          "source_name": "Corning Optical Communications eCatalog (EDGE-04U)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Housings/EDGE%E2%84%A2-Housing/p/EDGE-04U",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "weight", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    }
+  ],
+  "module_updates": [
+    {
+      "slug": "corning-ecm-um-12-05-93q",
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 12.0,
+        "width_mm": 92.0,
+        "depth_mm": 125.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Companion cassette for Pilot #6 EDGE-01U. 12-fiber OM4 50um multimode cassette (12 x 92 x 125 mm), 6x shuttered LC Duplex aqua front to pinned MTP aqua rear.",
+      "provenance": [
+        {
+          "source_name": "Corning eCatalog (ECM-UM12-05-93Q)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/US/en/Fiber-Optic-Hardware/Panels-Modules-and-Cassettes/EDGE%E2%84%A2-Module/p/ECM-UM12-05-93Q",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    },
+    {
+      "slug": "corning-ecm-um-12-04-89g",
+      "fidelity_tier": "T3",
+      "dimensions_mm": {
+        "height_mm": 12.0,
+        "width_mm": 90.0,
+        "depth_mm": 125.0,
+        "status": "verified",
+        "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Companion cassette for Pilot #6 EDGE-01U. 12-fiber OS2 bend-improved single-mode cassette (12 x 90 x 125 mm), 6x shuttered LC Duplex blue front to pinned MTP black rear.",
+      "provenance": [
+        {
+          "source_name": "Corning eCatalog (ECM-UM12-04-89G)",
+          "source_url": "https://ecatalog.corning.com/optical-communications/EMEA/fr/Mat%C3%A9riel-fibre-optique/Tiroirs%2C-modules-et-cassettes/Module-Solutions-EDGE%E2%84%A2/p/ECM-UM12-04-89G",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": ["dimensions_mm", "lifecycle", "fidelity_tier"]
+        }
+      ]
+    }
+  ]
+}

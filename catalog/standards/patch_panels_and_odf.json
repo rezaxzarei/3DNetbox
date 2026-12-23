@@ -1,0 +1,2737 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "patch_panels_and_odf",
+  "retrieved_at": "2026-12-22",
+  "sources_checked": [
+    {
+      "name": "ECIA EIA-310 19-Inch Rack Standard",
+      "url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "notes": "19-inch panel width 482.6 mm, 1U height 44.45 mm, rail mounting pitch 465.1 mm."
+    },
+    {
+      "name": "TIA Structured Cabling Standards",
+      "url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "notes": "ANSI/TIA-568.2-D copper patch panel performance, ANSI/TIA-568.3 fiber hardware, TIA-569 pathways/spaces."
+    },
+    {
+      "name": "ISO/IEC 11801 Generic Cabling Standard",
+      "url": "https://www.iso.org/",
+      "retrieved_at": "2026-12-22",
+      "notes": "Cat5e/6/6A/8, OM1-OM5/OS1-OS2, MDF/IDF/telecom distribution frames."
+    },
+    {
+      "name": "ETSI EN 300 119-3",
+      "url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "notes": "ETSI telecom racks & miscellaneous frames: 600 mm width, 300 mm / 600 mm coordination depths, 2200 mm standard height."
+    },
+    {
+      "name": "Corning EDGE Fiber Hardware",
+      "url": "https://www.corning.com/worldwide/en/products/communication-networks/products/fiber-optic-hardware/edge-mtp-trunks.html",
+      "retrieved_at": "2026-12-22",
+      "notes": "High-density EDGE 12F/24F MTP-to-LC cassette envelope (~90-92 x 12 x 125-176 mm)."
+    },
+    {
+      "name": "IEC 61754 Fiber Connector Standards",
+      "url": "https://webstore.iec.ch/",
+      "retrieved_at": "2026-12-22",
+      "notes": "LC, SC, MPO/MTP adapter interfaces."
+    },
+    {
+      "name": "NetBox v4.7.7 DCIM Choices",
+      "url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+      "retrieved_at": "2026-12-22",
+      "notes": "FrontPort/RearPort PortTypeChoices (8p8c, 110-punch, lc, sc, mpo, bnc, splice)."
+    }
+  ],
+  "entries": [
+    {
+      "id": "patch-copper-cat5e-24p-1u-fixed-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat5e_fixed_flat",
+      "name": "Cat5e 24-Port 1U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat5e",
+        "bandwidth_mhz": 100,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat5e-48p-2u-fixed-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat5e_fixed_flat",
+      "name": "Cat5e 48-Port 2U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat5e",
+        "bandwidth_mhz": 100,
+        "port_count": 48,
+        "u_height": 2,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat5e-24p-1u-keystone-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat5e_keystone_flat",
+      "name": "Cat5e 24-Port 1U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat5e",
+        "bandwidth_mhz": 100,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP or Shielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-24p-1u-fixed-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_fixed_flat",
+      "name": "Cat6 24-Port 1U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-24p-1u-fixed-angled",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_fixed_angled",
+      "name": "Cat6 24-Port 1U High-Density Fixed Punchdown Angled Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "angled",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": true,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-48p-2u-fixed-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_fixed_flat",
+      "name": "Cat6 48-Port 2U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 48,
+        "u_height": 2,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-48p-1u-hd-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_fixed_flat",
+      "name": "Cat6 48-Port 1U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 48,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown_hd",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-24p-1u-keystone-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_keystone_flat",
+      "name": "Cat6 24-Port 1U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "U/UTP or Shielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6-48p-2u-keystone-angled",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6_keystone_angled",
+      "name": "Cat6 48-Port 2U Keystone Angled Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6",
+        "bandwidth_mhz": 250,
+        "port_count": 48,
+        "u_height": 2,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "angled",
+        "shielding": "U/UTP or Shielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": true,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-24p-1u-fixed-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_fixed_flat",
+      "name": "Cat6A 24-Port 1U High-Density Fixed Punchdown Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "110-punch",
+        "termination_style": "fixed_punchdown",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded (F/UTP or S/FTP) / U/UTP",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-24p-1u-keystone-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_keystone_flat",
+      "name": "Cat6A 24-Port 1U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded or Unshielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-24p-1u-keystone-angled",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_keystone_angled",
+      "name": "Cat6A 24-Port 1U Keystone Angled Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "angled",
+        "shielding": "Shielded or Unshielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": true,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-48p-2u-keystone-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_keystone_flat",
+      "name": "Cat6A 48-Port 2U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 48,
+        "u_height": 2,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded or Unshielded",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-48p-1u-hd-keystone-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_keystone_flat",
+      "name": "Cat6A 48-Port 1U High-Density Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 48,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone_hd",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded or Unshielded",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat6a-48p-1u-hd-keystone-angled",
+      "category": "copper_patch_panel",
+      "subcategory": "cat6a_keystone_angled",
+      "name": "Cat6A 48-Port 1U High-Density Keystone Angled Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat6A",
+        "bandwidth_mhz": 500,
+        "port_count": 48,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone_hd",
+        "faceplate_geometry": "angled",
+        "shielding": "Shielded or Unshielded",
+        "high_density": true,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": true,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat8-24p-1u-keystone-shielded-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat8_keystone_flat",
+      "name": "Cat8 24-Port 1U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat8",
+        "bandwidth_mhz": 2000,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded (Class I / Cat8.1)",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat8-24p-1u-keystone-shielded-angled",
+      "category": "copper_patch_panel",
+      "subcategory": "cat8_keystone_angled",
+      "name": "Cat8 24-Port 1U Keystone Angled Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat8",
+        "bandwidth_mhz": 2000,
+        "port_count": 24,
+        "u_height": 1,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "angled",
+        "shielding": "Shielded (Class I / Cat8.1)",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": true,
+        "port_rows": 1,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-copper-cat8-48p-2u-keystone-shielded-flat",
+      "category": "copper_patch_panel",
+      "subcategory": "cat8_keystone_flat",
+      "name": "Cat8 48-Port 2U Keystone Flat Copper Patch Panel",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.2-D / ISO/IEC 11801-1",
+      "fidelity_tier": "T0",
+      "specs": {
+        "category_rating": "Cat8",
+        "bandwidth_mhz": 2000,
+        "port_count": 48,
+        "u_height": 2,
+        "front_port_type": "8p8c",
+        "rear_termination_type": "8p8c",
+        "termination_style": "modular_keystone",
+        "faceplate_geometry": "flat",
+        "shielding": "Shielded (Class I / Cat8.1)",
+        "high_density": false,
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm",
+            "specs.dimensions_mm.rail_mounting_pitch_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.2-D",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.category_rating",
+            "specs.bandwidth_mhz"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "faceplate_hex": "#1F2937",
+        "angled_v_profile": false,
+        "port_rows": 2,
+        "ports_per_row": 24,
+        "has_rear_cable_support_bar": true
+      }
+    },
+    {
+      "id": "patch-fiber-1u-lc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "1u_lc_enclosure",
+      "name": "1U 19-Inch LC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 1,
+        "adapter_family": "LC",
+        "lgx_cassette_slots": 3,
+        "typical_fiber_capacity": "24F-72F (LGX) / up to 144F (HD)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "patch-fiber-1u-sc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "1u_sc_enclosure",
+      "name": "1U 19-Inch SC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "sc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 1,
+        "adapter_family": "SC",
+        "lgx_cassette_slots": 3,
+        "typical_fiber_capacity": "12F-24F (LGX)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "patch-fiber-2u-lc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "2u_lc_enclosure",
+      "name": "2U 19-Inch LC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 2,
+        "adapter_family": "LC",
+        "lgx_cassette_slots": 6,
+        "typical_fiber_capacity": "48F-144F (LGX) / up to 288F (HD)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "patch-fiber-2u-sc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "2u_sc_enclosure",
+      "name": "2U 19-Inch SC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "sc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 2,
+        "adapter_family": "SC",
+        "lgx_cassette_slots": 6,
+        "typical_fiber_capacity": "24F-72F (LGX)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "patch-fiber-4u-lc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "4u_lc_enclosure",
+      "name": "4U 19-Inch LC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 4,
+        "adapter_family": "LC",
+        "lgx_cassette_slots": 12,
+        "typical_fiber_capacity": "96F-288F (LGX) / up to 576F (HD)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 177.8,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "patch-fiber-4u-sc-enclosure",
+      "category": "fiber_patch_panel",
+      "subcategory": "4u_sc_enclosure",
+      "name": "4U 19-Inch SC Rack-Mount Fiber Patch Panel Enclosure",
+      "netbox_type_mapping": "sc",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3 / IEC 61754",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 4,
+        "adapter_family": "SC",
+        "lgx_cassette_slots": 12,
+        "typical_fiber_capacity": "48F-144F (LGX)",
+        "tray_mechanism": "sliding_drawer_or_fixed_with_front_door",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 177.8,
+          "depth_mm": "UNVERIFIED",
+          "rail_mounting_pitch_mm": 465.1,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "specs.dimensions_mm.width_mm",
+            "specs.dimensions_mm.height_mm"
+          ]
+        },
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#111827",
+        "front_door": "tinted_acrylic_or_metal_drop_down"
+      }
+    },
+    {
+      "id": "cassette-lgx-12f-mpo-to-6xlc",
+      "category": "mpo_mtp_cassette",
+      "subcategory": "lgx_12f",
+      "name": "Standard LGX 12F MPO/MTP-to-6x LC Duplex Cassette",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "LGX Footprint / IEC 61754-7-1 / IEC 61754-20 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "fiber_count": 12,
+        "rear_ports": [
+          {
+            "type": "mpo",
+            "count": 1,
+            "positions": 12
+          }
+        ],
+        "front_ports": [
+          {
+            "type": "lc",
+            "duplex_count": 6,
+            "simplex_positions": 12
+          }
+        ],
+        "polarity_options": [
+          "Method A",
+          "Method B",
+          "Method C"
+        ],
+        "mounting_hole_spacing_mm": 118.0,
+        "cassettes_per_1u_19in": 3,
+        "dimensions_mm": {
+          "width_mm": 130.0,
+          "height_mm": 29.0,
+          "depth_mm": "UNVERIFIED",
+          "depth_typical_range_mm": [
+            100.0,
+            130.0
+          ],
+          "status": "partial"
+        }
+      },
+      "source_url": "https://webstore.iec.ch/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 61754-7-1 / IEC 61754-20 & LGX Footprint",
+          "source_url": "https://webstore.iec.ch/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "housing_hex": "#1F2937",
+        "front_adapter_style": "6x_lc_duplex"
+      }
+    },
+    {
+      "id": "cassette-lgx-24f-2xmpo-to-12xlc",
+      "category": "mpo_mtp_cassette",
+      "subcategory": "lgx_24f",
+      "name": "Standard LGX 24F 2x MPO-12 to 12x LC Duplex Cassette",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "LGX Footprint / IEC 61754-7-1 / IEC 61754-20 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "fiber_count": 24,
+        "rear_ports": [
+          {
+            "type": "mpo",
+            "count": 2,
+            "positions_each": 12
+          }
+        ],
+        "front_ports": [
+          {
+            "type": "lc",
+            "duplex_count": 12,
+            "simplex_positions": 24
+          }
+        ],
+        "polarity_options": [
+          "Method A",
+          "Method B",
+          "Method C"
+        ],
+        "mounting_hole_spacing_mm": 118.0,
+        "cassettes_per_1u_19in": 3,
+        "dimensions_mm": {
+          "width_mm": 130.0,
+          "height_mm": 29.0,
+          "depth_mm": "UNVERIFIED",
+          "depth_typical_range_mm": [
+            100.0,
+            130.0
+          ],
+          "status": "partial"
+        }
+      },
+      "source_url": "https://webstore.iec.ch/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 61754-7-1 / IEC 61754-20 & LGX Footprint",
+          "source_url": "https://webstore.iec.ch/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "housing_hex": "#1F2937",
+        "front_adapter_style": "12x_lc_duplex_quad_blocks"
+      }
+    },
+    {
+      "id": "cassette-hd-12f-edge-mtp-to-6xlc",
+      "category": "mpo_mtp_cassette",
+      "subcategory": "hd_12f",
+      "name": "High-Density 12F MTP-to-6x LC Duplex Cassette (Corning EDGE Class)",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "Corning EDGE Modular System / ANSI/TIA-568.3 Type B Universal",
+      "fidelity_tier": "T0",
+      "specs": {
+        "fiber_count": 12,
+        "rear_ports": [
+          {
+            "type": "mpo",
+            "count": 1,
+            "positions": 12
+          }
+        ],
+        "front_ports": [
+          {
+            "type": "lc",
+            "duplex_count": 6,
+            "shuttered": true
+          }
+        ],
+        "polarity": "TIA-568 Type B Universal",
+        "dimensions_mm": {
+          "width_mm": 90.0,
+          "height_mm": 12.0,
+          "depth_mm": "UNVERIFIED",
+          "depth_typical_range_mm": [
+            125.0,
+            176.0
+          ],
+          "status": "partial"
+        }
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-23",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "housing_hex": "#111827",
+        "ultra_low_profile": true
+      }
+    },
+    {
+      "id": "cassette-hd-24f-2xmpo-to-12xlc",
+      "category": "mpo_mtp_cassette",
+      "subcategory": "hd_24f",
+      "name": "High-Density 24F 2x MPO-12 to 12x LC Duplex Cassette",
+      "netbox_type_mapping": "lc",
+      "standard_ref": "ANSI/TIA-568.3 / IEC 61754-7-1 / IEC 61754-20",
+      "fidelity_tier": "T0",
+      "specs": {
+        "fiber_count": 24,
+        "rear_ports": [
+          {
+            "type": "mpo",
+            "count": 2,
+            "positions_each": 12
+          }
+        ],
+        "front_ports": [
+          {
+            "type": "lc",
+            "duplex_count": 12,
+            "simplex_positions": 24
+          }
+        ],
+        "polarity_options": [
+          "Method A",
+          "Method B",
+          "Method B Universal"
+        ],
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "housing_hex": "#111827",
+        "ultra_low_profile": true
+      }
+    },
+    {
+      "id": "odf-19in-eia310-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "odf_19in",
+      "name": "19-Inch Optical Distribution Frame (ODF) Rack",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "19-inch EIA-310",
+        "rail_width_mm": 482.6,
+        "typical_u_heights": [
+          42,
+          45,
+          47
+        ],
+        "access_mode": "front_and_rear_or_front_only",
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        },
+        "features": [
+          "integrated fiber bend-radius mandrels",
+          "vertical cable troughs",
+          "modular 1U-4U splice/patch subracks"
+        ]
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310 / ANSI/TIA-568.3",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#D1D5DB",
+        "mandrel_color_hex": "#EAB308"
+      }
+    },
+    {
+      "id": "odf-etsi-300mm-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "odf_etsi_300mm",
+      "name": "ETSI 300mm-Deep Optical Distribution Frame (ODF)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "ETSI 21-inch (500 mm pitch) / 19-inch adapter rails",
+        "access_mode": "front_access_only (suitable for wall-flush or back-to-back rows)",
+        "dimensions_mm": {
+          "width_mm": 600.0,
+          "height_mm": 2200.0,
+          "depth_mm": 300.0,
+          "adjustable_feet_min_mm": 25.0,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs.dimensions_mm"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#E5E7EB",
+        "depth_profile": "shallow_300mm"
+      }
+    },
+    {
+      "id": "odf-etsi-600mm-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "odf_etsi_600mm",
+      "name": "ETSI 600mm-Deep Optical Distribution Frame (ODF)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "ETSI 21-inch (500 mm pitch) / 19-inch adapter rails",
+        "access_mode": "front_and_rear_access",
+        "dimensions_mm": {
+          "width_mm": 600.0,
+          "height_mm": 2200.0,
+          "depth_mm": 600.0,
+          "adjustable_feet_min_mm": 25.0,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs.dimensions_mm"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#E5E7EB",
+        "depth_profile": "standard_600mm"
+      }
+    },
+    {
+      "id": "ocdf-19in-cross-connect-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "ocdf_19in",
+      "name": "19-Inch Optical Cross-Connect Distribution Frame (OCDF)",
+      "netbox_type_mapping": null,
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "19-inch EIA-310",
+        "role": "High-density optical cross-connect and meet-me-room patch frame with inter-bay jumper troughs",
+        "rail_width_mm": 482.6,
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310 / ANSI/TIA-568.3",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#374151",
+        "has_interbay_jumper_troughs": true
+      }
+    },
+    {
+      "id": "ocdf-etsi-300mm-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "ocdf_etsi_300mm",
+      "name": "ETSI 300mm-Deep Optical Cross-Connect Distribution Frame (OCDF)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "ETSI EN 300 119-3",
+        "access_mode": "front_access_only",
+        "role": "High-density telecom central-office optical cross-connect frame",
+        "dimensions_mm": {
+          "width_mm": 600.0,
+          "height_mm": 2200.0,
+          "depth_mm": 300.0,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs.dimensions_mm"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#D1D5DB",
+        "depth_profile": "shallow_300mm"
+      }
+    },
+    {
+      "id": "ocdf-etsi-600mm-frame",
+      "category": "odf_and_ocdf",
+      "subcategory": "ocdf_etsi_600mm",
+      "name": "ETSI 600mm-Deep Optical Cross-Connect Distribution Frame (OCDF)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ETSI EN 300 119-3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting_standard": "ETSI EN 300 119-3",
+        "access_mode": "front_and_rear_access",
+        "role": "High-density telecom optical cross-connect frame with rear trunk management",
+        "dimensions_mm": {
+          "width_mm": 600.0,
+          "height_mm": 2200.0,
+          "depth_mm": 600.0,
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs.dimensions_mm"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#D1D5DB",
+        "depth_profile": "standard_600mm"
+      }
+    },
+    {
+      "id": "splice-tray-12f-fusion",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "splice_tray",
+      "name": "12-Fiber Fusion Splice Tray",
+      "netbox_type_mapping": "splice",
+      "standard_ref": "ANSI/TIA-568.3 / Telcordia GR-769",
+      "fidelity_tier": "T0",
+      "specs": {
+        "splice_capacity_fibers": 12,
+        "splice_sleeve_type": "heat_shrink_fusion_protector",
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "typical_length_range_mm": [
+            150.0,
+            160.0
+          ],
+          "typical_width_range_mm": [
+            90.0,
+            100.0
+          ],
+          "typical_height_range_mm": [
+            8.0,
+            10.0
+          ],
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "tray_hex": "#F3F4F6",
+        "cover": "clear_snap_lid"
+      }
+    },
+    {
+      "id": "splice-tray-24f-fusion",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "splice_tray",
+      "name": "24-Fiber Fusion Splice Tray",
+      "netbox_type_mapping": "splice",
+      "standard_ref": "ANSI/TIA-568.3 / Telcordia GR-769",
+      "fidelity_tier": "T0",
+      "specs": {
+        "splice_capacity_fibers": 24,
+        "splice_sleeve_type": "heat_shrink_fusion_protector_dual_layer",
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "typical_length_range_mm": [
+            155.0,
+            200.0
+          ],
+          "typical_width_range_mm": [
+            90.0,
+            130.0
+          ],
+          "typical_height_range_mm": [
+            10.0,
+            15.0
+          ],
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-568.3",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "tray_hex": "#F3F4F6",
+        "cover": "clear_snap_lid"
+      }
+    },
+    {
+      "id": "splice-enclosure-rack-1u",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "splice_enclosure",
+      "name": "1U 19-Inch Rack-Mount Fiber Splice Enclosure",
+      "netbox_type_mapping": "splice",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 1,
+        "mounting_standard": "19-inch EIA-310",
+        "typical_splice_capacity_fibers": "24F-48F (2x 12F or 24F trays)",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 44.45,
+          "depth_mm": "UNVERIFIED",
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#1F2937"
+      }
+    },
+    {
+      "id": "splice-enclosure-rack-2u",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "splice_enclosure",
+      "name": "2U 19-Inch Rack-Mount Fiber Splice Enclosure",
+      "netbox_type_mapping": "splice",
+      "standard_ref": "EIA-310 / ANSI/TIA-568.3",
+      "fidelity_tier": "T0",
+      "specs": {
+        "u_height": 2,
+        "mounting_standard": "19-inch EIA-310",
+        "typical_splice_capacity_fibers": "48F-96F (4x 12F or 24F trays)",
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": 88.9,
+          "depth_mm": "UNVERIFIED",
+          "status": "standard_derived"
+        }
+      },
+      "source_url": "https://www.ecianow.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ECIA EIA-310",
+          "source_url": "https://www.ecianow.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#1F2937"
+      }
+    },
+    {
+      "id": "splice-enclosure-wall-mount",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "splice_enclosure",
+      "name": "Wall-Mount Fiber Splice & Demarcation Enclosure",
+      "netbox_type_mapping": "splice",
+      "standard_ref": "ANSI/TIA-568.3 / TIA-569",
+      "fidelity_tier": "T0",
+      "specs": {
+        "mounting": "wall_mount_lockable_dual_compartment",
+        "typical_splice_capacity_fibers": "12F-48F",
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-568.3 / TIA-569",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "enclosure_hex": "#374151",
+        "lockable_door": true
+      }
+    },
+    {
+      "id": "ddf-e1-75ohm-coax-frame",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "ddf",
+      "name": "Digital Distribution Frame (DDF) \u2014 75 Ohm Unbalanced Coax E1/T1",
+      "netbox_type_mapping": "bnc",
+      "standard_ref": "ITU-T G.703 / ETSI EN 300 119-3 / EIA-310",
+      "fidelity_tier": "T0",
+      "specs": {
+        "signal_standard": "E1 (2.048 Mbps) / T1 (1.544 Mbps)",
+        "impedance_ohm": 75,
+        "connector_types": [
+          "BNC",
+          "1.6/5.6 mm miniature coax"
+        ],
+        "mounting_options": [
+          "19-inch EIA-310 (2U-3U subrack)",
+          "ETSI 300 mm frame"
+        ],
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "typical_subrack_height_range_mm": [
+            88.9,
+            133.35
+          ],
+          "status": "partial"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#D1D5DB",
+        "connector_array": "coax_bnc_u_link"
+      }
+    },
+    {
+      "id": "ddf-e1-120ohm-twisted-pair-frame",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "ddf",
+      "name": "Digital Distribution Frame (DDF) \u2014 120 Ohm Balanced Twisted-Pair E1/T1",
+      "netbox_type_mapping": "8p8c",
+      "standard_ref": "ITU-T G.703 / ETSI EN 300 119-3 / EIA-310",
+      "fidelity_tier": "T0",
+      "specs": {
+        "signal_standard": "E1 (2.048 Mbps) / T1 (1.544 Mbps)",
+        "impedance_ohm": 120,
+        "connector_types": [
+          "RJ48C (8P8C)",
+          "Krone LSA-PLUS IDC",
+          "75-to-120 ohm Balun panel"
+        ],
+        "mounting_options": [
+          "19-inch EIA-310 (2U-3U subrack)",
+          "ETSI 300 mm frame"
+        ],
+        "dimensions_mm": {
+          "width_mm": 482.6,
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "typical_subrack_height_range_mm": [
+            88.9,
+            133.35
+          ],
+          "status": "partial"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no"
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#D1D5DB",
+        "connector_array": "rj48c_or_idc"
+      }
+    },
+    {
+      "id": "mdf-telecom-frame-krone-lsa",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "mdf",
+      "name": "Main Distribution Frame (MDF) \u2014 Krone LSA-PLUS / 110-Block Copper Frame",
+      "netbox_type_mapping": "110-punch",
+      "standard_ref": "ETSI EN 300 119-3 / ISO/IEC 11801-1 / TIA-569",
+      "fidelity_tier": "T0",
+      "specs": {
+        "role": "Primary central-office / campus demarcation between outside-plant line side and internal system side",
+        "termination_systems": [
+          "Krone LSA-PLUS 10-pair IDC",
+          "110-block",
+          "66-block"
+        ],
+        "vertical_bay_pitch_mm": 250.0,
+        "krone_10pair_module_pitch_mm": [
+          22.5,
+          25.0
+        ],
+        "krone_lsa_profil_rod_spacing_mm": 95.0,
+        "capacity_per_vertical_pairs": 1200,
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.etsi.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 119-3 / ISO/IEC 11801-1",
+          "source_url": "https://www.etsi.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#9CA3AF",
+        "block_color_hex": "#F9FAFB",
+        "open_frame_jumper_rings": true
+      }
+    },
+    {
+      "id": "idf-telecom-frame-distribution",
+      "category": "splice_and_telecom_frames",
+      "subcategory": "idf",
+      "name": "Intermediate Distribution Frame (IDF) \u2014 Floor/Zone Distribution Frame",
+      "netbox_type_mapping": "110-punch",
+      "standard_ref": "ANSI/TIA-569 / ISO/IEC 11801-1 / EIA-310",
+      "fidelity_tier": "T0",
+      "specs": {
+        "role": "Secondary telecommunications room distribution frame linking MDF backbone to horizontal floor cabling",
+        "termination_systems": [
+          "19-inch copper/fiber patch panels",
+          "110-block",
+          "Krone LSA-PLUS"
+        ],
+        "mounting_standard": "19-inch EIA-310 or wall-mount open frame",
+        "dimensions_mm": {
+          "width_mm": "UNVERIFIED",
+          "height_mm": "UNVERIFIED",
+          "depth_mm": "UNVERIFIED",
+          "status": "UNVERIFIED"
+        }
+      },
+      "source_url": "https://www.tiaonline.org/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-569 / ISO/IEC 11801-1",
+          "source_url": "https://www.tiaonline.org/",
+          "retrieved_at": "2026-12-22",
+          "license": "Published standard / specification (factual metadata only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "standard_ref",
+            "specs"
+          ]
+        },
+        {
+          "source_name": "NetBox v4.7.7 DCIM Choices (netbox/dcim/choices.py)",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/netbox/v4.7.7/netbox/dcim/choices.py",
+          "retrieved_at": "2026-12-22",
+          "license": "Apache-2.0",
+          "redistributable": "yes",
+          "fields_sourced": [
+            "netbox_type_mapping",
+            "netbox_cable_profiles"
+          ]
+        }
+      ],
+      "visual": {
+        "frame_hex": "#374151",
+        "open_frame_vertical_managers": true
+      }
+    }
+  ]
+}

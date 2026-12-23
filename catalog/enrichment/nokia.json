@@ -1,0 +1,140 @@
+{
+  "sources_checked": [
+    {
+      "name": "Nokia 7750 SR-1 Datasheet",
+      "url": "https://www.nokia.com/asset/f/212738/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Nokia 7750 SR-s Series Datasheet",
+      "url": "https://www.nokia.com/asset/i/205421/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Nokia 7250 IXR-s Datasheet",
+      "url": "https://www.nokia.com/asset/f/210319/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Nokia 7250 IXR-e3 Datasheet",
+      "url": "https://onestore.nokia.com/asset/f/215309/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "nokia-7750-sr-1",
+      "dimensions_mm": {
+        "height_mm": 88.1,
+        "width_mm": 482.6,
+        "depth_mm": 708.7,
+        "status": "verified",
+        "source_url": "https://www.nokia.com/asset/f/212738/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "notes": "2RU compact modular router (8.81 x 48.26 x 70.87 cm); single summary chassis weight UNVERIFIED.",
+      "provenance": [
+        {
+          "source_name": "Nokia 7750 SR-1 Datasheet",
+          "source_url": "https://www.nokia.com/asset/f/212738/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nokia-7750-sr-7s",
+      "dimensions_mm": {
+        "height_mm": 711.0,
+        "width_mm": 444.5,
+        "depth_mm": 858.0,
+        "status": "verified",
+        "source_url": "https://www.nokia.com/asset/i/205421/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 45.3,
+        "status": "verified"
+      },
+      "notes": "Official Nokia datasheet height 71.1 cm (16RU; note upstream DTL lists 12U), width 44.45 cm, depth ~85.8 cm with cable mgmt; empty chassis ~45.3 kg.",
+      "provenance": [
+        {
+          "source_name": "Nokia 7750 SR-s Datasheet",
+          "source_url": "https://www.nokia.com/asset/i/205421/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "u_height": 16.0
+    },
+    {
+      "slug": "nokia-7250-ixr-s",
+      "dimensions_mm": {
+        "height_mm": 43.5,
+        "width_mm": 438.4,
+        "depth_mm": 515.0,
+        "status": "verified",
+        "source_url": "https://www.nokia.com/asset/f/210319/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "category": "router",
+      "notes": "1RU interconnect router (4.35 x 43.84 x 51.5 cm); weight varies by PSU/fan config (UNVERIFIED).",
+      "provenance": [
+        {
+          "source_name": "Nokia 7250 IXR-s Datasheet",
+          "source_url": "https://www.nokia.com/asset/f/210319/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nokia-7250-ixr-e3",
+      "dimensions_mm": {
+        "height_mm": 43.0,
+        "width_mm": 444.5,
+        "depth_mm": 277.0,
+        "status": "verified",
+        "source_url": "https://onestore.nokia.com/asset/f/215309/",
+        "retrieved_at": "2026-12-23"
+      },
+      "fidelity_tier": "T2",
+      "category": "router",
+      "notes": "1RU temperature-hardened router (1.7 x 17.5 x 10.9 in / 43.0 x 444.5 x 277.0 mm); exact single-SKU weight UNVERIFIED.",
+      "provenance": [
+        {
+          "source_name": "Nokia 7250 IXR-e3 Datasheet",
+          "source_url": "https://onestore.nokia.com/asset/f/215309/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "category"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1637 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "power_and_facility",
+  "retrieved_at": "2026-12-22",
+  "sources_checked": [
+    {
+      "name": "IEC 60320 Appliance couplers for household and similar general purposes",
+      "url": "https://webstore.iec.ch/en/publication/64901",
+      "retrieved_at": "2026-12-22",
+      "notes": "Standard IT rack power connectors (C13/C14, C19/C20) used on rack PDUs, ATS, UPS, and server PSUs."
+    },
+    {
+      "name": "IEC 60309 Plugs, socket-outlets and couplers for industrial purposes",
+      "url": "https://webstore.iec.ch/en/publication/70380",
+      "retrieved_at": "2026-12-22",
+      "notes": "Industrial single-phase and 3-phase power connectors (16A/32A/63A) for PDU whips, busway drops, and UPS inputs."
+    },
+    {
+      "name": "ETSI EN 300 132-2 Power supply interface (-48V DC Telecom)",
+      "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30013202/02.08.01_60/en_30013202v020801p.pdf",
+      "retrieved_at": "2026-12-22",
+      "notes": "Telecommunications -48V DC power supply interface and rectifier shelf requirements."
+    },
+    {
+      "name": "OCP Open Rack Base Specification v3 (ORv3) & Power Shelf",
+      "url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "notes": "ORv3 1OU 18 kW and 2OU 33 kW HPR 48V/50V DC power shelves (537 mm W x 720-788.7 mm D)."
+    },
+    {
+      "name": "OCP Rack Manifold Requirements & Qualification v3",
+      "url": "https://www.opencompute.org/documents/ocp-white-paper-rack-manifold-requirements-and-qualification-v3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "notes": "Vertical liquid cooling rack manifold design, blind-mate UQDB fittings, and ISO 11926 port interfaces."
+    },
+    {
+      "name": "OCP Liquid-to-Liquid CDU Test Methodology & Performance Rating",
+      "url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+      "retrieved_at": "2026-12-22",
+      "notes": "4U in-rack and row/freestanding liquid cooling distribution unit (CDU) reference parameters."
+    },
+    {
+      "name": "ASHRAE TC 9.9 Thermal Guidelines for Data Processing Environments",
+      "url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "notes": "Air-cooling classes (A1-A4), liquid-cooling facility water classes (W17-W45+), containment, CRAC/CRAH/InRow/RDHx guidance."
+    },
+    {
+      "name": "ANSI/TIA-942 Telecommunications Infrastructure Standard for Data Centers",
+      "url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "notes": "Datacenter power topology (UPS, STS, busway, RPP), cooling, pathways, and physical access security."
+    },
+    {
+      "name": "ANSI/TIA-569 Pathways & Spaces and ANSI/TIA-607 Grounding & Bonding",
+      "url": "https://tiaonline.org/our-work/standards/",
+      "retrieved_at": "2026-12-22",
+      "notes": "600x600 mm raised floor grid, overhead pathways, and TMGB/TGB copper grounding busbar dimensions."
+    },
+    {
+      "name": "NEMA VE 1 Metal Cable Tray Systems",
+      "url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+      "retrieved_at": "2026-12-22",
+      "notes": "Metallic overhead cable trays, wire mesh baskets, and ladder rack load/dimension standards."
+    },
+    {
+      "name": "NFPA 2001 Standard on Clean Agent Fire Extinguishing Systems",
+      "url": "https://www.nfpa.org/product/nfpa-2001-standard/p2001code",
+      "retrieved_at": "2026-12-22",
+      "notes": "Clean-agent gaseous fire suppression cylinders, piping, discharge nozzles, and room enclosure integrity."
+    },
+    {
+      "name": "ISO 14520 Gaseous Fire-Extinguishing Systems (ISO/TC 21/SC 8)",
+      "url": "https://committee.iso.org/committee/46700.html?view=catalogue&angularParam=p/0/u/1/w/0/d/0",
+      "retrieved_at": "2026-12-22",
+      "notes": "International clean-agent gaseous suppression design standard."
+    },
+    {
+      "name": "IEC 62676 Video Surveillance Systems for Security Applications",
+      "url": "https://webstore.iec.ch/en/iec-search/result?q=62676&p=1&f=eyJkYXRlUmFuZ2VzIjp7fSwidGVybXMiOnt9LCJ2YWxpZE9ubHkiOnRydWUsInB1YmxpY2F0aW9uSWRzIjpudWxsLCJzaG93VHJmIjpmYWxzZSwiZGlzcGxheU1vZGUiOiJsaXN0In0=",
+      "retrieved_at": "2026-12-22",
+      "notes": "IP security camera surveillance requirements for datacenter aisles and cages."
+    },
+    {
+      "name": "ISO/IEC 14443 Contactless Proximity Identification Cards",
+      "url": "https://webstore.iec.ch/en/publication/62997",
+      "retrieved_at": "2026-12-22",
+      "notes": "13.56 MHz RFID proximity smart-card interface used by datacenter access control readers."
+    }
+  ],
+  "entries": [
+    {
+      "id": "pwr-pdu-0u-vertical",
+      "category": "power",
+      "subcategory": "pdu_vertical_0u",
+      "name": "0U Vertical Rack PDU (Basic / Metered / Monitored / Switched)",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=0",
+      "standard_ref": "IEC 60320 / IEC 60309 / ANSI/NEMA WD 6",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height": 0,
+        "intelligence_tiers": [
+          "basic",
+          "metered",
+          "monitored_by_outlet",
+          "switched"
+        ],
+        "typical_width_mm": 56.0,
+        "typical_depth_mm": 44.0,
+        "typical_height_options_mm": [
+          902.0,
+          1791.0,
+          1829.0
+        ],
+        "outlet_types": [
+          "iec-60320-c13",
+          "iec-60320-c19",
+          "nema-5-20r"
+        ],
+        "input_plug_types": [
+          "iec-60309-p-n-e-6h",
+          "iec-60309-3p-n-e-6h",
+          "iec-60320-c20",
+          "nema-l6-30p",
+          "nema-l21-30p"
+        ],
+        "toolless_button_mounting": true,
+        "local_lcd_meter": true
+      },
+      "visual": {
+        "chassis_color": "black_or_feed_coded_red_blue",
+        "outlet_banks_color_coded": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/64901",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60320 & IEC 60309",
+          "source_url": "https://webstore.iec.ch/en/publication/64901",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual connector/form-factor specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "outlet_types",
+            "input_plug_types"
+          ]
+        },
+        {
+          "source_name": "APC Rack PDU 2G Reference Specifications (AP8858 / AP8959 / AP8953)",
+          "source_url": "https://www.se.com/fr/fr/product/AP8858/apc-netshelter-metered-rack-pdu-2g-mesur%C3%A9-74kva-20a-208v-16a-230v/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "typical_width_mm",
+            "typical_depth_mm",
+            "typical_height_options_mm"
+          ]
+        }
+      ],
+      "notes": "Zero-U vertical power strip mounted in rear rack channels; often color-coded red/blue for A/B redundant feeds."
+    },
+    {
+      "id": "pwr-pdu-1u-2u-horizontal",
+      "category": "power",
+      "subcategory": "pdu_horizontal_rackmount",
+      "name": "1U / 2U Horizontal Rackmount PDU (Basic / Metered / Monitored / Switched)",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=1",
+      "standard_ref": "EIA/ECA-310-E / IEC 60320 / ANSI/NEMA WD 6",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height_options": [
+          1,
+          2
+        ],
+        "intelligence_tiers": [
+          "basic",
+          "metered",
+          "monitored_by_outlet",
+          "switched"
+        ],
+        "width_mm": 482.6,
+        "height_options_mm": {
+          "1U": 44.45,
+          "2U": 88.9
+        },
+        "depth_mm": "UNVERIFIED",
+        "outlet_types": [
+          "iec-60320-c13",
+          "iec-60320-c19",
+          "nema-5-15r",
+          "nema-5-20r"
+        ]
+      },
+      "visual": {
+        "chassis_color": "matte_black",
+        "front_or_rear_facing_outlets": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/64901",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60320 & EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/64901",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual dimensions/connector specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_mm",
+            "height_options_mm",
+            "outlet_types"
+          ]
+        }
+      ],
+      "notes": "Horizontal 19-inch rackmount PDU for shallow enclosures, 2-post frames, and wall cabinets."
+    },
+    {
+      "id": "pwr-ups-rackmount-2u-6u",
+      "category": "power",
+      "subcategory": "ups_rackmount",
+      "name": "Rackmount Uninterruptible Power Supply (UPS, 2U–6U)",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=2",
+      "standard_ref": "IEC 62040-3 / EIA/ECA-310-E / IEC 60320",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height_options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "topologies": [
+          "line_interactive",
+          "double_conversion_online"
+        ],
+        "chassis_width_mm": 432.0,
+        "panel_width_with_ears_mm": 482.6,
+        "height_range_mm": [
+          86.0,
+          266.7
+        ],
+        "typical_depth_range_mm": [
+          457.0,
+          720.0
+        ],
+        "front_lcd_status_panel": true,
+        "hot_swap_battery_cartridge": true,
+        "network_management_card_slot": true
+      },
+      "visual": {
+        "chassis_color": "black_with_vented_bezel",
+        "lcd_display": true
+      },
+      "source_url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "APC Smart-UPS Reference Datasheets (SMT1500RM2U / SRT5KRMXLT) & IEC 62040-3",
+          "source_url": "https://iportal.se.com/Contents/docs/UPS-SRT5KRMXLT-IEC_Data%20sheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "chassis_width_mm",
+            "height_range_mm",
+            "typical_depth_range_mm"
+          ]
+        }
+      ],
+      "notes": "In-rack battery backup installed at bottom U positions due to high battery weight (25–80+ kg)."
+    },
+    {
+      "id": "pwr-ups-freestanding-3phase",
+      "category": "power",
+      "subcategory": "ups_freestanding_3phase",
+      "name": "Freestanding 3-Phase Enterprise UPS",
+      "netbox_type_mapping": "dcim.PowerPanel",
+      "standard_ref": "IEC 62040-3 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "phases": 3,
+        "topology": "double_conversion_online_vfi",
+        "architectures": [
+          "modular_hot_swap",
+          "monolithic"
+        ],
+        "nominal_voltage_options_vac": [
+          208,
+          400,
+          480
+        ],
+        "typical_cabinet_width_options_mm": [
+          600.0,
+          800.0,
+          1200.0
+        ],
+        "typical_cabinet_depth_options_mm": [
+          850.0,
+          1000.0
+        ],
+        "typical_cabinet_height_mm": 2000.0,
+        "maintenance_bypass_cabinet_supported": true
+      },
+      "visual": {
+        "cabinet_finish": "dark_gray_or_black_industrial",
+        "touchscreen_hmi": true,
+        "top_or_bottom_cable_entry": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 & IEC 62040-3",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "phases",
+            "topology",
+            "architectures"
+          ]
+        }
+      ],
+      "notes": "Facility-scale 3-phase UPS placed in electrical room or white-space power row; exact footprint varies by kVA rating."
+    },
+    {
+      "id": "pwr-battery-cabinet-string",
+      "category": "power",
+      "subcategory": "battery_cabinet",
+      "name": "UPS Battery Cabinet / External Battery String (VRLA & Li-Ion)",
+      "netbox_type_mapping": null,
+      "standard_ref": "IEC 62040-3 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "chemistries": [
+          "vrla_agm",
+          "lithium_ion_lfp_nmc"
+        ],
+        "form_factors": [
+          "freestanding_cabinet",
+          "open_battery_rack",
+          "rackmount_ebm_2u_4u"
+        ],
+        "typical_cabinet_width_options_mm": [
+          600.0,
+          750.0,
+          800.0
+        ],
+        "dc_disconnect_breaker": true,
+        "high_floor_loading": true
+      },
+      "visual": {
+        "cabinet_finish": "matching_ups_gray_or_black",
+        "hazard_warning_placard": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 Power & Battery Infrastructure",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "chemistries",
+            "form_factors",
+            "dc_disconnect_breaker"
+          ]
+        }
+      ],
+      "notes": "Energy storage cabinet or string paired with 3-phase UPS or -48V DC telecom plant."
+    },
+    {
+      "id": "pwr-ats-rackmount-1u-2u",
+      "category": "power",
+      "subcategory": "ats_rackmount",
+      "name": "Rackmount Automatic Transfer Switch (ATS, 1U / 2U)",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=1",
+      "standard_ref": "IEC 60320 / EIA/ECA-310-E",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height_options": [
+          1,
+          2
+        ],
+        "dual_independent_inputs": 2,
+        "chassis_width_mm": 432.0,
+        "panel_width_with_ears_mm": 482.6,
+        "typical_height_1u_mm": 44.0,
+        "typical_depth_1u_mm": 236.0,
+        "input_connector_types": [
+          "iec-60320-c14",
+          "iec-60320-c20",
+          "nema-5-20p",
+          "nema-l6-30p"
+        ],
+        "output_connector_types": [
+          "iec-60320-c13",
+          "iec-60320-c19",
+          "nema-5-20r"
+        ],
+        "purpose": "redundant_ab_power_for_single_corded_loads"
+      },
+      "visual": {
+        "chassis_color": "black",
+        "ab_source_status_leds": true
+      },
+      "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "APC NetShelter Rack ATS Reference (AP4421A)",
+          "source_url": "https://shop.se.com/pro/us/en/product/apc-netshelter-rack-automatic-transfer-switch-1u-10a-230v-c14-in-12-c13-out-50-60hz/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "chassis_width_mm",
+            "typical_height_1u_mm",
+            "typical_depth_1u_mm"
+          ]
+        }
+      ],
+      "notes": "Provides A/B power redundancy for single-PSU network or edge devices inside a 19-inch rack."
+    },
+    {
+      "id": "pwr-sts-freestanding",
+      "category": "power",
+      "subcategory": "sts_freestanding",
+      "name": "Freestanding Static Transfer Switch (STS)",
+      "netbox_type_mapping": "dcim.PowerPanel",
+      "standard_ref": "ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "switching_technology": "solid_state_scr_sub_cycle",
+        "dual_3phase_sources": true,
+        "typical_transfer_time_ms_max": 4.0,
+        "form_factor": "freestanding_floor_cabinet",
+        "dimensions_mm": "UNVERIFIED",
+        "manual_wrap_around_bypass": true
+      },
+      "visual": {
+        "cabinet_finish": "industrial_gray_or_black",
+        "mimic_panel_display": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 Redundant Power Topology",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "switching_technology",
+            "dual_3phase_sources",
+            "form_factor"
+          ]
+        }
+      ],
+      "notes": "Facility-level solid-state transfer switch transferring critical 3-phase feeders between independent UPS buses without load interruption."
+    },
+    {
+      "id": "pwr-telecom-rectifier-shelf-48vdc",
+      "category": "power",
+      "subcategory": "dc_rectifier_shelf",
+      "name": "-48V DC Telecom Power Rectifier Shelf",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=2",
+      "standard_ref": "ETSI EN 300 132-2",
+      "fidelity_tier": "T2",
+      "specs": {
+        "nominal_output_voltage_vdc": -48.0,
+        "rack_width_compatibility_inches": [
+          19,
+          21,
+          23
+        ],
+        "u_height_options": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "hot_swap_rectifier_modules": true,
+        "integrated_controller_module": true,
+        "dc_breaker_or_fuse_distribution_panel": true,
+        "interface_a_compliant": true
+      },
+      "visual": {
+        "chassis_color": "telecom_gray_or_black",
+        "modular_rectifier_bays": true,
+        "front_dc_breakers": true
+      },
+      "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30013202/02.08.01_60/en_30013202v020801p.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ETSI EN 300 132-2 v2.8.1",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30013202/02.08.01_60/en_30013202v020801p.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "ETSI free-download standard (factual electrical specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "nominal_output_voltage_vdc",
+            "interface_a_compliant"
+          ]
+        }
+      ],
+      "notes": "AC-to-DC -48V carrier telecom power shelf powering core optical, RAN, and central-office switching equipment."
+    },
+    {
+      "id": "pwr-overhead-busway-tapoff",
+      "category": "power",
+      "subcategory": "overhead_busway",
+      "name": "Overhead Power Busway (Busbar Trunking) & Plug-In Tap-Off Box",
+      "netbox_type_mapping": "dcim.PowerFeed",
+      "standard_ref": "ANSI/TIA-942 / IEC 60309",
+      "fidelity_tier": "T2",
+      "specs": {
+        "mounting_location": "overhead_above_rack_row",
+        "conductor_materials": [
+          "copper",
+          "aluminum"
+        ],
+        "continuous_access_slot_or_fixed_ports": true,
+        "tapoff_box_output_connectors": [
+          "iec-60309-3p-n-e-6h",
+          "iec-60309-p-n-e-6h",
+          "nema-l21-30r",
+          "nema-l6-30r"
+        ],
+        "feed_color_coding": [
+          "A_feed_blue_or_black",
+          "B_feed_red_or_orange"
+        ],
+        "cross_section_mm": "UNVERIFIED"
+      },
+      "visual": {
+        "housing_finish": "extruded_aluminum_or_feed_coded_powder_coat",
+        "suspended_threaded_rods": true,
+        "drop_whip_conduit": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 & IEC 60309",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "mounting_location",
+            "conductor_materials",
+            "tapoff_box_output_connectors"
+          ]
+        }
+      ],
+      "notes": "Modular overhead power busbar running lengthwise over rack rows with plug-in circuit-breaker tap-off boxes dropping whips to rack PDUs."
+    },
+    {
+      "id": "pwr-breaker-panel-rpp",
+      "category": "power",
+      "subcategory": "breaker_panel_rpp",
+      "name": "Breaker Panel / Remote Power Panel (RPP)",
+      "netbox_type_mapping": "dcim.PowerPanel",
+      "standard_ref": "ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "form_factors": [
+          "freestanding_rpp_cabinet",
+          "wall_mount_panelboard"
+        ],
+        "typical_rpp_width_options_mm": [
+          600.0,
+          900.0
+        ],
+        "typical_rpp_depth_options_mm": [
+          600.0,
+          900.0
+        ],
+        "typical_rpp_height_mm": 2000.0,
+        "branch_circuit_monitoring": true,
+        "panelboard_pole_counts": [
+          42,
+          84,
+          168
+        ]
+      },
+      "visual": {
+        "cabinet_finish": "ansi_61_gray_or_black",
+        "dead_front_breaker_columns": true
+      },
+      "source_url": "https://tiaonline.org/standard/tia-942/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-942 Power Distribution Infrastructure",
+          "source_url": "https://tiaonline.org/standard/tia-942/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "form_factors",
+            "branch_circuit_monitoring",
+            "panelboard_pole_counts"
+          ]
+        }
+      ],
+      "notes": "End-of-row Remote Power Panel (RPP) or wall breaker panelboard feeding individual rack power circuits."
+    },
+    {
+      "id": "pwr-ocp-orv3-power-shelf",
+      "category": "power",
+      "subcategory": "ocp_power_shelf",
+      "name": "OCP Open Rack v3 (ORv3) Power Shelf & Rack Power Modules",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=1",
+      "standard_ref": "OCP Open Rack Base Specification v3 (ORv3)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "rack_standard": "OCP_ORv3_21in",
+        "width_mm": 537.0,
+        "height_options_ou": [
+          1,
+          2
+        ],
+        "height_options_mm": {
+          "1OU": 48.0,
+          "2OU": 96.0
+        },
+        "depth_range_mm": [
+          720.0,
+          788.7
+        ],
+        "output_voltage_nominal_vdc": 48.0,
+        "output_voltage_range_vdc": [
+          48.0,
+          54.0
+        ],
+        "psu_bay_count": 6,
+        "capacity_variants_kw": {
+          "standard_1ou": {
+            "total_kw": 18.0,
+            "n_plus_1_kw": 15.0,
+            "psu_rating_kw": 3.0
+          },
+          "hpr_2ou": {
+            "total_kw": 33.0,
+            "n_plus_1_kw": 27.5,
+            "psu_rating_kw": 5.5
+          }
+        },
+        "ac_input": "3_phase_universal_delta_wye",
+        "rear_blind_mate_busbar_clip": true
+      },
+      "visual": {
+        "chassis_finish": "galvanized_sheet_metal",
+        "front_6x_hot_swap_psus": true,
+        "pmc_management_slot": true
+      },
+      "source_url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP Open Rack Base Specification v3 (ORv3)",
+          "source_url": "https://www.opencompute.org/documents/open-rack-base-specification-version-3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP Contributor License Agreement / open specification (factual dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_mm",
+            "height_options_mm",
+            "depth_range_mm",
+            "output_voltage_nominal_vdc",
+            "psu_bay_count",
+            "capacity_variants_kw"
+          ]
+        }
+      ],
+      "notes": "Centralized AC-to-48V DC rack power shelf feeding vertical ORv3 busbar via blind-mate connectors."
+    },
+    {
+      "id": "pwr-redundant-server-switch-psu",
+      "category": "power",
+      "subcategory": "psu_module",
+      "name": "Redundant Hot-Swap Server / Switch Power Supply Unit (CRPS & Modular PSU)",
+      "netbox_type_mapping": "dcim.ModuleType",
+      "standard_ref": "Intel CRPS / IEC 60320",
+      "fidelity_tier": "T2",
+      "specs": {
+        "hot_swappable": true,
+        "input_inlet_types": [
+          "iec-60320-c14",
+          "iec-60320-c20",
+          "dc_48v_terminal"
+        ],
+        "crps_standard_width_mm": 73.5,
+        "crps_standard_height_mm": 40.0,
+        "crps_standard_depth_mm": 185.0,
+        "airflow_variants": [
+          "front-to-rear",
+          "rear-to-front"
+        ],
+        "status_led_and_extraction_handle": true
+      },
+      "visual": {
+        "chassis_finish": "galvanized_steel",
+        "extraction_handle_color_coded_by_airflow": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/64901",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60320 Appliance Couplers",
+          "source_url": "https://webstore.iec.ch/en/publication/64901",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual connector specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "input_inlet_types"
+          ]
+        },
+        {
+          "source_name": "OCP Rack & Power CRPS Reference",
+          "source_url": "https://www.opencompute.org/projects/rack-and-power/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP open specification (factual form-factor dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "crps_standard_width_mm",
+            "crps_standard_height_mm",
+            "crps_standard_depth_mm"
+          ]
+        }
+      ],
+      "notes": "Reusable hot-swap PSU sub-component composing rear faces of T2/T3 servers, storage arrays, and network switches."
+    },
+    {
+      "id": "cool-crac-dx-perimeter",
+      "category": "cooling",
+      "subcategory": "crac_dx",
+      "name": "CRAC Unit (Computer Room Air Conditioner — Direct Expansion / DX)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "ASHRAE TC 9.9 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "cooling_method": "direct_expansion_refrigerant",
+        "placement": "perimeter_floor_standing",
+        "airflow_configurations": [
+          "downflow_under_raised_floor",
+          "upflow_ducted_or_plenum"
+        ],
+        "compressor_internal": true,
+        "typical_dimensions_mm": "UNVERIFIED",
+        "ashrae_classes_supported": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ]
+      },
+      "visual": {
+        "cabinet_finish": "light_gray_or_black_sheet_metal",
+        "front_control_display": true,
+        "top_return_grille": true
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Thermal Guidelines",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual classification/architecture specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "cooling_method",
+            "airflow_configurations",
+            "ashrae_classes_supported"
+          ]
+        }
+      ],
+      "notes": "Perimeter DX precision air conditioner; cabinet dimensions vary widely by kW cooling capacity."
+    },
+    {
+      "id": "cool-crah-chilled-water",
+      "category": "cooling",
+      "subcategory": "crah_chilled_water",
+      "name": "CRAH Unit (Computer Room Air Handler — Chilled Water)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "ASHRAE TC 9.9 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "cooling_method": "chilled_water_coil",
+        "placement": "perimeter_floor_standing",
+        "airflow_configurations": [
+          "downflow_under_raised_floor",
+          "upflow_ducted",
+          "horizontal_cooling_wall"
+        ],
+        "central_chiller_loop_required": true,
+        "typical_dimensions_mm": "UNVERIFIED",
+        "ashrae_classes_supported": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ]
+      },
+      "visual": {
+        "cabinet_finish": "light_gray_or_black_sheet_metal",
+        "ec_fan_array": true,
+        "chilled_water_supply_return_pipes": true
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Thermal Guidelines",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual classification/architecture specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "cooling_method",
+            "airflow_configurations",
+            "ashrae_classes_supported"
+          ]
+        }
+      ],
+      "notes": "Chilled-water air handler using facility chiller plant for higher efficiency in large data halls."
+    },
+    {
+      "id": "cool-inrow-300mm-600mm",
+      "category": "cooling",
+      "subcategory": "inrow_cooling",
+      "name": "In-Row Precision Cooling Unit (300 mm & 600 mm Row-Aligned)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "ASHRAE TC 9.9 / ANSI/TIA-942",
+      "fidelity_tier": "T2",
+      "specs": {
+        "placement": "in_row_between_racks",
+        "width_options_mm": [
+          300.0,
+          600.0
+        ],
+        "typical_depth_options_mm": [
+          1070.0,
+          1200.0
+        ],
+        "typical_height_mm": 1991.0,
+        "cooling_methods": [
+          "chilled_water",
+          "direct_expansion_dx"
+        ],
+        "airflow_direction": "rear_hot_aisle_intake_to_front_cold_aisle_discharge"
+      },
+      "visual": {
+        "cabinet_finish": "matching_rack_black_or_white",
+        "front_vertical_louvered_discharge": true,
+        "front_hmi_display": true
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Row-Based Cooling Reference",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual form-factor specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_options_mm",
+            "cooling_methods",
+            "airflow_direction"
+          ]
+        }
+      ],
+      "notes": "Close-coupled 300 mm (half-tile) or 600 mm (full-tile) cooling cabinet installed inline with server racks."
+    },
+    {
+      "id": "cool-rdhx-rear-door",
+      "category": "cooling",
+      "subcategory": "rdhx",
+      "name": "Rear-Door Heat Exchanger (RDHx — Passive & Active)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "ASHRAE TC 9.9",
+      "fidelity_tier": "T2",
+      "specs": {
+        "mounting_location": "rack_rear_door_replacement",
+        "modes": [
+          "passive_rack_fan_driven",
+          "active_integrated_ec_fans"
+        ],
+        "rack_width_compatibility_mm": [
+          600.0,
+          750.0,
+          800.0
+        ],
+        "added_rear_depth_mm": "UNVERIFIED",
+        "cooling_medium": "chilled_or_warm_facility_water",
+        "thermal_effect": "room_neutral_exhaust_air"
+      },
+      "visual": {
+        "finish": "black_or_white_frame_with_fin_coil_grille",
+        "flexible_supply_return_hoses": true
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Liquid & Hybrid Cooling Guidelines",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual architecture specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "mounting_location",
+            "modes",
+            "cooling_medium",
+            "thermal_effect"
+          ]
+        }
+      ],
+      "notes": "Hinged liquid-to-air heat exchanger coil mounted to the rear of a server cabinet to neutralize high-density hot exhaust."
+    },
+    {
+      "id": "cool-cdu-rack-4u",
+      "category": "cooling",
+      "subcategory": "cdu_in_rack",
+      "name": "In-Rack Liquid Cooling Distribution Unit (CDU, 4U)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "OCP Liquid Cooling / ASHRAE TC 9.9 (W-Classes & TCS)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height": 4,
+        "height_range_mm": [
+          175.0,
+          177.8
+        ],
+        "rack_width_compatibility_inches": [
+          19,
+          21
+        ],
+        "depth_range_mm": [
+          850.0,
+          934.0
+        ],
+        "cooling_method": "liquid_to_liquid_heat_exchanger",
+        "typical_capacity_range_kw": [
+          30.0,
+          140.0
+        ],
+        "redundant_pumps": "N+1",
+        "ashrae_fws_classes": [
+          "W17",
+          "W27",
+          "W32",
+          "W45"
+        ]
+      },
+      "visual": {
+        "chassis_color": "black_or_stainless_bezel",
+        "front_touchscreen_controller": true,
+        "rear_fws_tcs_quick_disconnects": true
+      },
+      "source_url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP L-LCDU Reference & ASHRAE TC 9.9",
+          "source_url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP open specification (factual dimensions/performance ranges only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "u_height",
+            "height_range_mm",
+            "depth_range_mm",
+            "typical_capacity_range_kw",
+            "redundant_pumps"
+          ]
+        }
+      ],
+      "notes": "4U rack-mounted CDU isolating facility water (FWS) from the IT Technology Cooling System (TCS) direct-to-chip coolant loop."
+    },
+    {
+      "id": "cool-cdu-row-freestanding",
+      "category": "cooling",
+      "subcategory": "cdu_row_freestanding",
+      "name": "Row / Freestanding Liquid Cooling Distribution Unit (CDU)",
+      "netbox_type_mapping": "dcim.CoolingUnit",
+      "standard_ref": "OCP Liquid Cooling / ASHRAE TC 9.9 (W-Classes & TCS)",
+      "fidelity_tier": "T2",
+      "specs": {
+        "placement": "in_row_or_end_of_row_freestanding",
+        "typical_width_options_mm": [
+          600.0,
+          900.0,
+          1200.0
+        ],
+        "typical_depth_options_mm": [
+          1070.0,
+          1200.0
+        ],
+        "typical_height_mm": 2000.0,
+        "cooling_method": "liquid_to_liquid_heat_exchanger",
+        "redundant_pumps": "N+1",
+        "serves_multiple_racks": true,
+        "ashrae_fws_classes": [
+          "W17",
+          "W27",
+          "W32",
+          "W45"
+        ]
+      },
+      "visual": {
+        "cabinet_finish": "black_or_white_matching_row",
+        "front_hmi_panel": true,
+        "top_or_bottom_primary_secondary_piping": true
+      },
+      "source_url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP L-LCDU Reference & ASHRAE TC 9.9",
+          "source_url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP open specification (factual architecture specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "placement",
+            "cooling_method",
+            "redundant_pumps",
+            "ashrae_fws_classes"
+          ]
+        }
+      ],
+      "notes": "High-capacity freestanding row CDU distributing secondary coolant across an entire liquid-cooled AI/HPC rack row."
+    },
+    {
+      "id": "cool-rack-liquid-manifold-0u",
+      "category": "cooling",
+      "subcategory": "liquid_manifold_0u",
+      "name": "0U Vertical Rack Liquid Cooling Manifold (Supply & Return)",
+      "netbox_type_mapping": null,
+      "standard_ref": "OCP Rack Manifold Requirements v3 / ISO 11926",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height_consumed": 0,
+        "pair_headers": [
+          "cold_supply_blue",
+          "warm_return_red"
+        ],
+        "mounting_location": "rear_vertical_rack_pillar",
+        "material": "stainless_steel_or_engineered_polymer",
+        "port_thread_standard": "ISO_11926_straight_thread_oring_boss",
+        "quick_disconnect_types": [
+          "UQDB_blind_mate",
+          "UQD_manual_quick_disconnect"
+        ],
+        "coolant_compatibility": [
+          "treated_water",
+          "PG25_propylene_glycol"
+        ],
+        "high_point_air_bleed_and_low_point_drain": true
+      },
+      "visual": {
+        "supply_color": "blue_accent_stainless",
+        "return_color": "red_accent_stainless",
+        "vertical_qd_port_array": true
+      },
+      "source_url": "https://www.opencompute.org/documents/ocp-white-paper-rack-manifold-requirements-and-qualification-v3-pdf/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "OCP White Paper: Rack Manifold Requirements and Qualification v3",
+          "source_url": "https://www.opencompute.org/documents/ocp-white-paper-rack-manifold-requirements-and-qualification-v3-pdf/",
+          "retrieved_at": "2026-12-22",
+          "license": "OCP open specification (factual mechanical/port specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "material",
+            "port_thread_standard",
+            "quick_disconnect_types",
+            "coolant_compatibility",
+            "high_point_air_bleed_and_low_point_drain"
+          ]
+        }
+      ],
+      "notes": "Vertical 0U supply/return manifold pair delivering TCS coolant from CDU to direct-to-chip server cold plates."
+    },
+    {
+      "id": "room-aisle-containment-hac-cac",
+      "category": "facility",
+      "subcategory": "aisle_containment",
+      "name": "Hot / Cold Aisle Containment (Sliding End Doors & Roof Panels)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ASHRAE TC 9.9 / NFPA 2001 / ANSI/TIA-942",
+      "fidelity_tier": "T2",
+      "specs": {
+        "containment_types": [
+          "cold_aisle_containment_cac",
+          "hot_aisle_containment_hac"
+        ],
+        "standard_aisle_widths_mm": [
+          1200.0,
+          1800.0
+        ],
+        "end_doors": "bi_parting_sliding_clear_polycarbonate_or_glass",
+        "roof_panels": "transparent_polycarbonate_with_fusible_or_electromagnetic_fire_drop_out",
+        "rack_height_bridge_blanks": true
+      },
+      "visual": {
+        "frame_finish": "black_or_white_anodized_aluminum",
+        "clear_roof_and_door_glazing": true
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Containment & NFPA 2001 Integration",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual design guidelines only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "containment_types",
+            "end_doors",
+            "roof_panels"
+          ]
+        }
+      ],
+      "notes": "Encloses 1200 mm (2-tile) or 1800 mm (3-tile) aisles to separate supply and exhaust air streams."
+    },
+    {
+      "id": "room-raised-floor-tile-600mm",
+      "category": "facility",
+      "subcategory": "raised_floor",
+      "name": "Raised Access Floor Tiles (600 × 600 mm Solid & Perforated)",
+      "netbox_type_mapping": null,
+      "standard_ref": "EN 12825 / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "tile_width_mm": 600.0,
+        "tile_depth_mm": 600.0,
+        "imperial_equivalent_inches": 24.0,
+        "tile_variants": [
+          "solid_cementitious_steel",
+          "perforated_25pct_airflow",
+          "high_flow_grate_55pct"
+        ],
+        "typical_plenum_height_range_mm": [
+          300.0,
+          900.0
+        ],
+        "pedestal_and_bolted_stringer_grid": true,
+        "anti_static_hpl_surface": true
+      },
+      "visual": {
+        "surface_color": "light_gray_speckled_hpl",
+        "perforated_tile_pattern": true,
+        "underfloor_pedestal_grid": true
+      },
+      "source_url": "https://tiaonline.org/our-work/standards/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-569 & EN 12825 Raised Access Floors",
+          "source_url": "https://tiaonline.org/our-work/standards/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual modular grid dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "tile_width_mm",
+            "tile_depth_mm",
+            "imperial_equivalent_inches",
+            "pedestal_and_bolted_stringer_grid"
+          ]
+        }
+      ],
+      "notes": "Global 600x600 mm modular raised floor grid defining datacenter white-space coordinates and cold-aisle airflow delivery."
+    },
+    {
+      "id": "room-overhead-cable-tray-wire-basket",
+      "category": "facility",
+      "subcategory": "overhead_pathway",
+      "name": "Overhead Cable Tray / Wire Mesh Basket",
+      "netbox_type_mapping": null,
+      "standard_ref": "NEMA VE 1 / IEC 61537 / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "width_options_mm": [
+          100.0,
+          150.0,
+          200.0,
+          300.0,
+          450.0,
+          600.0
+        ],
+        "side_wall_height_options_mm": [
+          50.0,
+          100.0,
+          150.0
+        ],
+        "max_fill_ratio_pct": 50,
+        "material": "electro_zinc_or_powder_coated_welded_steel_wire",
+        "suspension": "ceiling_threaded_rod_or_rack_top_brackets"
+      },
+      "visual": {
+        "mesh_wire_grid": true,
+        "finish": "zinc_silver_or_black"
+      },
+      "source_url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NEMA VE 1 Metal Cable Tray Systems & ANSI/TIA-569",
+          "source_url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual pathway specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_options_mm",
+            "max_fill_ratio_pct",
+            "material"
+          ]
+        }
+      ],
+      "notes": "Open wire-mesh basket tray for overhead copper structured cabling runs above rack rows."
+    },
+    {
+      "id": "room-overhead-ladder-rack",
+      "category": "facility",
+      "subcategory": "overhead_pathway",
+      "name": "Overhead Ladder Rack (Telecom Cable Runway)",
+      "netbox_type_mapping": null,
+      "standard_ref": "NEMA VE 1 / IEC 61537 / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "width_options_mm": [
+          304.8,
+          457.2,
+          609.6
+        ],
+        "stringer_height_mm": 38.1,
+        "typical_rung_spacing_mm": 228.6,
+        "max_fill_ratio_pct": 50,
+        "material": "tubular_steel_stringers_and_rungs",
+        "radius_drop_waterfalls_supported": true
+      },
+      "visual": {
+        "finish": "black_or_gray_powder_coat",
+        "ladder_rung_geometry": true
+      },
+      "source_url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NEMA VE 1 & ANSI/TIA-569 Cable Runways",
+          "source_url": "https://www.nema.org/docs/default-source/standards-document-library/nema-ve-1-2017-contents-and-scope.pdf?sfvrsn=5476f003_5",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "width_options_mm",
+            "max_fill_ratio_pct",
+            "material"
+          ]
+        }
+      ],
+      "notes": "Heavy-duty overhead ladder runway supporting backbone trunk cables and power/data segregation."
+    },
+    {
+      "id": "room-overhead-fiber-runner",
+      "category": "facility",
+      "subcategory": "overhead_fiber_pathway",
+      "name": "Overhead Fiber Runner / Optical Fiber Raceway (Yellow / Orange)",
+      "netbox_type_mapping": null,
+      "standard_ref": "UL 2024 / ANSI/TIA-569",
+      "fidelity_tier": "T2",
+      "specs": {
+        "width_options_mm": [
+          100.0,
+          150.0,
+          300.0,
+          600.0
+        ],
+        "wall_height_mm": 100.0,
+        "minimum_bend_radius_mm": 50.8,
+        "material": "flame_retardant_abs_or_pvc_ul2024",
+        "color_standards": [
+          "safety_yellow",
+          "orange"
+        ],
+        "spillout_waterfalls_and_tees": true
+      },
+      "visual": {
+        "duct_color": "safety_yellow_or_orange",
+        "curved_drop_trumpet_waterfalls": true
+      },
+      "source_url": "https://tiaonline.org/our-work/standards/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "UL 2024 Optical Fiber Cable Routing Assemblies & ANSI/TIA-569",
+          "source_url": "https://tiaonline.org/our-work/standards/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "material",
+            "color_standards",
+            "minimum_bend_radius_mm"
+          ]
+        }
+      ],
+      "notes": "Dedicated overhead yellow/orange trough routing optical fiber trunks and patch cords with bend-radius-protected drop trumpets."
+    },
+    {
+      "id": "room-fire-suppression-clean-agent",
+      "category": "facility",
+      "subcategory": "fire_suppression",
+      "name": "Clean-Agent Fire Suppression System (Cylinders & Discharge Nozzles)",
+      "netbox_type_mapping": null,
+      "standard_ref": "NFPA 2001 / ISO 14520",
+      "fidelity_tier": "T2",
+      "specs": {
+        "agent_classes": [
+          "fluoroketone_fk_5_1_12",
+          "hfc_227ea",
+          "inert_gas_ig55_ig541"
+        ],
+        "components": [
+          "pressurized_steel_cylinders",
+          "discharge_manifold",
+          "ceiling_360_180_nozzles",
+          "vesda_aspirating_detector",
+          "releasing_control_panel"
+        ],
+        "hold_time_min_minutes": 10,
+        "enclosure_integrity_door_fan_test": true,
+        "cylinder_dimensions_mm": "UNVERIFIED"
+      },
+      "visual": {
+        "cylinder_color": "fire_red_painted_steel",
+        "overhead_black_iron_or_galvanized_piping": true,
+        "brass_or_steel_ceiling_nozzles": true
+      },
+      "source_url": "https://www.nfpa.org/product/nfpa-2001-standard/p2001code",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "NFPA 2001 Clean Agent Fire Extinguishing Systems",
+          "source_url": "https://www.nfpa.org/product/nfpa-2001-standard/p2001code",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual safety/system requirements only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "agent_classes",
+            "components",
+            "hold_time_min_minutes",
+            "enclosure_integrity_door_fan_test"
+          ]
+        },
+        {
+          "source_name": "ISO 14520 Gaseous Fire-Extinguishing Systems",
+          "source_url": "https://committee.iso.org/committee/46700.html?view=catalogue&angularParam=p/0/u/1/w/0/d/0",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual reference only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "agent_classes"
+          ]
+        }
+      ],
+      "notes": "Waterless gaseous fire suppression protecting active IT equipment without conductive residue."
+    },
+    {
+      "id": "room-environmental-sensor",
+      "category": "facility",
+      "subcategory": "environmental_sensor",
+      "name": "Datacenter Environmental Sensors (Temperature / Humidity / Water Leak)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ASHRAE TC 9.9",
+      "fidelity_tier": "T1",
+      "specs": {
+        "sensor_types": [
+          "rack_inlet_temperature_humidity",
+          "differential_air_pressure",
+          "underfloor_water_leak_rope",
+          "spot_leak_probe",
+          "smoke_particulate"
+        ],
+        "rack_placement": [
+          "top_u",
+          "middle_u",
+          "bottom_u_intake"
+        ],
+        "recommended_intake_temp_c": [
+          18.0,
+          27.0
+        ],
+        "connectivity": [
+          "pdu_sensor_port",
+          "snmp_modbus_gateway",
+          "wireless_zigbee_lorawan"
+        ]
+      },
+      "visual": {
+        "sensor_pod_color": "black_or_white_compact_probe",
+        "water_leak_rope_color": "yellow_or_orange_sensing_cable"
+      },
+      "source_url": "https://www.ashrae.org/technical-resources",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ASHRAE TC 9.9 Thermal Monitoring Guidelines",
+          "source_url": "https://www.ashrae.org/technical-resources",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual environmental envelopes only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "sensor_types",
+            "rack_placement",
+            "recommended_intake_temp_c"
+          ]
+        }
+      ],
+      "notes": "Monitors ASHRAE thermal compliance at rack intakes and detects liquid leaks under raised floors or liquid-cooled racks."
+    },
+    {
+      "id": "room-security-camera",
+      "category": "facility",
+      "subcategory": "physical_security_cctv",
+      "name": "Datacenter Security Camera (IP Dome / Bullet CCTV)",
+      "netbox_type_mapping": null,
+      "standard_ref": "IEC 62676 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "form_factors": [
+          "ceiling_fixed_dome",
+          "aisle_wall_bullet",
+          "pan_tilt_zoom_ptz"
+        ],
+        "power_interface": "PoE_IEEE_802_3af_at",
+        "mounting_locations": [
+          "aisle_ends",
+          "entry_mantrap",
+          "cage_perimeter"
+        ],
+        "dimensions_mm": "UNVERIFIED"
+      },
+      "visual": {
+        "housing_color": "white_or_black_dome_with_tinted_bubble",
+        "ceiling_or_wall_mount": true
+      },
+      "source_url": "https://webstore.iec.ch/en/iec-search/result?q=62676&p=1&f=eyJkYXRlUmFuZ2VzIjp7fSwidGVybXMiOnt9LCJ2YWxpZE9ubHkiOnRydWUsInB1YmxpY2F0aW9uSWRzIjpudWxsLCJzaG93VHJmIjpmYWxzZSwiZGlzcGxheU1vZGUiOiJsaXN0In0=",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 62676 Video Surveillance Systems & ANSI/TIA-942",
+          "source_url": "https://webstore.iec.ch/en/iec-search/result?q=62676&p=1&f=eyJkYXRlUmFuZ2VzIjp7fSwidGVybXMiOnt9LCJ2YWxpZE9ubHkiOnRydWUsInB1YmxpY2F0aW9uSWRzIjpudWxsLCJzaG93VHJmIjpmYWxzZSwiZGlzcGxheU1vZGUiOiJsaXN0In0=",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual specifications only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "form_factors",
+            "mounting_locations"
+          ]
+        }
+      ],
+      "notes": "Physical security IP video camera monitoring datacenter aisles, cages, and entry points."
+    },
+    {
+      "id": "room-access-control-reader",
+      "category": "facility",
+      "subcategory": "physical_access_control",
+      "name": "Physical Access Control Reader (Badge RFID / Biometric)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ISO/IEC 14443 / ANSI/TIA-942",
+      "fidelity_tier": "T1",
+      "specs": {
+        "authentication_modes": [
+          "rfid_13_56mhz_smartcard",
+          "pin_keypad",
+          "fingerprint_or_palm_biometric"
+        ],
+        "mounting_locations": [
+          "room_entry_wall_mullion",
+          "cage_door",
+          "electronic_rack_handle"
+        ],
+        "rfid_frequency_mhz": 13.56,
+        "dimensions_mm": "UNVERIFIED"
+      },
+      "visual": {
+        "housing_color": "matte_black_mullion_or_wallbox",
+        "status_led_bar": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/62997",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ISO/IEC 14443 Contactless Proximity Cards & ANSI/TIA-942",
+          "source_url": "https://webstore.iec.ch/en/publication/62997",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual RFID interface specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "authentication_modes",
+            "rfid_frequency_mhz"
+          ]
+        }
+      ],
+      "notes": "Wall, mantrap, cage, and cabinet-door access reader enforcing multi-factor physical security."
+    },
+    {
+      "id": "room-kvm-console-drawer-1u",
+      "category": "facility",
+      "subcategory": "kvm_console_drawer",
+      "name": "1U Rackmount KVM Console Drawer (Fold-Out LCD + Keyboard)",
+      "netbox_type_mapping": "dcim.DeviceType:u_height=1",
+      "standard_ref": "EIA/ECA-310-E / IEC 60297-3-100",
+      "fidelity_tier": "T2",
+      "specs": {
+        "u_height": 1,
+        "width_mm": 482.6,
+        "height_mm": 44.45,
+        "typical_depth_range_mm": [
+          580.0,
+          720.0
+        ],
+        "display_size_options_inches": [
+          17.0,
+          17.3,
+          18.5,
+          19.0
+        ],
+        "integrated_keyboard_touchpad": true,
+        "sliding_rail_extension": true,
+        "integrated_kvm_switch_ports": [
+          1,
+          8,
+          16
+        ]
+      },
+      "visual": {
+        "chassis_color": "black_steel",
+        "front_pull_handle_and_latches": true,
+        "fold_up_lcd_lid": true
+      },
+      "source_url": "https://webstore.iec.ch/en/publication/1283",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "IEC 60297-3-100 / EIA-310-E",
+          "source_url": "https://webstore.iec.ch/en/publication/1283",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual 1U rack dimensions only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "u_height",
+            "width_mm",
+            "height_mm"
+          ]
+        }
+      ],
+      "notes": "1U sliding local crash-cart console drawer providing keyboard, video, and mouse access inside a server rack."
+    },
+    {
+      "id": "room-grounding-bar-tmgb-tgb",
+      "category": "facility",
+      "subcategory": "grounding_busbar",
+      "name": "Copper Grounding Busbars (TMGB & TGB)",
+      "netbox_type_mapping": null,
+      "standard_ref": "ANSI/TIA-607",
+      "fidelity_tier": "T2",
+      "specs": {
+        "material": "electrolytic_tough_pitch_copper_alloy_110_min_95pct_conductivity",
+        "plating_optional": "electro_tin_plated",
+        "tmgb_dimensions_mm": {
+          "thickness_mm": 6.35,
+          "height_mm": 101.6,
+          "typical_length_options_mm": [
+            304.8,
+            508.0
+          ]
+        },
+        "tgb_dimensions_mm": {
+          "thickness_mm": 6.35,
+          "height_mm": 50.8,
+          "typical_length_options_mm": [
+            152.4,
+            304.8,
+            609.6
+          ]
+        },
+        "insulated_wall_standoff_clearance_mm": [
+          29.2,
+          38.1
+        ],
+        "two_hole_compression_lug_pattern": true
+      },
+      "visual": {
+        "finish": "bare_copper_or_tin_plated_silver",
+        "insulated_red_or_black_standoffs": true,
+        "pre_drilled_lug_hole_rows": true
+      },
+      "source_url": "https://tiaonline.org/our-work/standards/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "ANSI/TIA-607 Commercial Building Grounding and Bonding",
+          "source_url": "https://tiaonline.org/our-work/standards/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary standard (factual busbar geometry/material specs only)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "material",
+            "tmgb_dimensions_mm",
+            "tgb_dimensions_mm",
+            "insulated_wall_standoff_clearance_mm",
+            "two_hole_compression_lug_pattern"
+          ]
+        }
+      ],
+      "notes": "Telecommunications Main Grounding Busbar (TMGB, 1/4 in x 4 in) and Telecommunications Grounding Busbar (TGB, 1/4 in x 2 in) for rack/facility bonding."
+    }
+  ]
+}

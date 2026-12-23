@@ -1,0 +1,282 @@
+{
+  "sources_checked": [
+    {
+      "name": "Hitachi Vantara VSP E Series Family Matrix",
+      "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Hitachi Vantara VSP 5200/5600 Specification Table",
+      "url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Hitachi Vantara VSP 5000 Controller Chassis Hardware Overview",
+      "url": "https://docs.hitachivantara.com/r/en-us/mk-98rd9013/latest/hardware-overview/hardware-components/controller-chassis",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy VSP G/F series, VSP One Block 20/24/26/28, and drive expansion boxes (DBN/DBS/DBL) remain to be cataloged.",
+    "Existing devicetype-library Compute Blade 2000 / E55R3 / E55R4 mm dimensions remain UNVERIFIED."
+  ],
+  "additional_devices": [
+    {
+      "slug": "hitachi-vsp-e590",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E590",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 809.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 48.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure (3.5 x 19.0 x 31.8 in); max weight ~48 kg with internal media."
+    },
+    {
+      "slug": "hitachi-vsp-e790",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E790",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 852.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 75.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure; depth 852-892 mm depending on cabling zone; max weight ~75 kg."
+    },
+    {
+      "slug": "hitachi-vsp-e1090",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP E1090",
+      "part_number": null,
+      "family": "VSP E Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 483.0,
+        "depth_mm": 852.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP E Series Family Matrix",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-e-series-family-matrix.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm"
+          ]
+        }
+      ],
+      "notes": "2U controller enclosure; depth 852-892 mm; exact single-enclosure max weight UNVERIFIED."
+    },
+    {
+      "slug": "hitachi-vsp-5200",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP 5200",
+      "part_number": null,
+      "family": "VSP 5000 Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 174.0,
+        "width_mm": 446.0,
+        "depth_mm": 763.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 155.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP 5200/5600 Spec Table",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 2-node controller block (6.9 x 17.6 x 30.1 in); ~155 kg per base block."
+    },
+    {
+      "slug": "hitachi-vsp-5600",
+      "manufacturer": "Hitachi Vantara",
+      "model": "VSP 5600",
+      "part_number": null,
+      "family": "VSP 5000 Series",
+      "generation": null,
+      "category": "storage",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 174.0,
+        "width_mm": 446.0,
+        "depth_mm": 763.0,
+        "status": "verified",
+        "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 180.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "Hitachi Vantara VSP 5200/5600 Spec Table",
+          "source_url": "https://www.hitachivantara.com/en-us/pdf/specifications/virtual-storage-platform-vsp-5200-5600-spec-table.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U controller block (6.9 x 17.6 x 30.1 in); up to ~180 kg per expanded block."
+    }
+  ]
+}

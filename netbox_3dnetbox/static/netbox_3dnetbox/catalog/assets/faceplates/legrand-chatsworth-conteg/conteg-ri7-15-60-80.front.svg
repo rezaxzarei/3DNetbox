@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 320" width="210" height="320">
+  <title>Conteg Ri7-15-60/80 (15U) (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="210" height="320" rx="4" fill="#181b20" stroke="#475569" stroke-width="2"/>
+  <text x="105.0" y="18" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10">Conteg Ri7-15-60/80 (15U)</text>
+  <rect x="16" y="26" width="12" height="264.0" fill="#334155"/>
+  <rect x="182" y="26" width="12" height="264.0" fill="#334155"/>
+  <rect x="28" y="26" width="154" height="264.0" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <line x1="28" y1="272.4" x2="182" y2="272.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="254.8" x2="182" y2="254.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="237.2" x2="182" y2="237.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="219.6" x2="182" y2="219.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="202.0" x2="182" y2="202.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="184.4" x2="182" y2="184.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="166.8" x2="182" y2="166.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="149.2" x2="182" y2="149.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="131.6" x2="182" y2="131.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="114.0" x2="182" y2="114.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="96.4" x2="182" y2="96.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="78.8" x2="182" y2="78.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="61.2" x2="182" y2="61.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="43.6" x2="182" y2="43.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="26.0" x2="182" y2="26.0" stroke="#1e293b" stroke-width="0.8"/>
+</svg>

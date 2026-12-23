@@ -1,0 +1,256 @@
+{
+  "sources_checked": [
+    {
+      "name": "Check Point 6200 Security Gateway Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/6200-security-gateway-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point 6600 Security Gateway Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/6600HS-MHS-security-gateway-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point 7000 Security Gateway Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/7000-security-gateway-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point Quantum Force 9100 Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/quantum-force-9100-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point Quantum Force 9400 Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/quantum-force-9400-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point 16200 Security Gateway Datasheet",
+      "url": "https://www.checkpoint.com/downloads/products/16200-security-gateway-datasheet.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "Check Point Quantum LightSpeed QLS250 Datasheet",
+      "url": "https://community.checkpoint.com/fyrhh23835/attachments/fyrhh23835/appliances-and-gaia/33174/1/ds-QLS250-appliance.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "device_updates": [
+    {
+      "slug": "check-point-sg6200",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 438.0,
+        "depth_mm": 508.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/6200-security-gateway-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.5,
+        "status": "verified"
+      },
+      "category": "firewall",
+      "notes": "1RU (438 x 508 x 44 mm); 6.75 kg base / 7.5 kg Plus; corrected category to firewall.",
+      "provenance": [
+        {
+          "source_name": "Check Point 6200 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/6200-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-sg6600",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 438.0,
+        "depth_mm": 508.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/6600HS-MHS-security-gateway-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 7.5,
+        "status": "verified"
+      },
+      "notes": "1RU (438 x 508 x 44 mm); 7.5 kg.",
+      "provenance": [
+        {
+          "source_name": "Check Point 6600 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/6600HS-MHS-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-sg7000",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 438.0,
+        "depth_mm": 580.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/7000-security-gateway-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 9.0,
+        "status": "verified"
+      },
+      "notes": "1RU (438 x 580 x 44 mm); 8.45 kg base / 9.0 kg Plus.",
+      "provenance": [
+        {
+          "source_name": "Check Point 7000 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/7000-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-sg9100",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 438.0,
+        "depth_mm": 508.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/quantum-force-9100-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 8.03,
+        "status": "verified"
+      },
+      "notes": "1RU (438 x 508 x 44 mm); ~8.03 kg net (14.8 kg gross).",
+      "provenance": [
+        {
+          "source_name": "Check Point Quantum Force 9100 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/quantum-force-9100-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-sg9400",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 438.0,
+        "depth_mm": 508.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/quantum-force-9400-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "notes": "1RU (438 x 508 x 44 mm); gross packaged weight 15.97 kg, net chassis weight UNVERIFIED.",
+      "provenance": [
+        {
+          "source_name": "Check Point Quantum Force 9400 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/quantum-force-9400-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-sg16200",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 442.0,
+        "depth_mm": 610.0,
+        "status": "verified",
+        "source_url": "https://www.checkpoint.com/downloads/products/16200-security-gateway-datasheet.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 18.0,
+        "status": "verified"
+      },
+      "notes": "2U (442 x 610 x 88 mm); 18.0 kg.",
+      "provenance": [
+        {
+          "source_name": "Check Point 16200 Datasheet",
+          "source_url": "https://www.checkpoint.com/downloads/products/16200-security-gateway-datasheet.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "check-point-quantum-lightspeed-qls250",
+      "dimensions_mm": {
+        "height_mm": 88.0,
+        "width_mm": 442.0,
+        "depth_mm": 610.0,
+        "status": "verified",
+        "source_url": "https://community.checkpoint.com/fyrhh23835/attachments/fyrhh23835/appliances-and-gaia/33174/1/ds-QLS250-appliance.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "weight": {
+        "value_kg": 18.0,
+        "status": "verified"
+      },
+      "notes": "Official Check Point datasheet specifies 2U (442 x 610 x 88 mm, 18.0 kg); note upstream DTL lists 1U.",
+      "provenance": [
+        {
+          "source_name": "Check Point QLS250 Datasheet",
+          "source_url": "https://community.checkpoint.com/fyrhh23835/attachments/fyrhh23835/appliances-and-gaia/33174/1/ds-QLS250-appliance.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "u_height": 2.0
+    }
+  ]
+}

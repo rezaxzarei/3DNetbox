@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 391" width="210" height="391">
+  <title>HPE 10622 G2 (22U) (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="210" height="391" rx="4" fill="#181b20" stroke="#475569" stroke-width="2"/>
+  <text x="105.0" y="18" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10">HPE 10622 G2 (22U)</text>
+  <rect x="16" y="26" width="12" height="335.0" fill="#334155"/>
+  <rect x="182" y="26" width="12" height="335.0" fill="#334155"/>
+  <rect x="28" y="26" width="154" height="335.0" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <line x1="28" y1="345.8" x2="182" y2="345.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="330.5" x2="182" y2="330.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="315.3" x2="182" y2="315.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="300.1" x2="182" y2="300.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="284.9" x2="182" y2="284.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="269.6" x2="182" y2="269.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="254.4" x2="182" y2="254.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="239.2" x2="182" y2="239.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="224.0" x2="182" y2="224.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="208.7" x2="182" y2="208.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="193.5" x2="182" y2="193.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="178.3" x2="182" y2="178.3" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="163.0" x2="182" y2="163.0" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="147.8" x2="182" y2="147.8" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="132.6" x2="182" y2="132.6" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="117.4" x2="182" y2="117.4" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="102.1" x2="182" y2="102.1" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="86.9" x2="182" y2="86.9" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="71.7" x2="182" y2="71.7" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="56.5" x2="182" y2="56.5" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="41.2" x2="182" y2="41.2" stroke="#1e293b" stroke-width="0.8"/>
+  <line x1="28" y1="26.0" x2="182" y2="26.0" stroke="#1e293b" stroke-width="0.8"/>
+</svg>

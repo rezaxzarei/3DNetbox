@@ -1,0 +1,1069 @@
+{
+  "sources_checked": [
+    {
+      "name": "MikroTik Product Catalog & Specification Pages (mikrotik.com/product/*)",
+      "url": "https://mikrotik.com/products",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Open robots.txt (User-agent: * / Disallow:). Direct HTTP 200 verified across 25 target CCR, CRS, CSS, hEX, RB5009, RouterBOARD, and wireless product pages."
+    },
+    {
+      "name": "MikroTik Official Product Brochures & Dimension Sheets (cdn.mikrotik.com)",
+      "url": "https://cdn.mikrotik.com/web-assets/product_files/CRS518-16XS-2XQ-RM_220739.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok",
+      "notes": "Direct HTTP 200 PDF brochures used for CRS518-16XS-2XQ-RM, CRS520-4XS-16XQ-RM, cAP ax, and hAP ax3 where dimensions are omitted from the HTML spec table."
+    }
+  ],
+  "known_gaps": [
+    "MikroTik product pages do not consistently publish net device weights; models without DTL weight retain weight.status='UNVERIFIED' pending brochure/shipping-weight verification.",
+    "MikroTik marks retired hardware as 'Discontinued' on product pages without publishing formal calendar EOS/EOL dates; discontinued CCR1000 models are recorded with lifecycle.status='eos' and null dates.",
+    "Remaining 95 baseline MikroTik models (older RB2011/RB951/SXT/wAP/hAP/CRS1xx/2xx variants and 8 PSU/PoE modules) retain T0/UNVERIFIED dimensions pending Batch 2 enrichment."
+  ],
+  "device_updates": [
+    {
+      "slug": "mikrotik-ccr1009-7g-1c-1s-plus",
+      "family": "CCR1009",
+      "generation": "CCR1000 (Tilera)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 175.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/CCR1009-7G-1C-1Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/CCR1009-7G-1C-1Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount Cloud Core Router (443 x 175 x 44 mm on mikrotik.com). Marked Discontinued on mikrotik.com; exact EOS/EOL dates not published by MikroTik.",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR1009-7G-1C-1S+)",
+          "source_url": "https://mikrotik.com/product/CCR1009-7G-1C-1Splus",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "8f01af7ed289d0922b8d54efdeafeee49defc454002fb20bf381e6b828c41555",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr1036-8g-2s-plus",
+      "family": "CCR1036",
+      "generation": "CCR1000 (Tilera)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 193.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/CCR1036-8G-2Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/CCR1036-8G-2Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount Cloud Core Router (443 x 193 x 44 mm on mikrotik.com). Marked Discontinued on mikrotik.com; exact EOS/EOL dates not published by MikroTik.",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR1036-8G-2S+)",
+          "source_url": "https://mikrotik.com/product/CCR1036-8G-2Splus",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "b08f2473e8d145702e9b64b67d3d7886a7960faa7c51f3beff876759f91eb20f",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr1072-1g-8s-plus",
+      "family": "CCR1072",
+      "generation": "CCR1000 (Tilera)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 315.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/CCR1072-1G-8Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/CCR1072-1G-8Splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount 72-core Cloud Core Router (443 x 315 x 44 mm on mikrotik.com). Marked Discontinued on mikrotik.com; exact EOS/EOL dates not published by MikroTik.",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR1072-1G-8S+)",
+          "source_url": "https://mikrotik.com/product/CCR1072-1G-8Splus",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "f71c9b89ea5fb3221cb7beceebd24990db2a4b1644c17d5188c9008eb5c6e27e",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr2004-1g-12s-plus-2xs",
+      "family": "CCR2004",
+      "generation": "CCR2000 (ARM64)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 224.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/ccr2004_1g_12s_2xs",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/ccr2004_1g_12s_2xs",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount Cloud Core Router with 12x 10G SFP+ and 2x 25G SFP28 (443 x 224 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR2004-1G-12S+2XS)",
+          "source_url": "https://mikrotik.com/product/ccr2004_1g_12s_2xs",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "3b3d0cf4ace60456ae5861f7c66e403a30cabcf86771a2fc8d9af01a7e6f7964",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr2004-16g-2s-plus",
+      "family": "CCR2004",
+      "generation": "CCR2000 (ARM64)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 210.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/ccr2004_16g_2splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/ccr2004_16g_2splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount Cloud Core Router with 16x GbE and 2x 10G SFP+ (443 x 210 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR2004-16G-2S+)",
+          "source_url": "https://mikrotik.com/product/ccr2004_16g_2splus",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "03094be2e9daaf44422bd6636eaa4d8aa20cce01a5f6cfa8e96761424437fa49",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr2116-12g-4s-plus",
+      "family": "CCR2116",
+      "generation": "CCR2000 (ARM64)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 199.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/ccr2116_12g_4splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/ccr2116_12g_4splus",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount 16-core ARM Cloud Core Router (443 x 199 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR2116-12G-4S+)",
+          "source_url": "https://mikrotik.com/product/ccr2116_12g_4splus",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "f56ac3d0de9907ad201eb932e0f389301bf2d5e7d7ce84b7971bdcff73b2bf4d",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-ccr2216-1g-12xs-2xq",
+      "family": "CCR2216",
+      "generation": "CCR2000 (ARM64)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 367.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/ccr2216_1g_12xs_2xq",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/ccr2216_1g_12xs_2xq",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount 100G Cloud Core Router with 2x QSFP28 and 12x SFP28 (443 x 367 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CCR2216-1G-12XS-2XQ)",
+          "source_url": "https://mikrotik.com/product/ccr2216_1g_12xs_2xq",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "4f05871b44847a58d1a32315ecac1e470d3623966a319541b7efb3d23a93fa8f",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs305-1g-4s-plus-in",
+      "family": "CRS305",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 28.0,
+        "width_mm": 141.0,
+        "depth_mm": 115.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs305_1g_4s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs305_1g_4s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact desktop fanless 4x 10G SFP+ + 1x GbE Cloud Router Switch (141 x 115 x 28 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS305-1G-4S+IN)",
+          "source_url": "https://mikrotik.com/product/crs305_1g_4s_in",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "ea685a0584597bd57e05ada6f6f50153c756d30d2b3e40432a7bb47284daf229",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs317-1g-16s-plus-rm",
+      "family": "CRS317",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 224.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs317_1g_16s_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs317_1g_16s_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 16x 10G SFP+ Cloud Router Switch with passive cooling and redundant PSUs (443 x 224 x 44 mm on mikrotik.com). Category corrected from baseline DTL inference.",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS317-1G-16S+RM)",
+          "source_url": "https://mikrotik.com/product/crs317_1g_16s_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "15abdadb00b07f6c6fbca417a600b5087dfb8b2a6598b396004358889fd1704e",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs326-24g-2s-plus-rm",
+      "family": "CRS326",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 144.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/CRS326-24G-2SplusRM",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/CRS326-24G-2SplusRM",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 24x GbE + 2x 10G SFP+ Cloud Router Switch (443 x 144 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS326-24G-2S+RM)",
+          "source_url": "https://mikrotik.com/product/CRS326-24G-2SplusRM",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "d8f7d74544f8c4b11d9bb2e571290bc09f0b6e6265a1101f120879cb979b2073",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs326-24s-plus-2q-plus-rm",
+      "family": "CRS326",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 200.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs326_24s_2q_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs326_24s_2q_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 24x 10G SFP+ + 2x 40G QSFP+ Cloud Router Switch (443 x 200 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS326-24S+2Q+RM)",
+          "source_url": "https://mikrotik.com/product/crs326_24s_2q_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "bd084c65815fac16a5808be3ea6205cf17ab61e6c35b49ecb468abb2c7d90d00",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs328-24p-4s-plus-rm",
+      "family": "CRS328",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 300.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs328_24p_4s_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs328_24p_4s_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 24x GbE PoE-out + 4x 10G SFP+ Cloud Router Switch (443 x 300 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS328-24P-4S+RM)",
+          "source_url": "https://mikrotik.com/product/crs328_24p_4s_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "fa4b5425c1f0343ec4cedd386db01c03f7b4fcf65edf13bdd440320c09be5095",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs354-48g-4s-plus-2q-plus-rm",
+      "family": "CRS354",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 297.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs354_48g_4splus2qplusrm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs354_48g_4splus2qplusrm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 48x GbE + 4x 10G SFP+ + 2x 40G QSFP+ Cloud Router Switch (listed as 297 x 443 x 44 mm D x W x H on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS354-48G-4S+2Q+RM)",
+          "source_url": "https://mikrotik.com/product/crs354_48g_4splus2qplusrm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "7e6419bb422b6a4ca80711f99419ba4768af73c29a67933d7718a35c24917c90",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs354-48p-4s-plus-2q-plus-rm",
+      "family": "CRS354",
+      "generation": "CRS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 382.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs354_48p_4s_2q_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs354_48p_4s_2q_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 48x GbE PoE-out + 4x 10G SFP+ + 2x 40G QSFP+ Cloud Router Switch (443 x 382 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS354-48P-4S+2Q+RM)",
+          "source_url": "https://mikrotik.com/product/crs354_48p_4s_2q_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "a6e531df47eaf1d44fa9ad155dd6aabd3d7c8aec3fa43909b30d0f67dbd609ff",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs504-4xq-in",
+      "family": "CRS504",
+      "generation": "CRS5xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 320.0,
+        "depth_mm": 185.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/crs504_4xq_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs504_4xq_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact 1U desktop/rackmount 4x 100G QSFP28 Cloud Router Switch (320 x 185 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CRS504-4XQ-IN)",
+          "source_url": "https://mikrotik.com/product/crs504_4xq_in",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "3ebe9c19239a95a6720f99db943bf4e870a9cacc887145163d5d79f6e11243f5",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs518-16xs-2xq",
+      "family": "CRS518",
+      "generation": "CRS5xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.5,
+        "width_mm": 443.0,
+        "depth_mm": 265.0,
+        "status": "verified",
+        "source_url": "https://cdn.mikrotik.com/web-assets/product_files/CRS518-16XS-2XQ-RM_220739.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs518_16xs_2xq",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 16x 25G SFP28 + 2x 100G QSFP28 Cloud Router Switch (443 x 265 x 44.5 mm in official brochure PDF; product code CRS518-16XS-2XQ-RM).",
+      "provenance": [
+        {
+          "source_name": "MikroTik CRS518-16XS-2XQ-RM Official Brochure PDF",
+          "source_url": "https://cdn.mikrotik.com/web-assets/product_files/CRS518-16XS-2XQ-RM_220739.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "b6b84d5667c8dfcc152586eb1d13429d07667df423b91e5d58de5ec5f76c198c",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        },
+        {
+          "source_name": "MikroTik Official Product Page (CRS518-16XS-2XQ-RM)",
+          "source_url": "https://mikrotik.com/product/crs518_16xs_2xq",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "0f47754ff65fbb4fbad688d19c70a238f2219e072e6cc0dd19206c47ef131088",
+          "fields_sourced": [
+            "lifecycle",
+            "family",
+            "generation",
+            "category",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-crs520-4xs-16xq",
+      "family": "CRS520",
+      "generation": "CRS5xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 367.0,
+        "status": "verified",
+        "source_url": "https://cdn.mikrotik.com/web-assets/product_files/CRS520-4XS-16XQ-RM_250549.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/crs520_4xs_16xq_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount 16x 100G QSFP28 + 4x 25G SFP28 Cloud Router Switch (443 x 367 x 44 mm in official brochure PDF; product code CRS520-4XS-16XQ-RM).",
+      "provenance": [
+        {
+          "source_name": "MikroTik CRS520-4XS-16XQ-RM Official Brochure PDF",
+          "source_url": "https://cdn.mikrotik.com/web-assets/product_files/CRS520-4XS-16XQ-RM_250549.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "b74e312f585e098b80416fa1cba44235d865a45adc94cfccecd0c5b8f743bb93",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        },
+        {
+          "source_name": "MikroTik Official Product Page (CRS520-4XS-16XQ-RM)",
+          "source_url": "https://mikrotik.com/product/crs520_4xs_16xq_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "7bb35361f16a4d935bdcec2878ce73bfe8f67fca2811ccabd16befe7d99fc63e",
+          "fields_sourced": [
+            "lifecycle",
+            "family",
+            "generation",
+            "category",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-css326-24g-2s-plus-rm",
+      "family": "CSS326",
+      "generation": "CSS3xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 144.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/CSS326-24G-2SplusRM",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/CSS326-24G-2SplusRM",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U rackmount SwOS 24x GbE + 2x 10G SFP+ Cloud Smart Switch (443 x 144 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CSS326-24G-2S+RM)",
+          "source_url": "https://mikrotik.com/product/CSS326-24G-2SplusRM",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "fc630366649e84fce59d776f1e25da729675fbfb459b22a23c1768f2cd17e992",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-css610-8g-2s-plus-in",
+      "family": "CSS610",
+      "generation": "CSS6xx",
+      "category": "switch",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 200.0,
+        "depth_mm": 164.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/css610_8g_2s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/css610_8g_2s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact SwOS 8x GbE + 2x 10G SFP+ Cloud Smart Switch (200 x 164 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (CSS610-8G-2S+IN)",
+          "source_url": "https://mikrotik.com/product/css610_8g_2s_in",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "a398bbc4343f3aabaf20549b4b9368101e1a5d4e457885ad9d1a7d8e1598d494",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-hex",
+      "family": "hEX",
+      "generation": "RB750",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 28.0,
+        "width_mm": 113.0,
+        "depth_mm": 89.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/RB750Gr3",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/RB750Gr3",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact desktop 5x GbE router, product code RB750Gr3 (113 x 89 x 28 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (RB750Gr3)",
+          "source_url": "https://mikrotik.com/product/RB750Gr3",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "7246e9dc19f26097170e9814037a4893ebce801b37de9a5e6983dacbef6bed0d",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-rb5009ug-plus-s-plus-in",
+      "family": "RB5009",
+      "generation": "RB5009",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 22.0,
+        "width_mm": 220.0,
+        "depth_mm": 125.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/rb5009ug_s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/rb5009ug_s_in",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact metal desktop/rack-kit router with 7x GbE, 1x 2.5GbE, and 1x 10G SFP+ (220 x 125 x 22 mm on mikrotik.com; up to 4 units mount in 1U via K-79 kit).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (RB5009UG+S+IN)",
+          "source_url": "https://mikrotik.com/product/rb5009ug_s_in",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "1582f031a0c5425e9b52650e3b8a0c70b912ca959bdbcd016d87e70365b1ec7b",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-rb4011igs-plus-rm",
+      "family": "RB4011",
+      "generation": "RB4011",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 30.0,
+        "width_mm": 228.0,
+        "depth_mm": 120.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/rb4011igs_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/rb4011igs_rm",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Compact 10x GbE + 1x 10G SFP+ router with included 1U rackmount ears (chassis 228 x 120 x 30 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (RB4011iGS+RM)",
+          "source_url": "https://mikrotik.com/product/rb4011igs_rm",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "ef598aed09e73c4c2fd5a394321890c72983423e0c41cac213f120cef912dd32",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-rb1100ahx4",
+      "family": "RB1100",
+      "generation": "RB1100",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 44.0,
+        "width_mm": 443.0,
+        "depth_mm": 148.0,
+        "status": "verified",
+        "source_url": "https://mikrotik.com/product/rb1100ahx4",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/rb1100ahx4",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "1U 19-inch rackmount 13x GbE RouterBOARD router, product code RB1100x4 (443 x 148 x 44 mm on mikrotik.com).",
+      "provenance": [
+        {
+          "source_name": "MikroTik Official Product Page (RB1100x4)",
+          "source_url": "https://mikrotik.com/product/rb1100ahx4",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "84e05edf814d2ea5acb06270fa8eff032289925799f996ce825067d20f9efb34",
+          "fields_sourced": [
+            "dimensions_mm",
+            "fidelity_tier",
+            "family",
+            "generation",
+            "category"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-cap-ax",
+      "family": "cAP",
+      "generation": "Wi-Fi 6 (ax)",
+      "category": "wireless_ap",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 48.0,
+        "width_mm": 228.0,
+        "depth_mm": 228.0,
+        "status": "verified",
+        "source_url": "https://cdn.mikrotik.com/web-assets/product_files/cAPax_240151.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/cap_ax",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Ceiling-mounted circular Wi-Fi 6 access point, product code cAPGi-5HaxD2HaxD (diameter 228 mm x height 48 mm in official brochure PDF).",
+      "provenance": [
+        {
+          "source_name": "MikroTik cAP ax Official Brochure PDF",
+          "source_url": "https://cdn.mikrotik.com/web-assets/product_files/cAPax_240151.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "1731592cadd2ec21c3a684e00e9be98916e97a14e9a4fbea9b21b667be6331fb",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        },
+        {
+          "source_name": "MikroTik Official Product Page (cAPGi-5HaxD2HaxD)",
+          "source_url": "https://mikrotik.com/product/cap_ax",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "47e3e65ed4f5adc3d2dd565b01eb62caf6fc8d0e24fd0fd2bbd871740a8144f1",
+          "fields_sourced": [
+            "lifecycle",
+            "family",
+            "generation",
+            "category",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mikrotik-c53uig-plus-5hpaxd2hpaxd",
+      "family": "hAP",
+      "generation": "Wi-Fi 6 (ax)",
+      "category": "router",
+      "fidelity_tier": "T2",
+      "dimensions_mm": {
+        "height_mm": 39.0,
+        "width_mm": 251.0,
+        "depth_mm": 130.0,
+        "status": "verified",
+        "source_url": "https://cdn.mikrotik.com/web-assets/product_files/hAPax3_250351.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "lifecycle": {
+        "status": "active",
+        "eos_date": null,
+        "eol_date": null,
+        "source_url": "https://mikrotik.com/product/hap_ax3",
+        "retrieved_at": "2026-12-22"
+      },
+      "notes": "Desktop Wi-Fi 6 wireless router hAP ax3, product code C53UiG+5HPaxD2HPaxD (251 x 130 x 39 mm chassis excluding antennas in official brochure PDF).",
+      "provenance": [
+        {
+          "source_name": "MikroTik hAP ax3 Official Brochure PDF",
+          "source_url": "https://cdn.mikrotik.com/web-assets/product_files/hAPax3_250351.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "574514d8999a7efb3e47098830c460ec25503cefda07a86a165238b2de0ce8a5",
+          "fields_sourced": [
+            "dimensions_mm"
+          ]
+        },
+        {
+          "source_name": "MikroTik Official Product Page (C53UiG+5HPaxD2HPaxD)",
+          "source_url": "https://mikrotik.com/product/hap_ax3",
+          "retrieved_at": "2026-12-22",
+          "license": "vendor_proprietary_facts_only",
+          "redistributable": "no",
+          "source_sha256": "94de1edfd41d7f3c59bc0ef033c0bab0afee0ca611070888a9c66549b979a6d0",
+          "fields_sourced": [
+            "lifecycle",
+            "family",
+            "generation",
+            "category",
+            "fidelity_tier"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3504 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "Sophos",
+  "vendor_slug": "sophos",
+  "aliases": [],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: Sophos"
+    }
+  ],
+  "known_gaps": [
+    "mm dimensions require datasheet verification."
+  ],
+  "devices": [
+    {
+      "slug": "sophos-ap6-420e",
+      "manufacturer": "Sophos",
+      "model": "AP6 420E",
+      "part_number": "AP6 420E",
+      "family": "AP6",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "LAN",
+            "type": "2.5gbase-t",
+            "poe_mode": "pd",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "WiFi",
+            "type": "ieee802.11ax"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/AP6-420E.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/AP6-420E.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "13988236b6a0367c25e3d750ab6d4aa4c2559bc155018223f87de89dc563cbc7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-apx320",
+      "manufacturer": "Sophos",
+      "model": "APX320",
+      "part_number": "APX320",
+      "family": "APX32",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.5,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "ETH0/POE",
+            "type": "1000base-t",
+            "poe_mode": "pd",
+            "poe_type": "type1-ieee802.3af"
+          },
+          {
+            "name": "WiFi",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/APX320.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/APX320.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f2b23a6cb037a24ee30f5691c4081114928ae7f15ac3934123182f9bc78e644c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-apx530",
+      "manufacturer": "Sophos",
+      "model": "APX530",
+      "part_number": "APX530",
+      "family": "APX53",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "ETH0/POE",
+            "type": "1000base-t",
+            "poe_mode": "pd",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "ETH1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "WiFi",
+            "type": "ieee802.11ac"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 3,
+        "console_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/APX530.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/APX530.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cb7a80c561ba9146405573214accdd353c0ef3a95ceb4b98cd2d10312a1257c3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-sd-red-20",
+      "manufacturer": "Sophos",
+      "model": "SD-RED 20",
+      "part_number": null,
+      "family": "SD-RED",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "WAN1 SFP",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "WAN1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 23,
+            "allocated_draw": 6
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 23,
+            "allocated_draw": 6
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 6,
+        "console_ports": 1,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/SD-RED-20.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/SD-RED-20.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "84801dbf2b940683047a7b0ff1567396b269b08f331188cfd8327716a707e337",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-sd-red-60",
+      "manufacturer": "Sophos",
+      "model": "SD-RED 60",
+      "part_number": null,
+      "family": "SD-RED",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.0,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "WAN1 SFP",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "WAN1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "WAN2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN1",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "LAN2",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "LAN3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 63,
+            "allocated_draw": 12
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 63,
+            "allocated_draw": 12
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 1,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/SD-RED-60.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/SD-RED-60.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a504fe91f87493f1e3405a1cda55b0832ce550b2addfa46eea75f489563736ab",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-135w",
+      "manufacturer": "Sophos",
+      "model": "XG 135w",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.9,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Gig-E 1",
+            "type": "1000base-t",
+            "label": "1/LAN"
+          },
+          {
+            "name": "Gig-E 2",
+            "type": "1000base-t",
+            "label": "2/WAN"
+          },
+          {
+            "name": "Gig-E 3",
+            "type": "1000base-t",
+            "label": "3/DMZ"
+          },
+          {
+            "name": "Gig-E 4",
+            "type": "1000base-t",
+            "label": "4"
+          },
+          {
+            "name": "Gig-E 5",
+            "type": "1000base-t",
+            "label": "5"
+          },
+          {
+            "name": "Gig-E 6",
+            "type": "1000base-t",
+            "label": "6"
+          },
+          {
+            "name": "Gig-E 7",
+            "type": "1000base-t",
+            "label": "7"
+          },
+          {
+            "name": "Gig-E 8",
+            "type": "1000base-t",
+            "label": "8"
+          },
+          {
+            "name": "SFP",
+            "type": "1000base-x-sfp",
+            "label": "9"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          },
+          {
+            "name": "USB3",
+            "type": "usb-mini-a",
+            "label": "COM"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU1",
+            "type": "dc-terminal",
+            "maximum_draw": 36,
+            "label": "DC IN 1",
+            "description": "DC: 12V, 100-240VAC, 36W@50-60 Hz"
+          },
+          {
+            "name": "PSU2",
+            "type": "dc-terminal",
+            "label": "DC IN 2",
+            "description": "Optional 2nd redundant power supply"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 4,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-135w.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-135w.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a7acfda02f6c18b7e68244ae93ae308edb1755f4d606c7d73037906f81be0cd3",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-210",
+      "manufacturer": "Sophos",
+      "model": "XG 210",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Gig-E 1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Gig-E 2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Gig-E 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Gig-E 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Gig-E 5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Gig-E 6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "SFP(1)",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "SFP(2)",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a",
+            "description": "USB 3.0 Front"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a",
+            "description": "USB 3.0 Front"
+          },
+          {
+            "name": "USB3",
+            "type": "usb-micro-a",
+            "description": "Front"
+          },
+          {
+            "name": "USB4",
+            "type": "usb-a",
+            "description": "USB 3.0 Rear"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 35
+          },
+          {
+            "name": "PSU-EXT",
+            "type": "dc-terminal"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "SFP(1)",
+            "position": "1"
+          },
+          {
+            "name": "SFP(2)",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 5,
+        "power_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-210.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-210.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2f64a063abc7624c0c369d547140ab110adfc225309d1cea2df247e967086245",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-310",
+      "manufacturer": "Sophos",
+      "model": "XG 310",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 5.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1/LAN",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2/WAN",
+            "type": "1000base-t"
+          },
+          {
+            "name": "3/DMZ",
+            "type": "1000base-t"
+          },
+          {
+            "name": "4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "9",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "10",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "12",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console1",
+            "type": "rj-45",
+            "label": "COM"
+          },
+          {
+            "name": "Console2",
+            "type": "usb-micro-a",
+            "label": "COM"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PSU",
+            "type": "iec-60320-c14",
+            "maximum_draw": 49
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 12,
+        "console_ports": 2,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-310.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-310.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3dd1de0fa8adb7f05e647762f4c52c64ebf1431099acea897616e70cce03c541",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-650",
+      "manufacturer": "Sophos",
+      "model": "XG 650",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "console_server",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT 1",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "MGMT 2",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_server_ports": [
+          {
+            "name": "COM",
+            "type": "rj-45"
+          },
+          {
+            "name": "Front USB 1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Front USB 2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Rear USB 1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Rear USB 2",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          },
+          {
+            "name": "C",
+            "position": "C"
+          },
+          {
+            "name": "D",
+            "position": "D"
+          },
+          {
+            "name": "Front Hard Disk 1",
+            "position": "FHDD 1"
+          },
+          {
+            "name": "Front Hard Disk 2",
+            "position": "FHDD 2"
+          },
+          {
+            "name": "Rear Fan 1",
+            "position": "RF 1"
+          },
+          {
+            "name": "Rear Fan 2",
+            "position": "RF 2"
+          },
+          {
+            "name": "Rear Fan 3",
+            "position": "RF 3"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2,
+        "console_server_ports": 5,
+        "module_bays": 9
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-650.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-650.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f9f49f06274227e75412670b7db5fd5238c4d8d990597f3d94ccbd5a022a0677",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-86",
+      "manufacturer": "Sophos",
+      "model": "XG 86",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.75,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM",
+            "type": "rj-45"
+          },
+          {
+            "name": "Micro-USB",
+            "type": "usb-micro-b"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In",
+            "type": "dc-terminal",
+            "maximum_draw": 21,
+            "allocated_draw": 12,
+            "description": "External power supply, 12V DC, 24W"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4,
+        "console_ports": 4,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-86.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-86.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d59108fa0c17fc5510f2c34861308d0682490fece3736f9a258bf5bb95883f7c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xg-86w",
+      "manufacturer": "Sophos",
+      "model": "XG 86w",
+      "part_number": null,
+      "family": "XG",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 0.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "passive",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.75,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "WiFi",
+            "type": "ieee802.11ac",
+            "description": "2.4 GHz / 5 GHz, 2x2:2 MIMO, 2 external antennas"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM",
+            "type": "rj-45"
+          },
+          {
+            "name": "Micro-USB",
+            "type": "usb-micro-b"
+          },
+          {
+            "name": "USB1",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          },
+          {
+            "name": "USB2",
+            "type": "usb-a",
+            "description": "USB 2.0"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In",
+            "type": "dc-terminal",
+            "maximum_draw": 21,
+            "allocated_draw": 12,
+            "description": "External power supply, 12V DC, 24W"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 5,
+        "console_ports": 4,
+        "power_ports": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-86w.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XG-86w.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f8ccd4c761a57b1a4e556e923c5be8c5a7da4551db0cd3e58cc0bca1389a42cd",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-107",
+      "manufacturer": "Sophos",
+      "model": "XGS 107",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port8",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "dc-terminal",
+            "maximum_draw": 54,
+            "allocated_draw": 26
+          },
+          {
+            "name": "DC In 2",
+            "type": "dc-terminal",
+            "maximum_draw": 54,
+            "allocated_draw": 26
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 2,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-107.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-107.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "3681cad447c79bd689dd416ab4bcd116de0c657ebd37b49d39627832e8a1d8f2",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-108",
+      "manufacturer": "Sophos",
+      "model": "XGS 108",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 1.8,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port3",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port4",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port5",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port6",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "dc-terminal",
+            "maximum_draw": 28,
+            "allocated_draw": 22
+          },
+          {
+            "name": "DC In 2",
+            "type": "dc-terminal",
+            "maximum_draw": 28,
+            "allocated_draw": 22
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 2,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-108.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-108.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fe51523fa30d3f6c4e5525dc6d957637e4f609323f3cff62ef40db5200039cd6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-116",
+      "manufacturer": "Sophos",
+      "model": "XGS 116",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.2,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port8",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "Port9",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "dc-terminal",
+            "maximum_draw": 150,
+            "allocated_draw": 28
+          },
+          {
+            "name": "DC In 2",
+            "type": "dc-terminal",
+            "maximum_draw": 150,
+            "allocated_draw": 28
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 9,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-116.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-116.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "79895a110c1e0ea775c674c4bab659212f50860ba291f04b95f83bd79427cd0f",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-118",
+      "manufacturer": "Sophos",
+      "model": "XGS 118",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "ups",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "Port1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port3",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port4",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port5",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port6",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port7",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port8",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port9",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "dc-terminal",
+            "maximum_draw": 150,
+            "allocated_draw": 28
+          },
+          {
+            "name": "DC In 2",
+            "type": "dc-terminal",
+            "maximum_draw": 150,
+            "allocated_draw": 28
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-118.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-118.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "441a33a779d6b674f983dc4e9c3893d4ff3248fdd350459009d3484c8dd95489",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-126",
+      "manufacturer": "Sophos",
+      "model": "XGS 126",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "PortF2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port11",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "Port12",
+            "type": "1000base-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 76,
+            "allocated_draw": 30
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 76,
+            "allocated_draw": 30
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 14,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-126.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-126.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "06f0e18fcf3af2cd6091f9846ba6b59509f0546e6bdff560c3a6227a89fd7c02",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-128",
+      "manufacturer": "Sophos",
+      "model": "XGS 128",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port2",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port3",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port4",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port5",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port6",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port7",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port8",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port9",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 30,
+            "allocated_draw": 27
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 30,
+            "allocated_draw": 27
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-128.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-128.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "deeaf2057959d4b15765491009684d732f94b7f9c4157045f57ce937a1b0d6c4",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-136",
+      "manufacturer": "Sophos",
+      "model": "XGS 136",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "PortF2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port9",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port10",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port11",
+            "type": "2.5gbase-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "Port12",
+            "type": "2.5gbase-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 76,
+            "allocated_draw": 30
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 76,
+            "allocated_draw": 30
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 14,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-136.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-136.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b4a58f4f2dbaa8d534c3d5e9fc6f6b61de626a5172fd2d5cd265aec255180df1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-138",
+      "manufacturer": "Sophos",
+      "model": "XGS 138",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "left-to-right",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 2.4,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "PortF1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "PortF2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "2.5gbase-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          },
+          {
+            "name": "Port6",
+            "type": "2.5gbase-t",
+            "poe_mode": "pse",
+            "poe_type": "type2-ieee802.3at"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "DC In 1",
+            "type": "other",
+            "maximum_draw": 121,
+            "allocated_draw": 33
+          },
+          {
+            "name": "DC In 2",
+            "type": "other",
+            "maximum_draw": 121,
+            "allocated_draw": 33
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8,
+        "console_ports": 2,
+        "power_ports": 2,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-138.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-138.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "fcaf132e213c1c283f19b99ae1a17f540211e2f89eb8b81a4c574866047b1b2a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-2100",
+      "manufacturer": "Sophos",
+      "model": "XGS 2100",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "F1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "F2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "LAN 1 (LAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 2 (WAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 8",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "internal-PS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 201,
+            "allocated_draw": 50
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 2,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-2100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-2100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "98f75d6eb0e9fb6e06efcd2a97fa6839b61c88e5c682be88e31ba77a23f8c32b",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-2300",
+      "manufacturer": "Sophos",
+      "model": "XGS 2300",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "F1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "F2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "LAN 1 (LAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 2 (WAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 8",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "internal-PS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 201,
+            "allocated_draw": 50
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 2,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-2300.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-2300.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7491946a96ae6e33bbb1d451b3a7015224c5e2e7e06d21eee5a8b488bfcaca87",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-3100",
+      "manufacturer": "Sophos",
+      "model": "XGS 3100",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "F1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F3",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "F4",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "LAN 1 (LAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 2 (WAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 8",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "internal-PS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 201,
+            "allocated_draw": 50
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 2,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-3100.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-3100.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "533934dc55c51bac6bc0357db26964b494b2cfc13cb66ab858c3e5367d97aabb",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-3300",
+      "manufacturer": "Sophos",
+      "model": "XGS 3300",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "appliance_other",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 4.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "F1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F3",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "F4",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "LAN 1 (LAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 2 (WAN)",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "LAN 8",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "internal-PS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 201,
+            "allocated_draw": 50
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 2,
+        "power_ports": 1,
+        "module_bays": 1
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-3300.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-3300.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9cc6494aa8857fcbdda09cfa6aa9d3f009d070da0d94837246a98cf7b68edb55",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgs-4300",
+      "manufacturer": "Sophos",
+      "model": "XGS 4300",
+      "part_number": null,
+      "family": "XGS",
+      "generation": null,
+      "category": "firewall",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "side-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.7,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "MGMT",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "F1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "F3",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "F4",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "Port1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "Port5",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port6",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port7",
+            "type": "2.5gbase-t"
+          },
+          {
+            "name": "Port8",
+            "type": "2.5gbase-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "COM Serial",
+            "type": "rj-45"
+          },
+          {
+            "name": "COM USB",
+            "type": "usb-micro-b"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "internal-PS",
+            "type": "iec-60320-c14",
+            "maximum_draw": 268,
+            "allocated_draw": 131
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "A",
+            "position": "A"
+          },
+          {
+            "name": "B",
+            "position": "B"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 2,
+        "power_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-4300.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/Sophos/XGS-4300.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "41cf984f1bc949eedb5ee2ce62064647627b170ecfcd65ca658661c3c624ea9e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "slug": "sophos-4-port-10gbe-sfp-flexi-port-module",
+      "manufacturer": "Sophos",
+      "model": "4 port 10GbE SFP+ Flexi Port module",
+      "part_number": "XSAZTCHF4",
+      "module_class": "transceiver",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}4",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 4
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XSAZTCHF4.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XSAZTCHF4.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d92cd960cc79d0f68dc4d8f26439b686a2d0793b7ab0071c6150b6fba3621003",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-80mm-hot-swap-fan",
+      "manufacturer": "Sophos",
+      "model": "80mm Hot Swap Fan",
+      "part_number": null,
+      "module_class": "fan_tray",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/80mm-Hot-Swap-Fan.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/80mm-Hot-Swap-Fan.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "846ea263ae7839832422ecd423453510e9de460a71286a2cde056856eaa3baa8",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-m1w-6460p",
+      "manufacturer": "Sophos",
+      "model": "M1W-6460P",
+      "part_number": "B011300011",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 800
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/B011300011.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/B011300011.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ca2ada8ca0ff64d8d1925d1271a16274f03fcfb9aacb96b5da3c4c121ff79441",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgcztchf2",
+      "manufacturer": "Sophos",
+      "model": "XGCZTCHF2",
+      "part_number": "XGCZTCHF2",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}-1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "{module}-2",
+            "type": "10gbase-x-sfpp"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 2
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XGCZTCHF2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XGCZTCHF2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "461876ad2491b85b1bec992bb0d4dfa175173c1e7fbece802ac559785894bfbd",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sophos-xgcztchf8",
+      "manufacturer": "Sophos",
+      "model": "XGCZTCHF8",
+      "part_number": "XGCZTCHF8",
+      "module_class": "line_card",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "interfaces": [
+          {
+            "name": "{module}1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "{module}8",
+            "type": "1000base-t"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 8
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XGCZTCHF8.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/Sophos/XGCZTCHF8.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "227195163592caf39141a223f88ec0bbba0ddcb28a732b2d282e9e17073beac4",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

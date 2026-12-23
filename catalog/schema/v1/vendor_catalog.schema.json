@@ -1,0 +1,293 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://3dnetbox.local/schema/v1/vendor_catalog.schema.json",
+  "title": "3DNetbox Vendor Hardware Catalog (v1)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "vendor",
+    "vendor_slug",
+    "retrieved_at",
+    "sources_checked",
+    "known_gaps",
+    "devices",
+    "modules",
+    "racks",
+    "module_bay_types"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "vendor": { "type": "string", "minLength": 1 },
+    "vendor_slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+    "sources_checked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "url", "retrieved_at", "access_status"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+          "access_status": { "type": "string", "enum": ["ok", "blocked_waf", "partial", "timeout"] },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "known_gaps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "devices": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/deviceRecord" }
+    },
+    "modules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/moduleRecord" }
+    },
+    "racks": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/rackRecord" }
+    },
+    "module_bay_types": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/moduleBayTypeRecord" }
+    }
+  },
+  "$defs": {
+    "deviceRecord": {
+      "type": "object",
+      "required": [
+        "slug",
+        "manufacturer",
+        "model",
+        "family",
+        "category",
+        "u_height",
+        "is_full_depth",
+        "dimensions_mm",
+        "weight",
+        "lifecycle",
+        "fidelity_tier",
+        "components",
+        "source_url",
+        "retrieved_at",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[-a-z0-9_]+$" },
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "model": { "type": "string", "minLength": 1 },
+        "part_number": { "type": ["string", "null"] },
+        "family": { "type": "string", "minLength": 1 },
+        "generation": { "type": ["string", "null"] },
+        "category": {
+          "type": "string",
+          "enum": [
+            "server",
+            "blade_chassis",
+            "blade_server",
+            "storage",
+            "switch",
+            "modular_switch",
+            "router",
+            "firewall",
+            "adc_load_balancer",
+            "wireless_controller",
+            "wireless_ap",
+            "console_server",
+            "patch_panel",
+            "odf_fiber_enclosure",
+            "pdu",
+            "ups",
+            "ats_sts",
+            "power_facility",
+            "cooling_unit",
+            "kvm_drawer",
+            "rack_accessory",
+            "appliance_other"
+          ]
+        },
+        "u_height": { "type": "number", "minimum": 0 },
+        "is_full_depth": { "type": "boolean" },
+        "is_powered": { "type": "boolean" },
+        "subdevice_role": { "type": ["string", "null"], "enum": ["parent", "child", null] },
+        "airflow": { "type": ["string", "null"] },
+        "cooling_method": { "type": ["string", "null"], "enum": ["air", "liquid", "hybrid", "immersion", null] },
+        "dimensions_mm": { "$ref": "common.schema.json#/$defs/dimensionsMm" },
+        "weight": { "$ref": "common.schema.json#/$defs/weightSpec" },
+        "lifecycle": { "$ref": "common.schema.json#/$defs/lifecycleInfo" },
+        "fidelity_tier": { "$ref": "common.schema.json#/$defs/fidelityTier" },
+        "upstream_image_refs": {
+          "type": "object",
+          "required": ["front", "rear", "redistributable"],
+          "additionalProperties": false,
+          "properties": {
+            "front": { "type": "boolean" },
+            "rear": { "type": "boolean" },
+            "redistributable": { "const": "unknown" }
+          }
+        },
+        "components": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "interfaces": { "type": "array", "items": { "type": "object" } },
+            "console_ports": { "type": "array", "items": { "type": "object" } },
+            "console_server_ports": { "type": "array", "items": { "type": "object" } },
+            "power_ports": { "type": "array", "items": { "type": "object" } },
+            "power_outlets": { "type": "array", "items": { "type": "object" } },
+            "front_ports": { "type": "array", "items": { "type": "object" } },
+            "rear_ports": { "type": "array", "items": { "type": "object" } },
+            "port_mappings": { "type": "array", "items": { "type": "object" } },
+            "module_bays": { "type": "array", "items": { "type": "object" } },
+            "device_bays": { "type": "array", "items": { "type": "object" } },
+            "inventory_items": { "type": "array", "items": { "type": "object" } },
+            "cooling_intakes": { "type": "array", "items": { "type": "object" } },
+            "cooling_outflows": { "type": "array", "items": { "type": "object" } }
+          }
+        },
+        "component_counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "pilot_item": { "type": "boolean" },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.schema.json#/$defs/provenanceEntry" }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "moduleRecord": {
+      "type": "object",
+      "required": [
+        "slug",
+        "manufacturer",
+        "model",
+        "module_class",
+        "dimensions_mm",
+        "weight",
+        "lifecycle",
+        "fidelity_tier",
+        "components",
+        "source_url",
+        "retrieved_at",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[-a-z0-9_.]+$" },
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "model": { "type": "string", "minLength": 1 },
+        "part_number": { "type": ["string", "null"] },
+        "module_class": {
+          "type": "string",
+          "enum": [
+            "line_card",
+            "supervisor",
+            "fabric_module",
+            "psu",
+            "fan_tray",
+            "nic_uplink",
+            "fiber_cassette",
+            "storage_controller",
+            "transceiver",
+            "management_module",
+            "other"
+          ]
+        },
+        "profile": { "type": ["string", "null"] },
+        "module_bay_types": { "type": "array", "items": { "type": "string" } },
+        "airflow": { "type": ["string", "null"] },
+        "cooling_method": { "type": ["string", "null"], "enum": ["air", "liquid", "hybrid", "immersion", null] },
+        "dimensions_mm": { "$ref": "common.schema.json#/$defs/dimensionsMm" },
+        "weight": { "$ref": "common.schema.json#/$defs/weightSpec" },
+        "lifecycle": { "$ref": "common.schema.json#/$defs/lifecycleInfo" },
+        "fidelity_tier": { "$ref": "common.schema.json#/$defs/fidelityTier" },
+        "components": { "type": "object" },
+        "component_counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.schema.json#/$defs/provenanceEntry" }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "rackRecord": {
+      "type": "object",
+      "required": [
+        "slug",
+        "manufacturer",
+        "model",
+        "form_factor",
+        "rack_width_inches",
+        "u_height",
+        "dimensions_mm",
+        "weight",
+        "fidelity_tier",
+        "source_url",
+        "retrieved_at",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[-a-z0-9_]+$" },
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "model": { "type": "string", "minLength": 1 },
+        "form_factor": { "type": "string" },
+        "rack_width_inches": { "type": "number", "minimum": 10 },
+        "u_height": { "type": "number", "minimum": 1 },
+        "starting_unit": { "type": "integer", "minimum": 1 },
+        "desc_units": { "type": "boolean" },
+        "dimensions_mm": { "$ref": "common.schema.json#/$defs/dimensionsMm" },
+        "weight": { "$ref": "common.schema.json#/$defs/weightSpec" },
+        "fidelity_tier": { "$ref": "common.schema.json#/$defs/fidelityTier" },
+        "pilot_item": { "type": "boolean" },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.schema.json#/$defs/provenanceEntry" }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "moduleBayTypeRecord": {
+      "type": "object",
+      "required": ["slug", "name", "source_url", "retrieved_at", "provenance"],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "minLength": 1 },
+        "manufacturer": { "type": ["string", "null"] },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": ["string", "null"] },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "retrieved_at": { "$ref": "common.schema.json#/$defs/isoDateOrDatetime" },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "common.schema.json#/$defs/provenanceEntry" }
+        }
+      }
+    }
+  }
+}

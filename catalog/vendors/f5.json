@@ -1,0 +1,3700 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "F5",
+  "vendor_slug": "f5",
+  "aliases": [
+    "F5 Networks",
+    "BIG-IP"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: F5"
+    },
+    {
+      "name": "F5 BIG-IP i5000/i7000/i10000/i11000 Platform Guide",
+      "url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 BIG-IP iSeries Hardware Datasheet",
+      "url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 BIG-IP r5000/r10000 Series Platform Guide",
+      "url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "F5 VIPRION 2400 Platform Guide",
+      "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Legacy BIG-IP 1600/3600/6900/8900/VIPRION blades and newest VELOS/rSeries partially missing."
+  ],
+  "devices": [
+    {
+      "slug": "f5-big-ip-2000",
+      "manufacturer": "F5",
+      "model": "BIG-IP 2000",
+      "part_number": "2000",
+      "family": "BIG-IP 2000",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.072,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 12,
+        "console_ports": 3,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-2000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-2000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "bbcbda1cd4f8dc5916ced0f9d1f4a677f315e3ab0bd84ea4a8d8987deb8d81b6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-3900",
+      "manufacturer": "F5",
+      "model": "BIG-IP 3900",
+      "part_number": "3900",
+      "family": "BIG-IP 3900",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.2",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.3",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.4",
+            "type": "1000base-x-sfp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "de-9"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "de-9"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 240
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 240
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 4,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-3900.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-3900.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "20f9096cace8d5cf213bf648ee70d075287a9e747352087442927d21a99679ef",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-4000s",
+      "manufacturer": "F5",
+      "model": "BIG-IP 4000s",
+      "part_number": "4000s",
+      "family": "BIG-IP 4000s",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.072,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 4,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-4000s.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-4000s.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0e8e89da5248ef0a5ddfa4269c5865b59be52c4faa66df585c981c012915e165",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-4200v",
+      "manufacturer": "F5",
+      "model": "BIG-IP 4200v",
+      "part_number": "4200v",
+      "family": "BIG-IP 4200v",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.5",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.6",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.7",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.8",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 155
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 155
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 11,
+        "console_ports": 4,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-4200v.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-4200v.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "0432415a71c4e98aade9d0e397a76544ed243f281fe630ef104b7d72bf5dccbe",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-5200v",
+      "manufacturer": "F5",
+      "model": "BIG-IP 5200v",
+      "part_number": "5200v",
+      "family": "BIG-IP 5200v",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.8",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 245
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 245
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 4,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-5200v.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-5200v.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f9b6a68e55100fb25292bc4a34f3a8a9e73ee3b9ae02ebdfdc013866754438f6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-5250v",
+      "manufacturer": "F5",
+      "model": "BIG-IP 5250v",
+      "part_number": "5250v",
+      "family": "BIG-IP 5250v",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.1",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.2",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.3",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.4",
+            "type": "1000base-t"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "console",
+            "type": "rj-45"
+          },
+          {
+            "name": "serial failover",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "PS1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 260,
+            "allocated_draw": 175
+          },
+          {
+            "name": "PS2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 260,
+            "allocated_draw": 175
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 2,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-5250v.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-5250v.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "7887aa7eae58b78dcd62acdb003473f3c307425f4699f668a5c11636d66521c6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i2600",
+      "manufacturer": "F5",
+      "model": "BIG-IP i2600",
+      "part_number": "i2600",
+      "family": "BIG-IP i2600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.16,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "3.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "4.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "5.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 3,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i2600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i2600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "48c0f763d5094c1d1fa83c16ee3de07f5acd97e56d6bd75ebde7abde55aee6e1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i2800",
+      "manufacturer": "F5",
+      "model": "BIG-IP i2800",
+      "part_number": "i2800",
+      "family": "BIG-IP i2800",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 8.16,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "3.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "4.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "5.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 7,
+        "console_ports": 3,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i2800.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i2800.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "9234a66c141b5d88a710c0f7b09c0e54c3f66499a34d543562e8a2a4adcc331c",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i4600",
+      "manufacturer": "F5",
+      "model": "BIG-IP i4600",
+      "part_number": "i4600",
+      "family": "BIG-IP i4600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "3.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "4.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "5.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "7.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "8.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "9.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "10.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "11.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "12.0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 165
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 165
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 3,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i4600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i4600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "f9aeb45b0953d2d39b009e1af18879e16a01600a17fa9478b675080b3c41899a",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i4800",
+      "manufacturer": "F5",
+      "model": "BIG-IP i4800",
+      "part_number": "i4800",
+      "family": "BIG-IP i4800",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "2.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "3.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "4.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "5.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "7.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "8.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "9.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "10.0",
+            "type": "1000base-x-sfp"
+          },
+          {
+            "name": "11.0",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "12.0",
+            "type": "10gbase-x-sfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c14",
+            "maximum_draw": 165
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c14",
+            "maximum_draw": 165
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 3,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i4800.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i4800.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "6a115c8cedfacd36d9136ae27972f16b20289efbd8bd789e65023b116f45d579",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i5600",
+      "manufacturer": "F5",
+      "model": "BIG-IP i5600",
+      "part_number": "i5600",
+      "family": "BIG-IP i5600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 11.113,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "3.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "4.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "5.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 14,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i5600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i5600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "4c44ba09625e3976aefc398e882d30f49d5ff3ee0727fcb9d773efaa11424a52",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-i5800",
+      "manufacturer": "F5",
+      "model": "BIG-IP i5800",
+      "part_number": "i5800",
+      "family": "BIG-IP i5800",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 442.0,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 11.11,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "3.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "4.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "5.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 3,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i5800.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i5800.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "da5da330aaa3dc7d7d0c2fdb1286cb29bb2a53d48b34f6d3ce4c9d99a86aadc7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 i5000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hw-platforms/platform-guide-i5000i7000i10000i11000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "1U (1.72 x 17.4 x 30.6 in), 24.5 lb (11.11 kg) with 1 PSU."
+    },
+    {
+      "slug": "f5-big-ip-i7800",
+      "manufacturer": "F5",
+      "model": "BIG-IP i7800",
+      "part_number": "i7800",
+      "family": "BIG-IP i7800",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 2.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 87.6,
+        "width_mm": 454.7,
+        "depth_mm": 767.1,
+        "status": "verified",
+        "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 34.47,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "1.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "2.4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "3.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "4.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "5.0",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "6.0",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "Failover",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 13,
+        "console_ports": 3,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i7800.yml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-i7800.yml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8ddfab9116b02d1ab073305e8b049481b7012ba1f481cd0bc770c36a4eca4498",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 i7000 Platform Datasheet",
+          "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/a5163a5f1fe64d48859246d6b5c1652b9bfcdc46.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "Official F5 datasheet specifies 2U (3.45 x 17.9 x 30.2 in, 34.47 kg dual PSU); note upstream DTL lists 1U."
+    },
+    {
+      "slug": "f5-big-ip-r10600",
+      "manufacturer": "F5",
+      "model": "BIG-IP r10600",
+      "part_number": "r10600",
+      "family": "BIG-IP r10600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "11.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "12.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "13.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "14.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "15.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "16.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "17.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "18.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "19.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "20.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 22,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r10600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r10600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d3e0504eeca98266ff295465b7cfffd217de98d264862bbde87674287bcbc2f7",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "1U (1.72 x 17.1 x 30.6 in), 36.0 lb (16.33 kg) with 2 PSUs."
+    },
+    {
+      "slug": "f5-big-ip-r2600",
+      "manufacturer": "F5",
+      "model": "BIG-IP r2600",
+      "part_number": "r2600",
+      "family": "BIG-IP r2600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.072,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "1.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "2.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "3.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "4.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r2600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r2600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "a3c3f5fa0d8110b693092b47e789b6c4d9e30206960746716835ebf2fae5241d",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-r5600",
+      "manufacturer": "F5",
+      "model": "BIG-IP r5600",
+      "part_number": "r5600",
+      "family": "BIG-IP r5600",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.29,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 12,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r5600.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-r5600.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b906cef1306968ff62d34bf044bd561fec2da14b3b3de03d949fbc566e1ce287",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "1U (1.72 x 17.1 x 30.6 in), 31.5 lb (14.29 kg) with 1 PSU."
+    },
+    {
+      "slug": "f5-big-ip-rseries-r10000-gen-1",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r10000 (Gen 1)",
+      "part_number": "200-0413-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 16.329,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "11.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "12.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "13.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "14.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "15.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "16.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "17.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "18.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "19.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "20.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 22,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r10000-Gen-1.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r10000-Gen-1.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "09e2cac21bd184751291b81f71fc6a346dcf24897ffd1fe1b71edf8711d4f46e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r10000-gen-2",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r10000 (Gen 2)",
+      "part_number": "203-0463-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "11.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "12.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "13.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "14.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "15.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "16.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "17.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "18.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "19.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "20.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 22,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r10000-Gen-2.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r10000-Gen-2.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "2b37ed1b610fc3468d440642bd706c5d954dc74584cd1bcc69d8951b9ffecfce",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "1U rSeries r10000 base chassis (1.72 x 17.1 x 30.6 in), 16.33 kg with 2 PSUs."
+    },
+    {
+      "slug": "f5-big-ip-rseries-r12000s",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r12000S",
+      "part_number": "200-0413-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 16.329,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "11.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "12.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "13.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "14.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "15.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "16.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "17.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "18.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "19.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "20.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 22,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r12000S.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r12000S.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "b9bf252a4695d2699cf4b98f0461f16a9494ccb468ba14f08fe1ca321edd465e",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r2000",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r2000",
+      "part_number": "203-0416-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.072,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "2.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "3.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "4.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "1"
+          },
+          {
+            "name": "PSU2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r2000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r2000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "47a8a0e501a5f1cce02ee571965fade34c1e1a77570e0076c5a45c788be280a6",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r4000",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r4000",
+      "part_number": "203-0417-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 9.072,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "2.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "3.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "4.0",
+            "type": "10gbase-t"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 10,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r4000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r4000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "80799b574705e76a3437ea96c0cf692dec90bb6f301af6155180b76be0192149",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-big-ip-rseries-r5000",
+      "manufacturer": "F5",
+      "model": "BIG-IP rSeries r5000",
+      "part_number": "200-0411-xx",
+      "family": "BIG-IP rSeries",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": "parent",
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 43.7,
+        "width_mm": 434.3,
+        "depth_mm": 777.2,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.29,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": true,
+        "rear": true,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "10.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "2.0",
+            "type": "100gbase-x-qsfp28"
+          },
+          {
+            "name": "3.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "4.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "5.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "6.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "7.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "8.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "9.0",
+            "type": "25gbase-x-sfp28"
+          },
+          {
+            "name": "Failover",
+            "type": "1000base-t"
+          },
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "psu1",
+            "position": "1"
+          },
+          {
+            "name": "psu2",
+            "position": "2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 12,
+        "console_ports": 2,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r5000.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-rSeries-r5000.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "cd8fd8c44e127089a4f643919f4f825ede1b37dfb4cb94e89983ca3865db6ce1",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 r5000/r10000 Platform Guide",
+          "source_url": "https://techdocs.f5.com/en-us/hardware/platform-guide-r5000r10000-series/title--platform-specifications.html",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "1U rSeries r5000 base chassis (1.72 x 17.1 x 30.6 in), 14.29 kg with 1 PSU."
+    },
+    {
+      "slug": "f5-big-ip-vpr-c2400",
+      "manufacturer": "F5",
+      "model": "BIG-IP VPR-C2400",
+      "part_number": "VPR-C2400",
+      "family": "BIG-IP VPR-C2400",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 4.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 175.0,
+        "width_mm": 448.0,
+        "depth_mm": 538.0,
+        "status": "verified",
+        "source_url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 19.3,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "1/mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          },
+          {
+            "name": "usb1",
+            "type": "usb-a"
+          },
+          {
+            "name": "usb2",
+            "type": "usb-a"
+          }
+        ],
+        "power_ports": [
+          {
+            "name": "psu1",
+            "type": "iec-60320-c20",
+            "maximum_draw": 1400
+          },
+          {
+            "name": "psu2",
+            "type": "iec-60320-c20",
+            "maximum_draw": 1400
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 1,
+        "console_ports": 3,
+        "power_ports": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-VPR-C2400.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/F5/BIG-IP-VPR-C2400.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "e4ef425baa873f79994a1821908fe1b25f18acd2d00ab5e3741f3dee07f4de76",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "F5 VIPRION 2400 Platform Guide",
+          "source_url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg_viprion2400/_jcr_content/pdfAttach/download/file.res/viprion-2400.pdf",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight"
+          ]
+        }
+      ],
+      "notes": "4U 4-blade chassis (6.89 x 17.64 x 21.18 in); 19.3 kg empty (43.3-44.2 kg fully loaded)."
+    }
+  ],
+  "modules": [
+    {
+      "slug": "f5-pwr-0187",
+      "manufacturer": "F5",
+      "model": "PWR-0187",
+      "part_number": "PWR-0187",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14"
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0187.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0187.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "505b77a74f9a144c46111fd687e4ec81a9a25554ae4dc5e49de62c877ca4e9b3",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-pwr-0306",
+      "manufacturer": "F5",
+      "model": "PWR-0306",
+      "part_number": "PWR-0306",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.91,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 650
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0306.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0306.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "8a7a61acef2bd973b1cba46b9bd930df5ea41bfc7acfc14f1d8e7935edcd963e",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-pwr-0334",
+      "manufacturer": "F5",
+      "model": "PWR-0334",
+      "part_number": "PWR-0334",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": 0.91,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "maximum_draw": 250
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0334.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/PWR-0334.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d5e8712fbf813bcf6827737225622703e973f7b755e233d5ea018cb97808030a",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f5-spaffiv-03g",
+      "manufacturer": "F5",
+      "model": "SPAFFIV-03G",
+      "part_number": "PWR-0187-08",
+      "module_class": "psu",
+      "profile": null,
+      "module_bay_types": [],
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "components": {
+        "power_ports": [
+          {
+            "name": "PSU{module}",
+            "type": "iec-60320-c14",
+            "allocated_draw": 74,
+            "maximum_draw": 400
+          }
+        ]
+      },
+      "component_counts": {
+        "power_ports": 1
+      },
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/SPAFFIV-03G.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/module-types/F5/SPAFFIV-03G.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "ca84527943da4985658908a7e19e4d5f5e2eae8ac022df95b28877e425ab8458",
+          "fields_sourced": [
+            "manufacturer",
+            "model",
+            "part_number",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    }
+  ],
+  "racks": [],
+  "module_bay_types": []
+}

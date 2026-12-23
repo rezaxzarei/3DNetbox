@@ -1,0 +1,19 @@
+{% extends 'generic/object.html' %}
+
+{% block content %}
+<div class="row mb-3">
+  <div class="col col-md-6">
+    <div class="card">
+      <h2 class="card-header">3D Rack Placement</h2>
+      <table class="table table-hover attr-table">
+        <tr><th scope="row">Room</th><td><a href="{{ object.room.get_absolute_url }}">{{ object.room }}</a></td></tr>
+        <tr><th scope="row">Rack</th><td><a href="{{ object.rack.get_absolute_url }}">{{ object.rack }}</a></td></tr>
+        <tr><th scope="row">Coordinates (X, Y, Z mm)</th><td>({{ object.x_mm }}, {{ object.y_mm }}, {{ object.z_mm }})</td></tr>
+        <tr><th scope="row">Rotation</th><td>{{ object.rotation_deg }}&deg;</td></tr>
+        <tr><th scope="row">Aisle</th><td>{{ object.aisle_label|default:"—" }}</td></tr>
+        <tr><th scope="row">Source</th><td>{{ object.imported_from }}</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

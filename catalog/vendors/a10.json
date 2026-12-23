@@ -1,0 +1,707 @@
+{
+  "schema_version": "1.0.0",
+  "vendor": "A10",
+  "vendor_slug": "a10",
+  "aliases": [
+    "A10 Networks",
+    "Thunder"
+  ],
+  "retrieved_at": "2026-12-23",
+  "sources_checked": [
+    {
+      "name": "netbox-community/devicetype-library@9ebe32181457",
+      "url": "https://github.com/netbox-community/devicetype-library/tree/9ebe32181457a7d5cd84e5177c757c76ddb6b106",
+      "retrieved_at": "2026-12-23",
+      "access_status": "ok",
+      "notes": "Ingested DTL directories: A10"
+    },
+    {
+      "name": "A10 Networks Thunder Series Hardware Installation Portal",
+      "url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    },
+    {
+      "name": "A10 Networks End-of-Sales Notice Hub",
+      "url": "https://www.a10networks.com/support/end-of-sales/",
+      "retrieved_at": "2026-12-22",
+      "access_status": "ok"
+    }
+  ],
+  "known_gaps": [
+    "Only 2 models in devicetype-library; AX and Thunder ADC/CGN/CFW families require official datasheet expansion.",
+    "Current-generation Thunder 1060S/3060S/5460S/5860S/7655S/14045 and legacy AX Series models remain to be added from current A10 datasheets."
+  ],
+  "devices": [
+    {
+      "slug": "a10-thunder-1040s",
+      "manufacturer": "A10",
+      "model": "Thunder 1040S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 443.2,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 17.45 in), 20.1 lb (9.12 kg) with dual RPS (18.0 lb single PSU)."
+    },
+    {
+      "slug": "a10-thunder-3040s",
+      "manufacturer": "A10",
+      "model": "Thunder 3040S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": false,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 443.2,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 9.12,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 17.45 in), 20.1 lb (9.12 kg) with dual RPS."
+    },
+    {
+      "slug": "a10-thunder-4440-adc",
+      "manufacturer": "A10",
+      "model": "Thunder 4440 ADC",
+      "part_number": "TH4440",
+      "family": "Thunder",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": "front-to-rear",
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "ipmi",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "eth1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth17",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth18",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth19",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth20",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth21",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth22",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth23",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth24",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth25",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth26",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth27",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth28",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 30,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/A10/TH4440.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/A10/TH4440.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "5ea312dc276a03bc9d09d049fef0294380b8cd9e296084461a96b82b4ab5e327",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        },
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb dual PSU; legacy EoS platform."
+    },
+    {
+      "slug": "a10-thunder-5440s",
+      "manufacturer": "A10",
+      "model": "Thunder 5440S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb (14.74 kg)."
+    },
+    {
+      "slug": "a10-thunder-5840s",
+      "manufacturer": "A10",
+      "model": "Thunder 5840S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 14.74,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 32.5 lb (14.74 kg)."
+    },
+    {
+      "slug": "a10-thunder-6430",
+      "manufacturer": "A10",
+      "model": "Thunder 6430",
+      "part_number": "TH6430",
+      "family": "Thunder",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": null,
+      "dimensions_mm": {
+        "height_mm": "UNVERIFIED",
+        "width_mm": "UNVERIFIED",
+        "depth_mm": "UNVERIFIED",
+        "status": "UNVERIFIED",
+        "source_url": null,
+        "retrieved_at": null
+      },
+      "weight": {
+        "value_kg": "UNVERIFIED",
+        "status": "UNVERIFIED"
+      },
+      "lifecycle": {
+        "status": "UNVERIFIED"
+      },
+      "fidelity_tier": "T0",
+      "upstream_image_refs": {
+        "front": false,
+        "rear": false,
+        "redistributable": "unknown"
+      },
+      "components": {
+        "interfaces": [
+          {
+            "name": "mgmt",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "ipmi",
+            "type": "1000base-t",
+            "mgmt_only": true
+          },
+          {
+            "name": "eth1",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth2",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth3",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth4",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth5",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth6",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth7",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth8",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth9",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth10",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth11",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth12",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth13",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth14",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth15",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth16",
+            "type": "10gbase-x-sfpp"
+          },
+          {
+            "name": "eth17",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth18",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth19",
+            "type": "40gbase-x-qsfpp"
+          },
+          {
+            "name": "eth20",
+            "type": "40gbase-x-qsfpp"
+          }
+        ],
+        "console_ports": [
+          {
+            "name": "Console",
+            "type": "rj-45"
+          }
+        ],
+        "module_bays": [
+          {
+            "name": "PSU1",
+            "position": "PSU1"
+          },
+          {
+            "name": "PSU2",
+            "position": "PSU2"
+          }
+        ]
+      },
+      "component_counts": {
+        "interfaces": 22,
+        "console_ports": 1,
+        "module_bays": 2
+      },
+      "pilot_item": false,
+      "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/A10/TH6430.yaml",
+      "retrieved_at": "2026-12-23",
+      "provenance": [
+        {
+          "source_name": "netbox-community/devicetype-library",
+          "source_url": "https://raw.githubusercontent.com/netbox-community/devicetype-library/9ebe32181457a7d5cd84e5177c757c76ddb6b106/device-types/A10/TH6430.yaml",
+          "retrieved_at": "2026-12-23",
+          "license": "CC0-1.0",
+          "redistributable": "yes",
+          "source_sha256": "d9a6fb56a3ad3d14886ad767a9d53e7c464f70ce2f4c52ee42a050a56ff493de",
+          "fields_sourced": [
+            "slug",
+            "manufacturer",
+            "model",
+            "part_number",
+            "u_height",
+            "is_full_depth",
+            "airflow",
+            "weight",
+            "components"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "a10-thunder-7440s",
+      "manufacturer": "A10",
+      "model": "Thunder 7440S",
+      "part_number": null,
+      "family": "Thunder ADC",
+      "generation": null,
+      "category": "adc_load_balancer",
+      "u_height": 1.0,
+      "is_full_depth": true,
+      "is_powered": true,
+      "subdevice_role": null,
+      "airflow": null,
+      "cooling_method": "air",
+      "dimensions_mm": {
+        "height_mm": 44.45,
+        "width_mm": 444.5,
+        "depth_mm": 762.0,
+        "status": "verified",
+        "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+        "retrieved_at": "2026-12-22"
+      },
+      "weight": {
+        "value_kg": 16.33,
+        "status": "verified"
+      },
+      "lifecycle": {
+        "status": "eos",
+        "source_url": "https://www.a10networks.com/support/end-of-sales/",
+        "retrieved_at": "2026-12-22"
+      },
+      "fidelity_tier": "T2",
+      "components": {},
+      "component_counts": {},
+      "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+      "retrieved_at": "2026-12-22",
+      "provenance": [
+        {
+          "source_name": "A10 Thunder Series Hardware Specifications",
+          "source_url": "https://documentation.a10networks.com/docs/Install/Hardware/thunder-series-installations/",
+          "retrieved_at": "2026-12-22",
+          "license": "Proprietary vendor datasheet (factual dimensions/specifications only; no redistributable media)",
+          "redistributable": "no",
+          "fields_sourced": [
+            "model",
+            "u_height",
+            "dimensions_mm",
+            "weight",
+            "lifecycle"
+          ]
+        }
+      ],
+      "notes": "1U (1.75 x 17.5 x 30.0 in), 36.0 lb (16.33 kg)."
+    }
+  ],
+  "modules": [],
+  "racks": [],
+  "module_bay_types": []
+}

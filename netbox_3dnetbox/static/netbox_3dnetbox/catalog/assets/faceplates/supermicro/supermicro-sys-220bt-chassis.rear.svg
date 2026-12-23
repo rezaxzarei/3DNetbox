@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 176" width="898" height="176">
+  <title>Supermicro SYS-220BT-CHASSIS (rear) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="898" height="176" rx="4" fill="#242a33" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="898" height="6" fill="#0ea5e9"/>
+  <rect x="2" y="6" width="28" height="166" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="868" y="6" width="28" height="166" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="44.0" r="3.2" fill="#0f172a"/>
+  <circle cx="882.0" cy="44.0" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="132.0" r="3.2" fill="#0f172a"/>
+  <circle cx="882.0" cy="132.0" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Supermicro SYS-220BT-CHASSIS</text>
+  <text x="856" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">2U | REAR | T2</text>
+  <rect x="42.0" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.2" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU1</text>
+  <rect x="144.5" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.8" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PSU2</text>
+  <rect x="247.0" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="295.2" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A1</text>
+  <rect x="349.5" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="397.8" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A2</text>
+  <rect x="452.0" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="500.2" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A3</text>
+  <rect x="554.5" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="602.8" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A4</text>
+  <rect x="657.0" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="705.2" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A5</text>
+  <rect x="759.5" y="34.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="807.8" y="52.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay A6</text>
+  <rect x="42.0" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.2" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B1</text>
+  <rect x="144.5" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.8" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B2</text>
+  <rect x="247.0" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="295.2" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B3</text>
+  <rect x="349.5" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="397.8" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B4</text>
+  <rect x="452.0" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="500.2" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B5</text>
+  <rect x="554.5" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="602.8" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay B6</text>
+  <rect x="657.0" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="705.2" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C1</text>
+  <rect x="759.5" y="68.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="807.8" y="86.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C2</text>
+  <rect x="42.0" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.2" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C3</text>
+  <rect x="144.5" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.8" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C4</text>
+  <rect x="247.0" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="295.2" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C5</text>
+  <rect x="349.5" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="397.8" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay C6</text>
+  <rect x="452.0" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="500.2" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D1</text>
+  <rect x="554.5" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="602.8" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D2</text>
+  <rect x="657.0" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="705.2" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D3</text>
+  <rect x="759.5" y="102.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="807.8" y="120.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D4</text>
+  <rect x="42.0" y="136.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="90.2" y="154.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D5</text>
+  <rect x="144.5" y="136.0" width="96.5" height="28.0" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="192.8" y="154.0" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">Storage bay D6</text>
+</svg>

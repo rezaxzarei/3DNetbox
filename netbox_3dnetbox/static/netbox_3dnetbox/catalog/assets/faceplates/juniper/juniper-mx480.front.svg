@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 889 711" width="889" height="711">
+  <title>Juniper MX480 (front) — 3DNetbox Procedural CC0-1.0</title>
+  <rect x="0" y="0" width="889" height="711" rx="4" fill="#1e2430" stroke="#475569" stroke-width="2"/>
+  <rect x="0" y="0" width="889" height="6" fill="#6366f1"/>
+  <rect x="2" y="6" width="28" height="701" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <rect x="859" y="6" width="28" height="701" fill="#334155" stroke="#64748b" stroke-width="1"/>
+  <circle cx="16.0" cy="177.8" r="3.2" fill="#0f172a"/>
+  <circle cx="873.0" cy="177.8" r="3.2" fill="#0f172a"/>
+  <circle cx="16.0" cy="533.2" r="3.2" fill="#0f172a"/>
+  <circle cx="873.0" cy="533.2" r="3.2" fill="#0f172a"/>
+  <text x="42" y="22" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">Juniper MX480</text>
+  <text x="847" y="22" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">8U | FRONT | T2</text>
+  <rect x="42.0" y="34.0" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.4" y="146.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PEM0</text>
+  <rect x="244.8" y="34.0" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.1" y="146.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PEM1</text>
+  <rect x="447.5" y="34.0" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="545.9" y="146.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PEM2</text>
+  <rect x="650.2" y="34.0" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="748.6" y="146.8" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">PEM3</text>
+  <rect x="42.0" y="257.7" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.4" y="370.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">CB0</text>
+  <rect x="244.8" y="257.7" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.1" y="370.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">CB1</text>
+  <rect x="447.5" y="257.7" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="545.9" y="370.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 0</text>
+  <rect x="650.2" y="257.7" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="748.6" y="370.5" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 1</text>
+  <rect x="42.0" y="481.3" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="140.4" y="594.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 2</text>
+  <rect x="244.8" y="481.3" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="343.1" y="594.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 3</text>
+  <rect x="447.5" y="481.3" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="545.9" y="594.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 4</text>
+  <rect x="650.2" y="481.3" width="196.8" height="217.7" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+  <text x="748.6" y="594.2" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9">FPC 5</text>
+</svg>
