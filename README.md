@@ -1,5 +1,4 @@
-# 3DNetbox (`netbox-3dnetbox`)
-
+# 3DNetbox
 Interactive 3D datacenter, rack, hardware, cabling, and facility visualization plugin for **NetBox 4.7.x** (`v4.7.7` verified), driven by live NetBox data and an air-gapped, `CC0-1.0` procedural 3D hardware catalog.
 
 - **Plugin Code License:** `Apache-2.0` ([LICENSE](LICENSE))
