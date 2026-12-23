@@ -72,19 +72,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Boot NetBox v4.7.7 stack & verify migrations up/down/up + GraphQL schema
+      - name: Generate ephemeral CI credentials
         run: |
-          export DB_PASSWORD="$(python3 -c 'print("dbpass_" + "0" * 24)')"
-          export NETBOX_SECRET_KEY="$(python3 -c 'print("secret_" + "0" * 54)')"
-          export API_TOKEN_PEPPER_1="$(python3 -c 'print("pepper_" + "0" * 54)')"
-          export SUPERUSER_PASSWORD="$(python3 -c 'print("admin_" + "0" * 24)')"
-          docker compose -f docker/docker-compose.yml up -d --wait postgres redis
-          docker compose -f docker/docker-compose.yml build netbox
-          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate --no-input
-          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox zero
-          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
-          docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py check
-          docker compose -f docker/docker-compose.yml down -v
+          echo "DB_PASSWORD=$(python3 -c 'print("dbpass_" + "0" * 24)')" >> "$GITHUB_ENV"
+          echo "NETBOX_SECRET_KEY=$(python3 -c 'print("secret_" + "0" * 54)')" >> "$GITHUB_ENV"
+          echo "API_TOKEN_PEPPER_1=$(python3 -c 'print("pepper_" + "0" * 54)')" >> "$GITHUB_ENV"
+          echo "SUPERUSER_PASSWORD=$(python3 -c 'print("admin_" + "0" * 24)')" >> "$GITHUB_ENV"
+      - name: Start Postgres 16 and Redis 7
+        run: docker compose -f docker/docker-compose.yml up -d --wait postgres redis
+      - name: Build NetBox v4.7.7 + 3DNetbox image
+        run: docker compose -f docker/docker-compose.yml build netbox
+      - name: Apply NetBox & 3DNetbox migrations
+        run: docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate --no-input
+      - name: Reverse 3DNetbox migrations (migrate zero)
+        run: docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox zero
+      - name: Re-apply 3DNetbox migrations
+        run: docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py migrate netbox_3dnetbox
+      - name: Run NetBox system check (GraphQL & plugin registration)
+        run: docker compose -f docker/docker-compose.yml run --rm netbox /opt/netbox/venv/bin/python /opt/netbox/netbox/manage.py check
+      - name: Tear down Docker stack
+        if: always()
+        run: docker compose -f docker/docker-compose.yml down -v
 
   secret-scan:
     runs-on: ubuntu-latest
