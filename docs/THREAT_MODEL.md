@@ -1,6 +1,6 @@
 # 3DNetbox — STRIDE Threat Model & OWASP ASVS Control Mapping
 
-**Version:** `1.0.0` (Phase 4 Gate Deliverable — Required Before Coding)
+**Version:** `1.0.0`
 **Date:** `2026-12-22`
 **Scope:** `netbox_3dnetbox` Django plugin, REST/GraphQL APIs, TypeScript/Three.js frontend, Local Asset Importer, Optional Monitoring Connector, and Offline Catalog/CI Pipeline.
 

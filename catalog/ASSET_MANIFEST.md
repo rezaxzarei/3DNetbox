@@ -1,9 +1,9 @@
-# 3DNetbox — Phase 2 Asset & Reference Manifest
+# 3DNetbox — Asset & Reference Manifest
 
 **Generated:** `2026-12-23T09:52:02Z`
 **Permitted release licenses:** `CC0-1.0, Apache-2.0, MIT, CC-BY-4.0`
 
-> **Licensing Gate Policy (`ADR-001` & `AGENTS.md`):** Zero copyrighted vendor photos, drawings, or logos are committed or shipped. All `1,505` upstream `devicetype-library` elevation image references are quarantined as `redistributable: unknown` (`ship_in_release: false`). All shipped assets in `catalog/assets/` are original `CC0-1.0` procedural vector faceplates and parametric glTF 2.0 `.glb` models generated from verified specifications, verified by SHA-256 checksum in CI.
+> **Licensing Policy (`ADR-001`):** Zero copyrighted vendor photos, drawings, or logos are committed or shipped. All `1,505` upstream `devicetype-library` elevation image references are quarantined as `redistributable: unknown` (`ship_in_release: false`). All shipped assets in `catalog/assets/` are original `CC0-1.0` procedural vector faceplates and parametric glTF 2.0 `.glb` models generated from verified specifications, verified by SHA-256 checksum in CI.
 
 ## Manifest Summary
 

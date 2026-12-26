@@ -1,6 +1,6 @@
 # 3DNetbox — Architecture & Project Decisions Log
 
-Decisions are recorded chronologically so any new session can resume without chat history.
+Architecture decisions recorded chronologically for maintainers and contributors.
 
 ---
 

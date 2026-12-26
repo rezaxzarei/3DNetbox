@@ -7,7 +7,7 @@
 
 ## Purpose
 
-Per `ADR-001` and `AGENTS.md`, 3DNetbox **never ships copyrighted vendor photographs, CAD drawings, or trademarked logos**. Instead, 3DNetbox ships original `CC0-1.0` procedural faceplates and parametric 3D geometry.
+Per `ADR-001`, 3DNetbox **never ships copyrighted vendor photographs, CAD drawings, or trademarked logos**. Instead, 3DNetbox ships original `CC0-1.0` procedural faceplates and parametric 3D geometry.
 
 Organizations that already hold legal rights to vendor elevation photos or custom GLB models (for example, through vendor partner portals or internal photography) can attach them locally using the **Operator Local Asset Importer**, stored exclusively in the operator's NetBox `MEDIA_ROOT` / configured Django storage backend and never redistributed by 3DNetbox.
 

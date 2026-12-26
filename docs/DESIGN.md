@@ -1,6 +1,6 @@
 # 3DNetbox — Architecture, Data Model & UX Design Document
 
-**Version:** `1.0.0` (Phase 4 Gate Deliverable)
+**Version:** `1.0.0`
 **Date:** `2026-12-22`
 **Target Platform:** NetBox `>=4.7.0, <4.8.0` (verified `v4.7.7`), Python `3.12–3.14`, Django `6.1.*`, PostgreSQL `15+` (`ltree`), Redis `6.0+`.
 **Distribution / Package:** `netbox-3dnetbox` / `netbox_3dnetbox` (Display: `3DNetbox`).

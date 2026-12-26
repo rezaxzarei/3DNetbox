@@ -193,7 +193,7 @@ PLUGINS_CONFIG = {
 | [`catalog/COVERAGE_LEDGER.md`](catalog/COVERAGE_LEDGER.md) | Measured per-vendor catalog coverage and documented gaps |
 | [`catalog/ASSET_MANIFEST.md`](catalog/ASSET_MANIFEST.md) | SHA-256 asset manifest and licensing provenance (`CC0-1.0` vs quarantined refs) |
 | [`docs/LOCAL_ASSET_IMPORTER.md`](docs/LOCAL_ASSET_IMPORTER.md) | Security specification for operator-imported private elevation images & GLBs |
-| [`docs/render_gallery/GALLERY.md`](docs/render_gallery/GALLERY.md) | Phase 3 multi-angle Three.js visual verification gallery |
+| [`docs/render_gallery/GALLERY.md`](docs/render_gallery/GALLERY.md) | Multi-angle Three.js 3D model visual verification gallery |
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | Architecture Decision Records (`ADR-000` through `ADR-011`) |
 
 ---

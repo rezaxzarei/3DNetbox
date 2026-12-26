@@ -1,6 +1,6 @@
 """Deterministic 4-step 3D model matching pipeline.
 
-Order per AGENTS.md:
+Deterministic matching order:
 1. DeviceType / RackType slug
 2. Part number (normalized case-insensitive)
 3. Manual override (ModelMapping; or first if force_override=True)

@@ -194,12 +194,12 @@ def render_manifest_markdown(manifest: dict[str, Any]) -> str:
     svg_count = sum(1 for a in manifest["assets"] if a["ship_in_release"] and a["asset_kind"] == "procedural_faceplate_svg")
     glb_count = sum(1 for a in manifest["assets"] if a["ship_in_release"] and a["asset_kind"] in {"parametric_glb", "reusable_part_glb"})
     lines = [
-        "# 3DNetbox — Phase 2 Asset & Reference Manifest",
+        "# 3DNetbox — Asset & Reference Manifest",
         "",
         f"**Generated:** `{manifest['generated_at']}`",
         f"**Permitted release licenses:** `{', '.join(manifest['permitted_release_licenses'])}`",
         "",
-        "> **Licensing Gate Policy (`ADR-001` & `AGENTS.md`):** Zero copyrighted vendor photos, drawings, or logos are committed or shipped. All `1,505` upstream `devicetype-library` elevation image references are quarantined as `redistributable: unknown` (`ship_in_release: false`). All shipped assets in `catalog/assets/` are original `CC0-1.0` procedural vector faceplates and parametric glTF 2.0 `.glb` models generated from verified specifications, verified by SHA-256 checksum in CI.",
+        "> **Licensing Policy (`ADR-001`):** Zero copyrighted vendor photos, drawings, or logos are committed or shipped. All `1,505` upstream `devicetype-library` elevation image references are quarantined as `redistributable: unknown` (`ship_in_release: false`). All shipped assets in `catalog/assets/` are original `CC0-1.0` procedural vector faceplates and parametric glTF 2.0 `.glb` models generated from verified specifications, verified by SHA-256 checksum in CI.",
         "",
         "## Manifest Summary",
         "",

@@ -17,10 +17,10 @@ class VendorSpec:
     default_gaps: tuple[str, ...] = ()
 
 
-# Covers every vendor explicitly listed in AGENTS.md plus major datacenter/network/power/rack
+# Covers primary datacenter, network, power, cooling, and rack vendors
 # vendors present in netbox-community/devicetype-library (excluding CCTV/camera-only brands).
 VENDOR_REGISTRY: tuple[VendorSpec, ...] = (
-    # --- Flagship 6 vendors (AGENTS.md <scope_hardware>) ---
+    # --- Primary compute, network, and security vendors ---
     VendorSpec(
         slug="hpe",
         name="HPE",
@@ -90,7 +90,7 @@ VENDOR_REGISTRY: tuple[VendorSpec, ...] = (
             "appliances only partially represented in devicetype-library.",
         ),
     ),
-    # --- Other datacenter hardware vendors (AGENTS.md <scope_hardware>) ---
+    # --- Additional datacenter hardware vendors ---
     VendorSpec(
         slug="juniper",
         name="Juniper",
